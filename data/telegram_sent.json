@@ -1634,22 +1634,6 @@
     "new": "2026-11-02"
    }
   },
-  "h-yeogi-204900ee5a": {
-   "info": {
-    "airline": "h-yeogi",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-11-30",
-    "dests": [],
-    "last": "2026-11-03",
-    "urls": [
-     "204900ee5a"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-03"
-   }
-  },
   "multi-1714a27c8f": {
    "info": {
     "airline": "multi",
@@ -2313,23 +2297,6 @@
     "new": "2026-11-09"
    }
   },
-  "h-nol-1e9fe6f8f0": {
-   "info": {
-    "airline": "h-nol",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-10",
-    "urls": [
-     "1e9fe6f8f0",
-     "6bf5cc430c"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-10"
-   }
-  },
   "airseoul-54dc806c4a": {
    "info": {
     "airline": "airseoul",
@@ -2472,28 +2439,6 @@
    },
    "kinds": {
     "new": "2026-11-11"
-   }
-  },
-  "cathay-dc2fff104a": {
-   "info": {
-    "airline": "cathay",
-    "name": "블랙프라이데이",
-    "sale_start": null,
-    "sale_end": "2026-11-30",
-    "dests": [],
-    "last": "2026-11-10",
-    "urls": [
-     "134633fae8",
-     "4e84737c96",
-     "af746d709d",
-     "cb6cb9b76c",
-     "d33be5ec86",
-     "dc2fff104a",
-     "ef8f6c1886"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-10"
    }
   },
   "h-other-4fa58ef802": {
@@ -3409,38 +3354,6 @@
     "new": "2026-11-16"
    }
   },
-  "trinity-63d5e32836": {
-   "info": {
-    "airline": "trinity",
-    "name": "블랙프라이데이",
-    "sale_start": "2026-11-16",
-    "sale_end": "2026-11-30",
-    "dests": [],
-    "last": "2026-11-16",
-    "urls": [
-     "012ddb59e3",
-     "032a8b65cb",
-     "09c12f377f",
-     "17f0f0c006",
-     "536556c726",
-     "5a581f3862",
-     "5c1316ea32",
-     "5da99619a2",
-     "63d5e32836",
-     "723bafb75b",
-     "8347fe24db",
-     "a2ddfaf4ab",
-     "a627b48c61",
-     "e7fc958a9c",
-     "f4bcbccbfb",
-     "f58aaa0074"
-    ]
-   },
-   "kinds": {
-    "start_today": "2026-11-16",
-    "new": "2026-11-16"
-   }
-  },
   "h-modetour-3d19fada33": {
    "info": {
     "airline": "h-modetour",
@@ -4226,25 +4139,6 @@
     "last": "2026-11-20",
     "urls": [
      "a5bfb84dbe"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-20"
-   }
-  },
-  "trinity-34a66745c3": {
-   "info": {
-    "airline": "trinity",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-11-30",
-    "dests": [],
-    "last": "2026-11-20",
-    "urls": [
-     "1184d1c58e",
-     "184411d4d9",
-     "34a66745c3",
-     "61f311ef43"
     ]
    },
    "kinds": {
@@ -5879,6 +5773,152 @@
    "kinds": {
     "new": "2026-11-29"
    }
+  },
+  "trinity-63d5e32836": {
+   "info": {
+    "airline": "trinity",
+    "name": "블랙프라이데이",
+    "sale_start": "2026-11-16",
+    "sale_end": "2026-11-30",
+    "dests": [],
+    "last": "2026-11-21",
+    "urls": [
+     "012ddb59e3",
+     "032a8b65cb",
+     "09c12f377f",
+     "17f0f0c006",
+     "50c086586e",
+     "536556c726",
+     "5a581f3862",
+     "5c1316ea32",
+     "5da99619a2",
+     "5de0ea5516",
+     "63d5e32836",
+     "6f57f2cfed",
+     "723bafb75b",
+     "7dbb244e72",
+     "8347fe24db",
+     "a2ddfaf4ab",
+     "a627b48c61",
+     "d56a19d491",
+     "e7fc958a9c",
+     "f4bcbccbfb",
+     "f58aaa0074"
+    ]
+   },
+   "kinds": {
+    "start_today": "2026-11-16",
+    "new": "2026-11-16",
+    "closing_tomorrow": "2026-11-29"
+   }
+  },
+  "h-yeogi-204900ee5a": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-11-30",
+    "dests": [],
+    "last": "2026-11-03",
+    "urls": [
+     "204900ee5a",
+     "450b05685d"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-03",
+    "closing_tomorrow": "2026-11-29"
+   }
+  },
+  "h-nol-1e9fe6f8f0": {
+   "info": {
+    "airline": "h-nol",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-11-30",
+    "dests": [],
+    "last": "2026-11-11",
+    "urls": [
+     "10b23807b6",
+     "1e9fe6f8f0",
+     "55ef998247",
+     "5ebf4a7793",
+     "6bf5cc430c",
+     "7b67cd7e33",
+     "7f21fbb6fe",
+     "ac7438d2dc",
+     "b531adbb27",
+     "bfa2293338",
+     "c6b9233a6e",
+     "ccf673669c"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-10",
+    "closing_tomorrow": "2026-11-29"
+   }
+  },
+  "cathay-dc2fff104a": {
+   "info": {
+    "airline": "cathay",
+    "name": "블랙프라이데이",
+    "sale_start": null,
+    "sale_end": "2026-11-30",
+    "dests": [],
+    "last": "2026-11-15",
+    "urls": [
+     "134633fae8",
+     "4e84737c96",
+     "af746d709d",
+     "cb6cb9b76c",
+     "d33be5ec86",
+     "dc2fff104a",
+     "de805c968a",
+     "ef8f6c1886"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-10",
+    "closing_tomorrow": "2026-11-29"
+   }
+  },
+  "trinity-34a66745c3": {
+   "info": {
+    "airline": "trinity",
+    "name": "11월1월출발한정국제선할인프로모션",
+    "sale_start": null,
+    "sale_end": "2026-11-30",
+    "dests": [],
+    "last": "2026-11-22",
+    "urls": [
+     "1184d1c58e",
+     "184411d4d9",
+     "34a66745c3",
+     "51e5ad734b",
+     "61f311ef43",
+     "fcf603fe25"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-20",
+    "closing_tomorrow": "2026-11-29"
+   }
+  },
+  "trinity-c126d5cae8": {
+   "info": {
+    "airline": "trinity",
+    "name": "2027학년도수능할인프로모션",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-11-29",
+    "urls": [
+     "c126d5cae8"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-29"
+   }
   }
  },
  "slots": {
@@ -5911,10 +5951,11 @@
    "evening": "sent"
   },
   "2026-11-29": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-11-29T13:22:41+09:00",
+ "saved_at": "2026-11-29T18:23:43+09:00",
  "drops_day": "2026-11-29",
  "drops": {
   "BKK": {
@@ -5946,6 +5987,6 @@
    "date": "2026-11-27"
   }
  },
- "weekly": "2026-11-22",
+ "weekly": "2026-11-29",
  "admin_failed": "2026-11-29"
 }
