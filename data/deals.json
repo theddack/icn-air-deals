@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T09:14:02+09:00",
+ "generated_at": "2026-11-29T13:18:17+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -9,19 +9,19 @@
  "baseline_first_seen": "2026-10-15T10:12:09+09:00",
  "stats": {
   "queries": 120,
-  "failed_queries": 0,
-  "rss_items": 2556,
+  "failed_queries": 1,
+  "rss_items": 2166,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1670,
+  "outlet_items": 1759,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 88,
   "articles": 977,
-  "new_articles": 2,
+  "new_articles": 0,
   "deals": 217
  },
  "deals": [
