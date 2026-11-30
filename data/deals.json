@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T18:16:01+09:00",
+ "generated_at": "2026-11-30T22:17:35+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,18 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2383,
+  "rss_items": 2527,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2056,
+  "outlet_items": 1906,
   "outlet_new_articles": 0,
-  "outlet_enriched": 0,
+  "outlet_enriched": 1,
   "mail_articles": 14,
   "mail_new_articles": 0,
-  "articles_with_summary": 93,
-  "articles": 1025,
-  "new_articles": 1,
+  "articles_with_summary": 94,
+  "articles": 1029,
+  "new_articles": 4,
   "deals": 223
  },
  "deals": [
@@ -1318,7 +1318,7 @@
    "iata": [],
    "agencies": [],
    "event_name": "숙박세일페스타",
-   "headline": "가평군, 하반기 숙박세일 페스타 16억5천만 원 소비 효과",
+   "headline": "“가평서 자고, 먹고, 즐겼다”… 숙박세일 페스타 큰 성과",
    "sale_start": "2026-11-22",
    "sale_end": null,
    "travel_start": null,
@@ -1349,8 +1349,44 @@
    "first_published": "2026-10-16",
    "last_published": "2026-11-30",
    "first_seen": "2026-10-16T08:56:42+09:00",
-   "last_seen": "2026-11-30T17:59:55+09:00",
+   "last_seen": "2026-11-30T22:17:35+09:00",
    "articles": [
+    {
+     "title": "“가평서 자고, 먹고, 즐겼다”… 숙박세일 페스타 큰 성과",
+     "outlet": "경인종합일보",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrd1ozMU1lN2dlUm5lcHRLbE1QTXhUVU14WVNjbjdzeTI1R2llNEJ2eHQtUDdWdnlMY0U3Z004Y1ZSV09SZGpQd1pPdlRvYi1PNDdja0JJSXlYNzJpbzljNWRrbnBLLVJsM3RkdVUxa1JoUdIBckFVX3lxTFBrd1ozMU1lN2dlUm5lcHRLbE1QTXhUVU14WVNjbjdzeTI1R2llNEJ2eHQtUDdWdnlMY0U3Z004Y1ZSV09SZGpQd1pPdlRvYi1PNDdja0JJSXlYNzJpbzljNWRrbnBLLVJsM3RkdVUxa1JoUQ?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "가평 숙박세일 페스타, 숙박 소비 16억5천만원 기록",
+     "outlet": "숙박매거진",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NclNkY21oQmd2dkxPLVhpN1ltSU5HMXNYMWFKRHo1ZFlLSTNramtIa2E3T1VzZi16SVRnenRuYTZ1R3BkamdNZGtqcERnNTZ6NWxFeXVKVElLVWt0UHhWYWpjU0lHa2NNeUFYUlBRVWc?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "[가평 소식] ‘2026년 하반기 가평군 숙박세일 페스타’ 큰 성과 외",
+     "outlet": "이뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tUmdXSXp5UXJheGtGcEhWOVZPcTE1WnZSYmNRUWRyMTluMDBCVUV5d3JGVEdfS2FfcTlqN0l5YlFHQWdOTkxlRzVZZlo4MUpVYkZrRGNWRWp2dGk4SXFkWmg4TlJ4aXFrRG1na3ZfbULSAXRBVV95cUxNRGV6Q09WYzBFR0JRRkllbmtNdDFiRDQ1alJQbThaci01SFVIdGJiU1Y1ZzdReW9XWkstYTA2Rk5vNE9TdjlEZWxxODZGek1yaEpuQmFnVGYwZ3JfOUR1RXowMUdIakR1RE91SThGM2F5S2RpVg?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "가평군, 숙박세일 페스타 소비액 16억5천만원 달성",
+     "outlet": "전국매일신문",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BaVZicVZPcTVuc3llTWc5MENNdmpFUTc2WWFlcjNVT0F5QXRkUHdLWVpadzNsd1VuYWU2R3VtU3FNdkpYVkF3V0Y1ZmF6REx3b0NuV1paRzFRbVBrMlRaT1BNdnNYYnpFb1pmdXBB?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "가평군 숙박세일 페스타 큰 성과 이뤄",
+     "outlet": "국제뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51UFlFd1hwbjJrTjRKemdsNFNRNF9mOFM5MlptT3FUVUdXUzBDU3MxX29uc19nTXZ4akJtNFhkWHgyRUZkOEpsN29aSEJ5RzluVHMyMk9INmFsR2dmcGpyNXdGby1GdTgzZjFQMUR3?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "가평군 숙박세일 페스타 큰 성과",
+     "outlet": "경기도민일보 미디어",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02X0x5UTdOc0hhZTFoVFhVTzVqRUh1cVY2cVJGbUNtUnZMYU1vZ3liVldXeHV5cWdYMlY4NWVwV1gwbGh3LXRoRkQ1MjVsTzc4RC1RV1dTTW9NdFZwOVdTYVc0RVFQdFI2TWc?oc=5",
+     "published": "2026-11-30"
+    },
     {
      "title": "가평군, 하반기 숙박세일 페스타 16억5천만 원 소비 효과",
      "outlet": "경기인저널",
@@ -1361,6 +1397,30 @@
      "title": "가평군 \"하반기 숙박세일 페스타 2만5000여명 이용\"",
      "outlet": "뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82RnRtWjNsZW82SDJUcURaZUlmQVgxYzJFNmFhSHIzQVUtWlI3QVlIMXpteUtNTVctQWZrOW01eEswNzRZWlZBUGZCc3VZTExwS1VydzhCLWViZmI0V0EwZdIBeEFVX3lxTE5PcjBBVUM1UVlUbEJuWEJ2ZHlGSDVxV3ItTTl0Vm5NemlnOENXaDFISTZWMkZoTzFQeW50ZnpaRy04cTBZa0N2czhLYlFra05SWHZSM1ZCVHlOVFNqNDlwQTd6T1ZmZm5JWnFsOGRpeGxocHpsV2xhNQ?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "'가평 숙박세일 페스타' 지역경제 활성화 효과 '톡톡'",
+     "outlet": "동행미디어 시대",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvMlZ2UVM2X3Uta2t5WlNWNGFCbTRRdHZqYmpzTWFBai1ZbC1LN2JKMkM4Vi1sTHM2UXVTYThXUDRDMFgzOWk2WmRha2lJQ0gwdVhmLVRHVldUeWtfaVE?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "가평군 숙박세일 페스타, 숙박 소비액 16억 5천만 원…체류형 관광 활성화",
+     "outlet": "뉴스21 통신",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3RlN6YktPZmxLa3kxeUNSeEtTWWFIQlZnYUNJaVpTX3NlLUFSMUlEVF9RTGpDV001Zm5TWnlYTmUyRXprWnVabGRmQmJvUjE0Z1ZZSWd3?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "“가평서 자고, 먹고, 즐겼다”… 숙박세일 페스타 성과 커",
+     "outlet": "문화일보",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4dU1MVWpNM2xkM3AxN29pYUE3eGxGaEx0ODZHN3hwRzNrQTNJV0RvTzdlVHBIN19LT3BlSHZ0UjFHZXdvYk5aQnpZeUxHTzNp?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "가평군 숙박세일 페스타, 소비액 16억5000만원…체류형 관광 활성화",
+     "outlet": "아이뉴스24",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VcXRJaXZyLWJPRXY4OEpkV0dQVEp2OWJLeDhibXN5T1Z6TENQQ2puem1zNzRZNFJTWF9peFF4bG5rVmZ2TTlrR01pdw?oc=5",
      "published": "2026-11-30"
     },
     {
@@ -9459,7 +9519,7 @@
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "에어아시아, 운항 25주년 맞아 전 노선·전 좌석 기본 운임 25% 할인",
+   "headline": "에어아시아, 전 좌석·전 노선 25% 할인 프로모션",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -9468,6 +9528,10 @@
     {
      "origin": "인천(ICN)",
      "destination": "쿠알라룸푸르(KUL)"
+    },
+    {
+     "origin": null,
+     "destination": "인천(ICN)"
     }
    ],
    "regions": [],
@@ -9475,12 +9539,12 @@
    "conflicts": [],
    "evidence": {
     "discount": {
-     "title": "에어아시아, 운항 25주년 맞아 전 노선·전 좌석 기본 운임 25% 할인",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjNXd4WThrcEljczhZcU1FVnYydmk2cTNTX1pCQmFxTEllVVZORlJGMF9OMlY4TWZHZWxQd2g2dUVJZEhJbmdsZWkwRWQzZG1vQmdaSzlaNFV3RWFaM2FKUEYybFNjWXk1RFow?oc=5"
+     "title": "에어아시아, 전 좌석·전 노선 25% 할인 프로모션",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kTUh3TzJZamFMcEcxVmRhVE9WcHh6QWNfZ3RoS0xfMU03MHRLVHpTVkVBT2haeFNjd09ZV3V3YnhtYWJBV2tqeEF1T1MzZ25WTjJWTGxlRVBPTnBEdTl0cjc5SlBpTjcxVHhvY1RSSjg?oc=5"
     },
     "route": {
-     "title": "TTL뉴스 요약문: 일부 지정 시간에는 인천-쿠알라룸푸르 노선 항공권을 추가 할인한다.",
-     "url": "http://www.ttlnews.com/news/articleView.html?idxno=3167646"
+     "title": "트래블데일리 요약문: 인천 직항 노선은 물론 에어아시아의 인기 간편 환승 노선까지 모두 아우르는 혜택이며, 여기에 더해 최초 1회…",
+     "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72854"
     }
    },
    "from_icn": "unknown",
@@ -9489,8 +9553,14 @@
    "first_published": "2026-11-30",
    "last_published": "2026-11-30",
    "first_seen": "2026-11-30T13:18:13+09:00",
-   "last_seen": "2026-11-30T17:59:55+09:00",
+   "last_seen": "2026-11-30T22:17:35+09:00",
    "articles": [
+    {
+     "title": "에어아시아, 전 좌석·전 노선 25% 할인 프로모션",
+     "outlet": "트래블데일리",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kTUh3TzJZamFMcEcxVmRhVE9WcHh6QWNfZ3RoS0xfMU03MHRLVHpTVkVBT2haeFNjd09ZV3V3YnhtYWJBV2tqeEF1T1MzZ25WTjJWTGxlRVBPTnBEdTl0cjc5SlBpTjcxVHhvY1RSSjg?oc=5",
+     "published": "2026-11-30"
+    },
     {
      "title": "에어아시아, 운항 25주년 맞아 전 노선·전 좌석 기본 운임 25% 할인",
      "outlet": "퍼블릭뉴스통신",
@@ -9854,7 +9924,7 @@
    "first_published": "2026-11-30",
    "last_published": "2026-11-30",
    "first_seen": "2026-11-30T13:18:13+09:00",
-   "last_seen": "2026-11-30T13:18:13+09:00",
+   "last_seen": "2026-11-30T22:17:35+09:00",
    "articles": [
     {
      "title": "한화리조트 평창, 올인원 겨울 패키지 ‘스노우 플레이 IN 평창’ 출시…최대 45% 할인",
@@ -9866,6 +9936,12 @@
      "title": "한화리조트 평창, ‘스노우 플레이 IN 평창’ 출시…최대 45% 할인",
      "outlet": "스마트경제",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oRHpNa0VRbjA2V003c093cFRuWnVlSFFlN3RWVkR3elQ0ZllUU2NyR0tndWFtRkJvM2FQbDBHOEdvUTN2WXZ4Nk5fc3V5Zld6VUlOOTVVTFIycFpTblQyaGNnZEp5NVd6Qy0ybjhfay0?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "숙박·조식·스키장 이용권 한 번에 ‘최대 45% 할인’… 한화리조트 평창, 겨울 올인원 패키지 출시",
+     "outlet": "지이코노미",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xUWVoQVk0aGtSbmRmUTJxVGNQVTlfTHk0S0ZOakYwdVp1WnBTTzhjM3ZjcnhQdlNFZmFieDFCZy1pMHMwcTRqdXpqaFhpb1lsVlRvUmswX1ZPMGJfNy1DdEwtcG9hdnM?oc=5",
      "published": "2026-11-30"
     },
     {
