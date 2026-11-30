@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:18:13+09:00",
+ "generated_at": "2026-11-30T17:59:55+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,21 +10,91 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2434,
+  "rss_items": 2464,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2031,
+  "outlet_items": 2053,
   "outlet_new_articles": 0,
-  "outlet_enriched": 2,
+  "outlet_enriched": 1,
   "mail_articles": 14,
-  "mail_new_articles": 1,
-  "articles_with_summary": 92,
-  "articles": 1008,
-  "new_articles": 30,
-  "deals": 221
+  "mail_new_articles": 0,
+  "articles_with_summary": 93,
+  "articles": 1024,
+  "new_articles": 16,
+  "deals": 223
  },
  "deals": [
+  {
+   "id": "jinair-8c897dbd9c",
+   "airline_id": "jinair",
+   "airline": "진에어",
+   "airlines_mentioned": [
+    "진에어"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.jinair.com/",
+   "iata": [
+    "LJ"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "진에어, 겨울철 코트룸 서비스 재개…탑승객 20% 할인",
+   "sale_start": "2026-12-01",
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "진에어, 1일부터 외투보관 서비스 운영...20% 할인",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42NnM1WlAyOHJFM2NOMUJQYTQ2QmlOMHI1UllvV0cwRHlWNWRSajhfQ1RISXo4S0RYZlVOZTRMQ2tvN3llLUJsUnJCWjdqcHREb255bzQydjd0XzJ2UUVlTENIUnRvZw?oc=5"
+    },
+    "discount": {
+     "title": "진에어, 겨울철 코트룸 서비스 재개…탑승객 20% 할인",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mT21nVzdQZlBsemRnazBWUHl6aF8wLVoyOHRsd1BJSmw5QThVM0pIZ3puQlZOV090dkZEbnNGV0pZVDNUYnRyOE5PWUZUOXFjRWlqVTg0V0o3RERoUzFTeWlWdnFaSG8xd1dnTWdBM2Q1UEHSAXdBVV95cUxQNTNMQXZTb2VUdXVQZGxjd1JaZzNiTTlMZVNSWkZzU2VuanZEeXRqcHg4T2F1eGk0eXRnLVBaWWlfUllZb2pZNEhDWm4zd2VYWUlGYkxqX1ZVbjBhaS1McER4ZFFrWlNhQWU2YnNZcnhwaFBGR1RrMA?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "20% 할인",
+   "verification": "news",
+   "first_published": "2026-11-30",
+   "last_published": "2026-11-30",
+   "first_seen": "2026-11-30T17:59:55+09:00",
+   "last_seen": "2026-11-30T17:59:55+09:00",
+   "articles": [
+    {
+     "title": "진에어, 겨울철 코트룸 서비스 재개…탑승객 20% 할인",
+     "outlet": "인사이트코리아",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mT21nVzdQZlBsemRnazBWUHl6aF8wLVoyOHRsd1BJSmw5QThVM0pIZ3puQlZOV090dkZEbnNGV0pZVDNUYnRyOE5PWUZUOXFjRWlqVTg0V0o3RERoUzFTeWlWdnFaSG8xd1dnTWdBM2Q1UEHSAXdBVV95cUxQNTNMQXZTb2VUdXVQZGxjd1JaZzNiTTlMZVNSWkZzU2VuanZEeXRqcHg4T2F1eGk0eXRnLVBaWWlfUllZb2pZNEhDWm4zd2VYWUlGYkxqX1ZVbjBhaS1McER4ZFFrWlNhQWU2YnNZcnhwaFBGR1RrMA?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "진에어, 1일부터 외투보관 서비스 운영...20% 할인",
+     "outlet": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42NnM1WlAyOHJFM2NOMUJQYTQ2QmlOMHI1UllvV0cwRHlWNWRSajhfQ1RISXo4S0RYZlVOZTRMQ2tvN3llLUJsUnJCWjdqcHREb255bzQydjd0XzJ2UUVlTENIUnRvZw?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "진에어, 12월 1일부터 외투 보관 서비스…탑승객 20% 할인",
+     "outlet": "인더뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HTmw0VU11dEdkcEtPb3h1TUw5YjlwLS1MR0VPTmQ3T2tCZjFUakpxR2REbzA4TW42enMwYmc0bXp5S3pRVVctMEpQYTU0REFNTlloMXVuRFdTOHNYWDJ0V1NMSG4?oc=5",
+     "published": "2026-11-30"
+    }
+   ],
+   "status": "upcoming"
+  },
   {
    "id": "h-accor-db61177ccc",
    "airline_id": "h-accor",
@@ -1279,7 +1349,7 @@
    "first_published": "2026-10-16",
    "last_published": "2026-11-30",
    "first_seen": "2026-10-16T08:56:42+09:00",
-   "last_seen": "2026-11-30T13:18:13+09:00",
+   "last_seen": "2026-11-30T17:59:55+09:00",
    "articles": [
     {
      "title": "가평군 숙박세일 페스타 큰 성과 이뤄",
@@ -1294,9 +1364,21 @@
      "published": "2026-11-30"
     },
     {
+     "title": "가평군, 하반기 숙박세일 페스타 16억5천만 원 소비 효과",
+     "outlet": "경기인저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NeWJxUEdqZ3pScC1CV0VFMTM1NEtMODdkTUdVbmpFUmRKeE13M2tJTFVQT21pMlJwcF9keGg5RkM0QW8zaHBMR1JTMTVURHZER2s4ZGl5aGFDNmtUclNoZkdPRnA?oc=5",
+     "published": "2026-11-30"
+    },
+    {
      "title": "가평군 \"하반기 숙박세일 페스타 2만5000여명 이용\"",
      "outlet": "뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82RnRtWjNsZW82SDJUcURaZUlmQVgxYzJFNmFhSHIzQVUtWlI3QVlIMXpteUtNTVctQWZrOW01eEswNzRZWlZBUGZCc3VZTExwS1VydzhCLWViZmI0V0EwZdIBeEFVX3lxTE5PcjBBVUM1UVlUbEJuWEJ2ZHlGSDVxV3ItTTl0Vm5NemlnOENXaDFISTZWMkZoTzFQeW50ZnpaRy04cTBZa0N2czhLYlFra05SWHZSM1ZCVHlOVFNqNDlwQTd6T1ZmZm5JWnFsOGRpeGxocHpsV2xhNQ?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "'가평 숙박세일 페스타' 지역경제 활성화 효과 '톡톡'",
+     "outlet": "동행미디어 시대",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvMlZ2UVM2X3Uta2t5WlNWNGFCbTRRdHZqYmpzTWFBai1ZbC1LN2JKMkM4Vi1sTHM2UXVTYThXUDRDMFgzOWk2WmRha2lJQ0gwdVhmLVRHVldUeWtfaVE?oc=5",
      "published": "2026-11-30"
     },
     {
@@ -9376,7 +9458,7 @@
    "status": "undated"
   },
   {
-   "id": "airasia-981542c9c2",
+   "id": "airasia-a6e0302381",
    "airline_id": "airasia",
    "airline": "에어아시아",
    "airlines_mentioned": [
@@ -9431,12 +9513,18 @@
    "first_published": "2026-11-30",
    "last_published": "2026-11-30",
    "first_seen": "2026-11-30T13:18:13+09:00",
-   "last_seen": "2026-11-30T13:18:13+09:00",
+   "last_seen": "2026-11-30T17:59:55+09:00",
    "articles": [
     {
      "title": "에어아시아, 운항 25주년 맞아 전 노선·전 좌석 기본 운임 25% 할인",
      "outlet": "퍼블릭뉴스통신",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjNXd4WThrcEljczhZcU1FVnYydmk2cTNTX1pCQmFxTEllVVZORlJGMF9OMlY4TWZHZWxQd2g2dUVJZEhJbmdsZWkwRWQzZG1vQmdaSzlaNFV3RWFaM2FKUEYybFNjWXk1RFow?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "에어아시아, 전 노선 25% 할인",
+     "outlet": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BdEl4SXF3UXdseHdyT2ZQT1BQRVNxTU5RMlZFeWQ5MmhIQmZfX0MzVHY1ZUN4eUxlOG1qVGo4dGNwX3pObG5lX1VjTmV4cjROOFFBZXFGNmhTOGZpVWJLb1NiVk1NLXFnOUxV?oc=5",
      "published": "2026-11-30"
     },
     {
@@ -9450,12 +9538,18 @@
      "outlet": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fWXBBVWtIUW1QUnVyVW43OExCd1ZJZWlXUFlaSmN1cjl1OXoyblNJU0Jvd01MWEV0TnRxbzhWdjNNTjRxX2dVQzFja3VpanltME50aUFxOFdyU00ySzJzZw?oc=5",
      "published": "2026-11-30"
+    },
+    {
+     "title": "에어아시아 \"운항 25주년 기념, 25% 할인 특가 항공권 판매\"",
+     "outlet": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8tQWdGck1ZVnBuOG5HbHhZRk9tZFo4QURwWEpWQll1ZnlDbGh2RE41T0dlMGtGOFJYWFhFZnZIWjduN19LMXFQUQ?oc=5",
+     "published": "2026-11-30"
     }
    ],
    "status": "undated"
   },
   {
-   "id": "h-nol-709e854f5d",
+   "id": "h-nol-2b9b8b178f",
    "airline_id": "h-nol",
    "airline": "놀(야놀자)",
    "airlines_mentioned": [
@@ -9495,7 +9589,7 @@
    "first_published": "2026-11-30",
    "last_published": "2026-11-30",
    "first_seen": "2026-11-30T13:18:13+09:00",
-   "last_seen": "2026-11-30T13:18:13+09:00",
+   "last_seen": "2026-11-30T17:59:55+09:00",
    "articles": [
     {
      "title": "NOL, NOLDAY서 겨울 국내외 미식 여행 특가…3분기 '미식' 관심도 전년比 18.0%↑",
@@ -9528,6 +9622,12 @@
      "published": "2026-11-30"
     },
     {
+     "title": "NOL, 겨울 미식 여행 기획전…국내 숙소 최대 83% 할인",
+     "outlet": "뉴스티앤티",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JMUJHdVR0WjBfY3I1MF9XTnk2em5qNjVQYVIwdkJFYTViUWpfZkMyQWZwX3VHd3gzUkI0cnA3WEh3aWpfbW9MblNhZFozS04xc2pITFpkV1dndWFtZ1lDQ1lzc0l1MGR4bHc?oc=5",
+     "published": "2026-11-30"
+    },
+    {
      "title": "NOL, 겨울 미식 여행 기획전…국내외 숙소·항공권 할인",
      "outlet": "공감신문",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlOWt0MWV6SXFsY2lFU2tIUnQxZlVaN1dRSjdxLWdmYWc0cS0yTzZQNEJxRTQ1dmFEUVVyZi05Z05yXzB2cEdhaG9CRlZnbFU4V0NMYlhVaXZCYl9ySEpvT0NTRGgyMU9K?oc=5",
@@ -9537,6 +9637,72 @@
      "title": "NOL, 겨울 제철 미식 여행 기획전…국내외 숙소 최대 83% 할인",
      "outlet": "BBS불교방송",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UaDhlZ202eGNvSWtqcy1PVWJiajY1QmVXZFIwLVVzaGNWbFdvU0pGZHctS2MwS0xiZGQyV3p2RGVGd1YtU2lNTXFqenR1NWR1VWVqOExaT3BQNDRqWGUyZFZOa25NQkNJMWdz?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "NOL, 겨울엔 맛따라 여행간다… NOLDAY서 국내외 미식 여행 특가",
+     "outlet": "일간대한뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iUWUtSTFOZFZCQmJoWmgtOFo2QllPYzAzQ2FxU1RxMG9IV00yRzRhZGNlc3hSRmNvUFVNalBxa1BSRC0zeWJYa2REZWJoUF9wb0F4STJrSFpxS0RZc3hFSzJjQUNlTVk?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "NOL, 겨울 미식여행 기획전…국내 숙소 최대 83% 할인",
+     "outlet": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRV21jb3pzZFFBeHpfeVh5MGc0NkhPVGlDb3pLaTVJRkhtaFRUejZvcXZVZ1FrMDVsejlIUnBhaTJHQnBvWTgzZnJSVV9vMGZKUnBoYlBWdExndw?oc=5",
+     "published": "2026-11-30"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "jejuair-4450bef1c5",
+   "airline_id": "jejuair",
+   "airline": "제주항공",
+   "airlines_mentioned": [
+    "제주항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.jejuair.net/",
+   "iata": [
+    "7C"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "“부산서 마닐라로 뜬다”… 제주항공, 반값 특가 쏜다",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "매일경제 기업 요약문: … 주 5회 운항… 최대 50% 할인 국적사 단독 노선만 15개로 확대 구축 부산발 승객 143만 돌파… 탑승…",
+     "url": "https://www.mk.co.kr/news/business/12221593"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "최대 50%",
+   "verification": "news",
+   "first_published": "2026-11-30",
+   "last_published": "2026-11-30",
+   "first_seen": "2026-11-30T17:59:55+09:00",
+   "last_seen": "2026-11-30T17:59:55+09:00",
+   "articles": [
+    {
+     "title": "“부산서 마닐라로 뜬다”… 제주항공, 반값 특가 쏜다",
+     "outlet": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBndDBfR1hVLWxjRXNtYV94SHNSeEVzcWhENDctbUtaVnlGZnFZb2dhVG1SNzRXS1ZKX0IzNktyWmR6ajRIQXc?oc=5",
      "published": "2026-11-30"
     }
    ],
@@ -9581,7 +9747,7 @@
    "first_published": "2026-11-30",
    "last_published": "2026-11-30",
    "first_seen": "2026-11-30T13:18:13+09:00",
-   "last_seen": "2026-11-30T13:18:13+09:00",
+   "last_seen": "2026-11-30T17:59:55+09:00",
    "articles": [
     {
      "title": "모두투어, 2027년 설 연휴 해외여행 예약 동향 공개… 일본·동남아·중국 등 근거리 비중 78% 차지",
@@ -9593,6 +9759,12 @@
      "title": "모두투어, 2027 설 황금연휴 겨냥 해외여행 특가전",
      "outlet": "스트레이트뉴스",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rYl9ieGwzbkg2Z05LN0hVMTVWdWZYdV9UX01nb183dlRYXzhJa1dya0lLWDNZZE9xSkVPQW5rUUkzYUd5TkxBV0c3UVp6RkNDMGZKRUIxYnZPMlZZOHRNc2dfanpCZWlOV00wS1cxLXlsSzTSAXdBVV95cUxNVlpLVDVLNEg1OXFxV004eW03Zy1Qc2ZJNWp6bjhfLWhBYW1jSFVfb1daeUs3cjVBeThRV01CSVJKQzJ6Q0wwWTZ3Z0RtLXV6V1gxZmJZa2x3NlZsTkFReGVWVHdKcURZb0hfXzlRdWF2aHdkQjg4Zw?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "모두투어, 2027년 설 여행 특가…일본·동남아 예약 64.3%",
+     "outlet": "뉴스인사이드",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByRnB4bFRpcXdMaXJ2SEdIUGgtbV84MlpVMlM5WmtqOGtqM1dNRnhzTC1IRzRHRF94SUNBYTZ1bF9XZ21vZ3FtQ25fYVdGTzNFWWRfOE9LVlZ0QUUtMmg5SDB3SzFrc0ZpNjVwX0VB?oc=5",
      "published": "2026-11-30"
     },
     {
