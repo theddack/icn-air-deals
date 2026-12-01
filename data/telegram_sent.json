@@ -3956,22 +3956,6 @@
     "closing_today": "2026-11-19"
    }
   },
-  "h-other-b419f023c1": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-02",
-    "dests": [],
-    "last": "2026-11-19",
-    "urls": [
-     "b419f023c1"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-19"
-   }
-  },
   "h-other-243c112e17": {
    "info": {
     "airline": "h-other",
@@ -4496,27 +4480,6 @@
    },
    "kinds": {
     "new": "2026-11-17"
-   }
-  },
-  "h-yeogi-ee482ed1b3": {
-   "info": {
-    "airline": "h-yeogi",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-02",
-    "dests": [],
-    "last": "2026-11-23",
-    "urls": [
-     "6f0cd1a610",
-     "831657e05b",
-     "c23d91c799",
-     "cfe6ff19b6",
-     "ee482ed1b3",
-     "fb415c68bb"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-23"
    }
   },
   "h-hanatour-037de37291": {
@@ -6194,6 +6157,180 @@
    "kinds": {
     "new": "2026-12-01"
    }
+  },
+  "h-other-b419f023c1": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-02",
+    "dests": [],
+    "last": "2026-11-19",
+    "urls": [
+     "b419f023c1"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-19",
+    "closing_tomorrow": "2026-12-01"
+   }
+  },
+  "h-yeogi-ee482ed1b3": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-02",
+    "dests": [],
+    "last": "2026-11-23",
+    "urls": [
+     "40b5735965",
+     "6f0cd1a610",
+     "831657e05b",
+     "8eabb835b9",
+     "c23d91c799",
+     "cfe6ff19b6",
+     "ee482ed1b3",
+     "fb415c68bb"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-23",
+    "closing_tomorrow": "2026-12-01"
+   }
+  },
+  "jinair-5cfcf047c3": {
+   "info": {
+    "airline": "jinair",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-13",
+    "dests": [
+     "여수",
+     "제주"
+    ],
+    "last": "2026-12-01",
+    "urls": [
+     "305c8f5038",
+     "392f3ab5e9",
+     "5cfcf047c3",
+     "7dbd09291e",
+     "8bc4d321eb",
+     "cf2ece28b6"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-01"
+   }
+  },
+  "h-other-2ba9726f20": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-11-30",
+    "urls": [
+     "2ba9726f20"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-01"
+   }
+  },
+  "multi-64932b5c93": {
+   "info": {
+    "airline": "multi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-01",
+    "urls": [
+     "64932b5c93"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-01"
+   }
+  },
+  "multi-60cff0f9b7": {
+   "info": {
+    "airline": "multi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [
+     "마카오"
+    ],
+    "last": "2026-12-01",
+    "urls": [
+     "60cff0f9b7"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-01"
+   }
+  },
+  "jejuair-eae14e2094": {
+   "info": {
+    "airline": "jejuair",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [
+     "마닐라"
+    ],
+    "last": "2026-12-01",
+    "urls": [
+     "255fa97d5b",
+     "2fe03da136",
+     "57fd43e253",
+     "6e75bd3dba",
+     "9d3cdde182",
+     "9ff72500c6",
+     "eae14e2094"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-01"
+   }
+  },
+  "h-myrealtrip-6cb33f4323": {
+   "info": {
+    "airline": "h-myrealtrip",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-01",
+    "urls": [
+     "11862fb75c",
+     "6cb33f4323",
+     "838b3e2254",
+     "e2dd7f5de6"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-01"
+   }
+  },
+  "h-other-29b632989d": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-01",
+    "urls": [
+     "29b632989d"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-01"
+   }
   }
  },
  "slots": {
@@ -6226,10 +6363,11 @@
    "evening": "sent"
   },
   "2026-12-01": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-01T09:20:10+09:00",
+ "saved_at": "2026-12-01T18:24:42+09:00",
  "drops_day": "2026-12-01",
  "drops": {
   "BKK": {
