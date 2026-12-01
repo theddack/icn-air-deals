@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:16:07+09:00",
+ "generated_at": "2026-12-01T22:17:36+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2327,
+  "rss_items": 2590,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2185,
-  "outlet_new_articles": 1,
+  "outlet_items": 2059,
+  "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 97,
-  "articles": 1045,
-  "new_articles": 16,
-  "deals": 227
+  "articles": 1050,
+  "new_articles": 5,
+  "deals": 230
  },
  "deals": [
   {
@@ -1043,7 +1043,7 @@
    "first_published": "2026-10-21",
    "last_published": "2026-11-30",
    "first_seen": "2026-10-21T23:28:51+09:00",
-   "last_seen": "2026-11-30T22:17:35+09:00",
+   "last_seen": "2026-12-01T22:17:36+09:00",
    "articles": [
     {
      "title": "“가평서 자고, 먹고, 즐겼다”… 숙박세일 페스타 큰 성과",
@@ -1109,6 +1109,12 @@
      "title": "“가평서 자고, 먹고, 즐겼다”… 숙박세일 페스타 성과 커",
      "outlet": "문화일보",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4dU1MVWpNM2xkM3AxN29pYUE3eGxGaEx0ODZHN3hwRzNrQTNJV0RvTzdlVHBIN19LT3BlSHZ0UjFHZXdvYk5aQnpZeUxHTzNp?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "가평군 숙박세일 페스타, 숙박 소비액 16억5000만원 기록",
+     "outlet": "경기평화신문",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XU201YVFfMXh4YWhYREV3WFJvOE5Ec3VKTnNadE50dy1LWDhKTFRGSDZUOUpWV21NTmozNGNtdmdHREJLMVNWRDJn?oc=5",
      "published": "2026-11-30"
     },
     {
@@ -8692,6 +8698,60 @@
    "status": "undated"
   },
   {
+   "id": "multi-77acb41183",
+   "airline_id": "multi",
+   "airline": "여러 브랜드",
+   "airlines_mentioned": [
+    "메리어트",
+    "IHG",
+    "아코르"
+   ],
+   "kind": "mixed",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Save Up to 65% With Travel Tuesday Hotel Deals from Brands Like Marriott, IHG, and Fairmont",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Save Up to 65% With Travel Tuesday Hotel Deals from Brands Like Marriott, IHG, and Fairmont",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmYXFuSmJiSFJHUmY3Zjd2T0RRTXJkY3VWVlpmSk90b042WV9LWnpCaDhFY1NqWHU0MjBGY3hzSHEwTHVrSWdDQUNuMkd2RG5Ka3ZnR3RUek9tem9iMWd6dHdOU0ctbmFaRjRyckF2WkdvbFZmVmV3LXVB?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 65%",
+   "verification": "news",
+   "first_published": "2026-12-01",
+   "last_published": "2026-12-01",
+   "first_seen": "2026-12-01T22:17:36+09:00",
+   "last_seen": "2026-12-01T22:17:36+09:00",
+   "articles": [
+    {
+     "title": "Save Up to 65% With Travel Tuesday Hotel Deals from Brands Like Marriott, IHG, and Fairmont",
+     "outlet": "Condé Nast Traveler",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmYXFuSmJiSFJHUmY3Zjd2T0RRTXJkY3VWVlpmSk90b042WV9LWnpCaDhFY1NqWHU0MjBGY3hzSHEwTHVrSWdDQUNuMkd2RG5Ka3ZnR3RUek9tem9iMWd6dHdOU0ctbmFaRjRyckF2WkdvbFZmVmV3LXVB?oc=5",
+     "published": "2026-12-01"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-nol-2b9b8b178f",
    "airline_id": "h-nol",
    "airline": "놀(야놀자)",
@@ -8983,6 +9043,87 @@
    "category": "flight",
    "section": "domestic",
    "route": "domestic",
+   "route_text": "대구~제주",
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "domestic",
+   "official_url": "https://www.jinair.com/",
+   "iata": [
+    "LJ"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "진에어 제주행 특가…대구발 2만9600원·포항경주발 3만9200원부터",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [
+    {
+     "origin": "대구(TAE)",
+     "destination": "제주(CJU)"
+    }
+   ],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "진에어 제주행 특가…대구발 2만9600원·포항경주발 3만9200원부터",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HR1E0RWJFWFBBLTVMNkJXZEswR3hyZlJlUWVrY21tQmpuank0NWRXcU9kWjNxczJGQUZxeVFIajhCWTRRZ0FLNGJRRlpfSk4tU2hZYW1SbG5tQUR1UXJpd1FuYnJ0S2h4OTU1OUFCYw?oc=5"
+    },
+    "route": {
+     "title": "진에어 제주행 특가…대구발 2만9600원·포항경주발 3만9200원부터",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HR1E0RWJFWFBBLTVMNkJXZEswR3hyZlJlUWVrY21tQmpuank0NWRXcU9kWjNxczJGQUZxeVFIajhCWTRRZ0FLNGJRRlpfSk4tU2hZYW1SbG5tQUR1UXJpd1FuYnJ0S2h4OTU1OUFCYw?oc=5"
+    }
+   },
+   "from_icn": "no",
+   "discount": "3만9200원부터",
+   "verification": "news",
+   "first_published": "2026-12-01",
+   "last_published": "2026-12-01",
+   "first_seen": "2026-12-01T13:18:16+09:00",
+   "last_seen": "2026-12-01T22:17:36+09:00",
+   "articles": [
+    {
+     "title": "진에어 제주행 특가…대구발 2만9600원·포항경주발 3만9200원부터",
+     "outlet": "경북일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HR1E0RWJFWFBBLTVMNkJXZEswR3hyZlJlUWVrY21tQmpuank0NWRXcU9kWjNxczJGQUZxeVFIajhCWTRRZ0FLNGJRRlpfSk4tU2hZYW1SbG5tQUR1UXJpd1FuYnJ0S2h4OTU1OUFCYw?oc=5",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "“2만원대 항공권으로 제주 눈꽃·동백꽃 여행”…진에어, 국내선 10개 노선 연말 특가",
+     "outlet": "더게이트",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzeF9faHFKSmpkSDNLa0tMa3hzYkduWG8tLXkxbmR5YkJoZDVrMWNud2M0Vk9FOGpEbXF2NElOWHk4X2g5Z1l1ZHFkekFHSWUzaTllRmhXOVhtMlpFdVI0cWQ3VUhQVWsw0gFsQVVfeXFMT0RUU1pObFFsWDQzSTcxUVdQSExEU3NDRDZ0bG9kekRGQ2w2YTRNNFJDNmh0V0Zyam5wVWFUSmpuaEtZclJyaXRKUlQyVzZyV2MtWmFtQkx0UXRPd0NCUzEtbHRUY2QxUlVfOU9v?oc=5",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "연말 여행객 공략 나선 진에어…국내선 2만원대 특가",
+     "outlet": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3LTlUMkJLVXYtN0RUNnVVVk1rcGNwZ1ZfSGluQmNOQ1VtUFpURXNPRDVCSjlIMGh5Vk0yS1ZNdXZzU3F1WDRVZ0pFZHY1d2YwLTNXZ3R3NXhWQdIBVEFVX3lxTE5wRENYb3N6bE1aUnZJeTRJcWpyMkJyWDNzSHRPakFTLV9OZ0dFRDVHeUc0Z19qZEtRSzFTRzZaSE5UU0NjclBhNnpEcTZDNTRNYnNlOA?oc=5",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "진에어, 연말 국내선 특가 항공권 판매..제주 편도 2만원대",
+     "outlet": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE93dXN5WHhkLXRiYXpKelhsSTZUa01Cd1huZk5fWGVzZzBPb1FvV0g4MDl5LTNBemNxWkwtVXl5R0xSUQ?oc=5",
+     "published": "2026-12-01"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "jinair-0b415939ef",
+   "airline_id": "jinair",
+   "airline": "진에어",
+   "airlines_mentioned": [
+    "진에어"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "domestic",
+   "route": "domestic",
    "route_text": null,
    "scope": null,
    "lang": "ko",
@@ -9023,7 +9164,7 @@
    "verification": "news",
    "first_published": "2026-12-01",
    "last_published": "2026-12-01",
-   "first_seen": "2026-12-01T13:18:16+09:00",
+   "first_seen": "2026-12-01T18:16:07+09:00",
    "last_seen": "2026-12-01T18:16:07+09:00",
    "articles": [
     {
@@ -9036,18 +9177,6 @@
      "title": "진에어, 연말 국내선 10개 노선 특가…제주행 2만원대부터",
      "outlet": "https://www.ppss.kr/",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04a0RJZlNUX2dzOG5SVTZ0WG5oZ2UzTHFxM2tOcE5JdXBkb1diVjFGWkFnNk9MbW01QzloaXZSeVByeGJ2X0NCOHlIU0gwRGlZSEJocXYxQmZ3Uk52MWFYdmdKVjk?oc=5",
-     "published": "2026-12-01"
-    },
-    {
-     "title": "연말 여행객 공략 나선 진에어…국내선 2만원대 특가",
-     "outlet": "더팩트",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3LTlUMkJLVXYtN0RUNnVVVk1rcGNwZ1ZfSGluQmNOQ1VtUFpURXNPRDVCSjlIMGh5Vk0yS1ZNdXZzU3F1WDRVZ0pFZHY1d2YwLTNXZ3R3NXhWQdIBVEFVX3lxTE5wRENYb3N6bE1aUnZJeTRJcWpyMkJyWDNzSHRPakFTLV9OZ0dFRDVHeUc0Z19qZEtRSzFTRzZaSE5UU0NjclBhNnpEcTZDNTRNYnNlOA?oc=5",
-     "published": "2026-12-01"
-    },
-    {
-     "title": "진에어, 연말 국내선 특가 항공권 판매..제주 편도 2만원대",
-     "outlet": "브레이크뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE93dXN5WHhkLXRiYXpKelhsSTZUa01Cd1huZk5fWGVzZzBPb1FvV0g4MDl5LTNBemNxWkwtVXl5R0xSUQ?oc=5",
      "published": "2026-12-01"
     }
    ],
@@ -9147,6 +9276,55 @@
      "title": "Seattle’s Edgewater Hotel Deal Saves Up to 30% on 2027 Stays",
      "outlet": "deeparrival.com",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaF8zTm1BaEZKMURTNW51Q3dfdzliZVo0U3pVc2xDSVdWQThSZTJMQmZQeTl0ckVQZ2RxZXFtWFh0T2VrN3RvVFNkUnNqMjZLeTd0TE9nblNEVk41TldMTXR6NU1QVGxuWDBBZ2hNWm5TTmVpUDZ5bnpveFN0Q0VkRElqZUtiaEs2UTVLZw?oc=5",
+     "published": "2026-12-01"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-0dbc2bc4b2",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "[출발확정] 싱가포르 5일 완전특가 전일관광 에메랄드힐 오셔너리움 슈퍼트리쇼 4성호텔 NO쇼핑",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "싱가포르"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-01",
+   "last_published": "2026-12-01",
+   "first_seen": "2026-12-01T22:17:36+09:00",
+   "last_seen": "2026-12-01T22:17:36+09:00",
+   "articles": [
+    {
+     "title": "[출발확정] 싱가포르 5일 완전특가 전일관광 에메랄드힐 오셔너리움 슈퍼트리쇼 4성호텔 NO쇼핑",
+     "outlet": "판다랭크",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1COGNnNFNXQzZnWkd1YVk1NkRjT0hBdVdLRW9telBRQzlyVUZ0aFhISWJTR3NnVE1mTE5BWHJfRlExeGxkZ180?oc=5",
      "published": "2026-12-01"
     }
    ],
