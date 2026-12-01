@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:53:55+09:00",
+ "generated_at": "2026-12-01T09:14:03+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2269,
+  "rss_items": 2064,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1872,
+  "outlet_items": 1975,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 94,
-  "articles": 1015,
-  "new_articles": 5,
-  "deals": 219
+  "articles": 1017,
+  "new_articles": 2,
+  "deals": 221
  },
  "deals": [
   {
@@ -8516,6 +8516,58 @@
    "status": "undated"
   },
   {
+   "id": "h-other-2ba9726f20",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "This Editor-Loved Saatva Mattress Rivals Hotel Beds—and It’s 20% Off for Cyber Monday",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "This Editor-Loved Saatva Mattress Rivals Hotel Beds—and It’s 20% Off for Cyber Monday",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1NBY2R3RWdZVUFBMy0zQUhIUDhVVkVYRVljaWVBS3Q5WHdGMlFCNkZfZjdwaFI3V200aUhqUVp4R2ExZ3hMQ1lXVENHUXNONzFzeVAtdUFSYThlTHhscF9zd0FqMldNc3Qxc1hMZ01LN0dSTllrSm1yYXktM3JwVWc0UmR3WWxvcTFRTWt6Rkk?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "20% 할인",
+   "verification": "news",
+   "first_published": "2026-11-30",
+   "last_published": "2026-11-30",
+   "first_seen": "2026-12-01T09:14:03+09:00",
+   "last_seen": "2026-12-01T09:14:03+09:00",
+   "articles": [
+    {
+     "title": "This Editor-Loved Saatva Mattress Rivals Hotel Beds—and It’s 20% Off for Cyber Monday",
+     "outlet": "ELLE",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1NBY2R3RWdZVUFBMy0zQUhIUDhVVkVYRVljaWVBS3Q5WHdGMlFCNkZfZjdwaFI3V200aUhqUVp4R2ExZ3hMQ1lXVENHUXNONzFzeVAtdUFSYThlTHhscF9zd0FqMldNc3Qxc1hMZ01LN0dSTllrSm1yYXktM3JwVWc0UmR3WWxvcTFRTWt6Rkk?oc=5",
+     "published": "2026-11-30"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-other-77078de666",
    "airline_id": "h-other",
    "airline": "브랜드 미확인",
@@ -8557,6 +8609,58 @@
      "title": "These Cyber Monday Hotel Deals Are the Best Ways to Save Big on Upcoming Travel—But Hurry",
      "outlet": "Condé Nast Traveler",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sMjljUFhjV0xDZjBMbTdGV3F6SUVNRTAxNFRaZE4yeHZUY3lzS0wtQlhsY3FkbEIxYUF3NzZUSE5zNkN5SFRMN1d4YzRYdU5tNTBNVE9FTU5KOTZBdHkwN0xXYnVvQ1FXMlRSMWlNbkpuQy1JTjJR?oc=5",
+     "published": "2026-12-01"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-29b632989d",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Seattle’s Edgewater Hotel Deal Saves Up to 30% on 2027 Stays",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Seattle’s Edgewater Hotel Deal Saves Up to 30% on 2027 Stays",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaF8zTm1BaEZKMURTNW51Q3dfdzliZVo0U3pVc2xDSVdWQThSZTJMQmZQeTl0ckVQZ2RxZXFtWFh0T2VrN3RvVFNkUnNqMjZLeTd0TE9nblNEVk41TldMTXR6NU1QVGxuWDBBZ2hNWm5TTmVpUDZ5bnpveFN0Q0VkRElqZUtiaEs2UTVLZw?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 30%",
+   "verification": "news",
+   "first_published": "2026-12-01",
+   "last_published": "2026-12-01",
+   "first_seen": "2026-12-01T09:14:03+09:00",
+   "last_seen": "2026-12-01T09:14:03+09:00",
+   "articles": [
+    {
+     "title": "Seattle’s Edgewater Hotel Deal Saves Up to 30% on 2027 Stays",
+     "outlet": "deeparrival.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaF8zTm1BaEZKMURTNW51Q3dfdzliZVo0U3pVc2xDSVdWQThSZTJMQmZQeTl0ckVQZ2RxZXFtWFh0T2VrN3RvVFNkUnNqMjZLeTd0TE9nblNEVk41TldMTXR6NU1QVGxuWDBBZ2hNWm5TTmVpUDZ5bnpveFN0Q0VkRElqZUtiaEs2UTVLZw?oc=5",
      "published": "2026-12-01"
     }
    ],
