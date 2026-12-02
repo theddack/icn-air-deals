@@ -6158,47 +6158,6 @@
     "new": "2026-12-01"
    }
   },
-  "h-other-b419f023c1": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-02",
-    "dests": [],
-    "last": "2026-11-19",
-    "urls": [
-     "b419f023c1"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-19",
-    "closing_tomorrow": "2026-12-01"
-   }
-  },
-  "h-yeogi-ee482ed1b3": {
-   "info": {
-    "airline": "h-yeogi",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-02",
-    "dests": [],
-    "last": "2026-11-23",
-    "urls": [
-     "40b5735965",
-     "6f0cd1a610",
-     "831657e05b",
-     "8eabb835b9",
-     "c23d91c799",
-     "cfe6ff19b6",
-     "ee482ed1b3",
-     "fb415c68bb"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-23",
-    "closing_tomorrow": "2026-12-01"
-   }
-  },
   "jinair-5cfcf047c3": {
    "info": {
     "airline": "jinair",
@@ -6331,13 +6290,182 @@
    "kinds": {
     "new": "2026-12-01"
    }
+  },
+  "h-other-b419f023c1": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-02",
+    "dests": [],
+    "last": "2026-11-19",
+    "urls": [
+     "b419f023c1"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-19",
+    "closing_tomorrow": "2026-12-01",
+    "closing_today": "2026-12-02"
+   }
+  },
+  "h-yeogi-ee482ed1b3": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-02",
+    "dests": [],
+    "last": "2026-11-23",
+    "urls": [
+     "40b5735965",
+     "6f0cd1a610",
+     "831657e05b",
+     "8eabb835b9",
+     "c23d91c799",
+     "cfe6ff19b6",
+     "ee482ed1b3",
+     "fb415c68bb"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-23",
+    "closing_tomorrow": "2026-12-01",
+    "closing_today": "2026-12-02"
+   }
+  },
+  "trinity-44da0fed79": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-13",
+    "dests": [],
+    "last": "2026-12-02",
+    "urls": [
+     "0b64a7e743",
+     "2a8b18aecd",
+     "44da0fed79"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-02"
+   }
+  },
+  "h-other-074c4a0bd6": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-11-30",
+    "urls": [
+     "074c4a0bd6"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-02"
+   }
+  },
+  "multi-77acb41183": {
+   "info": {
+    "airline": "multi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-01",
+    "urls": [
+     "77acb41183"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-02"
+   }
+  },
+  "h-other-0dbc2bc4b2": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-01",
+    "urls": [
+     "0dbc2bc4b2"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-02"
+   }
+  },
+  "h-other-e95927ac0e": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-01",
+    "urls": [
+     "e95927ac0e"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-02"
+   }
+  },
+  "h-other-0e6fa3afc0": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-01",
+    "urls": [
+     "0e6fa3afc0"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-02"
+   }
+  },
+  "h-marriott-351fa15a6a": {
+   "info": {
+    "airline": "h-marriott",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-02",
+    "urls": [
+     "351fa15a6a"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-02"
+   }
+  },
+  "h-other-156b9c4182": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-02",
+    "urls": [
+     "156b9c4182"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-02"
+   }
   }
  },
  "slots": {
-  "2026-11-24": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-11-25": {
    "morning": "sent",
    "evening": "sent"
@@ -6365,19 +6493,14 @@
   "2026-12-01": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-02": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-01T18:24:42+09:00",
- "drops_day": "2026-12-01",
+ "saved_at": "2026-12-02T09:20:00+09:00",
+ "drops_day": "2026-12-02",
  "drops": {
-  "BKK": {
-   "price": 411600,
-   "date": "2026-11-01"
-  },
-  "SIN": {
-   "price": 397300,
-   "date": "2026-11-01"
-  },
   "RMQ": {
    "price": 365100,
    "date": "2026-11-07"
