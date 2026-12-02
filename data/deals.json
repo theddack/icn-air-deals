@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:16:04+09:00",
+ "generated_at": "2026-12-02T22:17:33+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2383,
+  "rss_items": 2393,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2176,
+  "outlet_items": 2039,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 101,
-  "articles": 1076,
-  "new_articles": 6,
-  "deals": 230
+  "articles": 1080,
+  "new_articles": 4,
+  "deals": 231
  },
  "deals": [
   {
@@ -2445,12 +2445,18 @@
    "first_published": "2026-12-02",
    "last_published": "2026-12-02",
    "first_seen": "2026-12-02T09:14:04+09:00",
-   "last_seen": "2026-12-02T18:16:04+09:00",
+   "last_seen": "2026-12-02T22:17:33+09:00",
    "articles": [
     {
      "title": "트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
      "outlet": "신아일보",
      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090203",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인",
+     "outlet": "뷰티트래블뉴스",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOEEzcng5dF9SZGxNRVBMeTN1bmprbzdwcVRhY0V3RG13NHBEaHl4SlFCSFZuZ0pDYnNYNTVqTVQ4VHNEVXlWbEh3dHowQUdYX2x1Q1R4SDN2b2JRMXFXZUQzclVFMFY1aXhVeGk2YWhLSnFUUWR1NDhRbHRpNmdUZzVEcGxOUQ?oc=5",
      "published": "2026-12-02"
     },
     {
@@ -7870,6 +7876,58 @@
    "status": "undated"
   },
   {
+   "id": "h-other-af830d6db0",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Hotels.com discount code for December: 50% off bookings today",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Hotels.com discount code for December: 50% off bookings today",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWoweWtlSVZ3SEJRWHBMSlhpT1BmNjByN2Z1R0tlLUZsMVEwSTY2bmN3WnYyU1lPcENNaUY3THBoNGRIZWVqV2IyRDFOS29XLThLaXUyWFVSWHdZYXBhdVFRdzVZOHRNUzRUSzNVRDNRRzZ2OG94VzNMeDhfMkRkdUsySS11UQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "50% 할인",
+   "verification": "news",
+   "first_published": "2026-11-30",
+   "last_published": "2026-11-30",
+   "first_seen": "2026-12-02T22:17:33+09:00",
+   "last_seen": "2026-12-02T22:17:33+09:00",
+   "articles": [
+    {
+     "title": "Hotels.com discount code for December: 50% off bookings today",
+     "outlet": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWoweWtlSVZ3SEJRWHBMSlhpT1BmNjByN2Z1R0tlLUZsMVEwSTY2bmN3WnYyU1lPcENNaUY3THBoNGRIZWVqV2IyRDFOS29XLThLaXUyWFVSWHdZYXBhdVFRdzVZOHRNUzRUSzNVRDNRRzZ2OG94VzNMeDhfMkRkdUsySS11UQ?oc=5",
+     "published": "2026-11-30"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "multi-64932b5c93",
    "airline_id": "multi",
    "airline": "여러 항공사",
@@ -8696,7 +8754,7 @@
    "first_published": "2026-11-18",
    "last_published": "2026-12-02",
    "first_seen": "2026-11-18T09:14:17+09:00",
-   "last_seen": "2026-12-02T18:16:04+09:00",
+   "last_seen": "2026-12-02T22:17:33+09:00",
    "articles": [
     {
      "title": "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
@@ -8714,6 +8772,12 @@
      "title": "트리니티항공, 연말 해외여행객 대상 항공권 할인 행사",
      "outlet": "인사이트코리아",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12SjFFbEFyRWNhLUl3dlU5Z25VcEEzaXB4Um9OaEcwQjViSHZwTnlBeXBFaWhqTkQ5bGplRkFDYjJKZVZYcll3Y1RPSFFkcnZkTDBmbExLZTZ2dUlBbFhSWkRsTG1zc1JsSFBmdTBFby1qeWvSAXdBVV95cUxPdDNlM210OTFoSmRUb1lyQWs0ejl1WUdjYldIMnVLRXpDTEhHa2lzR0ROMy00VmI0Mk0waEhVakhLajdCbVJjNXdCSG5oWGxDRHQxSlowSzlTczlTeDlfcWRtS0xMOFVOT1d5WWJCUjhreW1rS3BjNA?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "트리니티항공, 해외 노선 항공권 할인...문화·제휴 할인 ‘활짝’",
+     "outlet": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iRlN0V25XaHJsbTgtR1l4d0hxUVgzRmlSNU9UZVc2WGtscDN1YV9XOEJjTmkyZzB2azNJYTd1djlDdmdZeHQ0NkVKaGhqTVNWeVlFZzVaak9ZVjJySzJlX3pfVEJVSHZmaHZN?oc=5",
      "published": "2026-12-02"
     },
     {
@@ -15031,7 +15095,7 @@
    "first_published": "2026-11-10",
    "last_published": "2026-11-11",
    "first_seen": "2026-11-10T09:14:15+09:00",
-   "last_seen": "2026-12-01T18:16:07+09:00",
+   "last_seen": "2026-12-02T22:17:33+09:00",
    "articles": [
     {
      "title": "놀유니버스, 부산관광공사와 협력…“외국인 관광객에 숙소 10% 할인”",
@@ -15049,6 +15113,12 @@
      "title": "놀유니버스, 부산 숙소 1800곳 외국인 대상 10% 할인",
      "outlet": "인사이트코리아",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DeEp3aXZobm91cHNRbnhDNTlRXzI4UE5XZmUtRm1XVjZoZ25iV0RwTmZTTmNKYlNGckdtRkJqZTVNNWp3dHNjY1lNazFBOTBLbTkyd0t6TlJUYVVmZlF0YnVRekN4bzBET0duWDJnSF8yUHhBQjdZ0gF3QVVfeXFMTUN4Sndpdmhub3Vwc1FueEM1OVFfMjhQTldmZS1GbVdWNmhnbmJXRHBOZlNOY0piU0ZyR21GQmplNU01and0c2NjWU1rMUE5MEttOTJ3S3pOUlRhVWZmUXRidVF6Q3hvMERPR25YMmdIXzJQeEFCN1k?oc=5",
+     "published": "2026-11-10"
+    },
+    {
+     "title": "놀유니버스, 외국인 관광객 부산 유치 나서...숙소 10% 할인",
+     "outlet": "팝콘뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SVVpaYzNDUmFmczdoMDI5ZXpZTHdPZGwxelJvUVRXS3NZdUt6bzdyOTFWQTlpOUhfNlh0WDk5VUNXcF9BZlVzM1R6Sm0wMVhlOUlhbmNLSnlFQS1zZEhITmdMaFh3NnVTY0VlVU43QW5vZ9IBckFVX3lxTE1SVVpaYzNDUmFmczdoMDI5ZXpZTHdPZGwxelJvUVRXS3NZdUt6bzdyOTFWQTlpOUhfNlh0WDk5VUNXcF9BZlVzM1R6Sm0wMVhlOUlhbmNLSnlFQS1zZEhITmdMaFh3NnVTY0VlVU43QW5vZw?oc=5",
      "published": "2026-11-10"
     },
     {
