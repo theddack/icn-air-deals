@@ -3730,30 +3730,6 @@
     "new": "2026-11-17"
    }
   },
-  "h-hotelscom-d44500b120": {
-   "info": {
-    "airline": "h-hotelscom",
-    "name": "블랙프라이데이",
-    "sale_start": "2026-11-18",
-    "sale_end": "2026-12-03",
-    "dests": [],
-    "last": "2026-11-17",
-    "urls": [
-     "268935a376",
-     "552e9995de",
-     "5d2b04602c",
-     "8799111e71",
-     "a33fdcf8bf",
-     "d44500b120",
-     "e639c88592"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-16",
-    "upcoming_d1": "2026-11-17",
-    "start_today": "2026-11-18"
-   }
-  },
   "h-other-4c94d3f9df": {
    "info": {
     "airline": "h-other",
@@ -4681,22 +4657,6 @@
     "new": "2026-11-20"
    }
   },
-  "h-other-e8f2e26a93": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-03",
-    "dests": [],
-    "last": "2026-11-24",
-    "urls": [
-     "e8f2e26a93"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-24"
-   }
-  },
   "h-other-44d5589cc8": {
    "info": {
     "airline": "h-other",
@@ -5175,24 +5135,6 @@
     "last": "2026-11-27",
     "urls": [
      "43ded5791b"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-27"
-   }
-  },
-  "h-banyantree-8d23e84e4b": {
-   "info": {
-    "airline": "h-banyantree",
-    "name": "창사이래첫대규모타임세일",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-27",
-    "urls": [
-     "8d23e84e4b",
-     "c965ee9c9d",
-     "ecd07f6536"
     ]
    },
    "kinds": {
@@ -6419,28 +6361,6 @@
     "new": "2026-11-24"
    }
   },
-  "trinity-e281dceefc": {
-   "info": {
-    "airline": "trinity",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-13",
-    "dests": [],
-    "last": "2026-12-02",
-    "urls": [
-     "0b64a7e743",
-     "17b66ef804",
-     "2a8b18aecd",
-     "305354b3d9",
-     "44da0fed79",
-     "cce1089fd2",
-     "e281dceefc"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-02"
-   }
-  },
   "trinity-3b0da6c719": {
    "info": {
     "airline": "trinity",
@@ -6461,6 +6381,128 @@
     "new": "2026-11-25",
     "closing_tomorrow": "2026-11-28",
     "closing_today": "2026-11-29"
+   }
+  },
+  "trinity-b8d133f174": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-13",
+    "dests": [],
+    "last": "2026-12-02",
+    "urls": [
+     "0b64a7e743",
+     "0d8e08417b",
+     "17b66ef804",
+     "2a8b18aecd",
+     "305354b3d9",
+     "44da0fed79",
+     "8ea9a11c1e",
+     "b8d133f174",
+     "cce1089fd2",
+     "e281dceefc"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-02"
+   }
+  },
+  "h-hotelscom-d44500b120": {
+   "info": {
+    "airline": "h-hotelscom",
+    "name": "블랙프라이데이",
+    "sale_start": "2026-11-18",
+    "sale_end": "2026-12-03",
+    "dests": [],
+    "last": "2026-11-17",
+    "urls": [
+     "268935a376",
+     "552e9995de",
+     "5d2b04602c",
+     "8799111e71",
+     "9095493039",
+     "a33fdcf8bf",
+     "d44500b120",
+     "e639c88592"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-16",
+    "upcoming_d1": "2026-11-17",
+    "start_today": "2026-11-18",
+    "closing_tomorrow": "2026-12-02"
+   }
+  },
+  "h-other-e8f2e26a93": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-03",
+    "dests": [],
+    "last": "2026-11-24",
+    "urls": [
+     "e8f2e26a93"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-24",
+    "closing_tomorrow": "2026-12-02"
+   }
+  },
+  "h-banyantree-8d23e84e4b": {
+   "info": {
+    "airline": "h-banyantree",
+    "name": "창사이래첫대규모타임세일",
+    "sale_start": null,
+    "sale_end": "2026-12-03",
+    "dests": [],
+    "last": "2026-11-28",
+    "urls": [
+     "8d23e84e4b",
+     "bae3efa343",
+     "c965ee9c9d",
+     "ecd07f6536"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-27",
+    "closing_tomorrow": "2026-12-02"
+   }
+  },
+  "jinair-d031278d1e": {
+   "info": {
+    "airline": "jinair",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [
+     "제주"
+    ],
+    "last": "2026-12-02",
+    "urls": [
+     "d031278d1e"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-02"
+   }
+  },
+  "h-other-61108b8ca7": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-02",
+    "urls": [
+     "61108b8ca7"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-02"
    }
   }
  },
@@ -6494,10 +6536,11 @@
    "evening": "sent"
   },
   "2026-12-02": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-02T13:23:06+09:00",
+ "saved_at": "2026-12-02T18:23:23+09:00",
  "drops_day": "2026-12-02",
  "drops": {
   "RMQ": {
