@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:14:04+09:00",
+ "generated_at": "2026-12-02T13:18:28+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2602,
+  "rss_items": 2287,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2078,
+  "outlet_items": 2180,
   "outlet_new_articles": 1,
-  "outlet_enriched": 1,
+  "outlet_enriched": 2,
   "mail_articles": 14,
   "mail_new_articles": 0,
-  "articles_with_summary": 99,
-  "articles": 1060,
+  "articles_with_summary": 101,
+  "articles": 1070,
   "new_articles": 10,
-  "deals": 228
+  "deals": 229
  },
  "deals": [
   {
@@ -1215,7 +1215,7 @@
    "status": "live"
   },
   {
-   "id": "trinity-97cf966dd0",
+   "id": "trinity-f2fc15d8cb",
    "airline_id": "trinity",
    "airline": "트리니티항공",
    "airlines_mentioned": [
@@ -1287,39 +1287,15 @@
      "published": "2026-11-24"
     },
     {
-     "title": "트리니티항공-나고야 주부 국제공항, 인천-나고야 신규 취항 기념 공동 프로모션 운영",
-     "outlet": "디스커버리뉴스(DISCOVERYNEWS)",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94Q2x3RUtRYTlSYnpycnpVRlAySGZsY1JrVHZld0dHN2c5NkRJS1ZLaGFjbGxPSzBPS1VxSWJGY1hsZTRETWU4SXBPMEw3SHZoTEQzNDZ3anlpT2RES1U1dGRkelFHZ1UzUkVvdl95Xzg4UQ?oc=5",
-     "published": "2026-11-24"
-    },
-    {
      "title": "트리니티항공, 인천~나고야 항공권 할인... 철강협회, STS 산업발전세미나 개최 외 [시경Today-항공·소재·화학·배터리]",
      "outlet": "시장경제신문",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UZUNNWnhOcFFIdTBsRlVISmlRenRlYVJqdVMtN2phdzA3N3JaOGxfbmpXQWhFS3lpT09PYm1aODBiX0xtT051Q29lLVVlcXVmUFZKVFFzbG9XN2M3bjVQb1JoTDViSkZsd29rZW9SZDQ?oc=5",
      "published": "2026-11-24"
     },
     {
-     "title": "올겨울 ‘인천-나고야’ 노선 운임 부담 낮춘다···트리니티, 공동 프로모션 진행",
-     "outlet": "이뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ITWVUR0J0WTh4d2hlN3RNRE1KMjlLa0xRU09oZFpLV3dMRXFUa2p3V0ZrbU9zUDJ3ck1nWF93U2FBQ2dBVGtBSTNueDYtSkpub3Y4WnNpb1dpcmpwY2VHWmlESFFLZHZNOU9fRTA5TGjSAXRBVV95cUxPZklQaEVJZi05VlgxdF9TVFQ5bGxsRzd2YWREbnU4OHNmWEFJQ3pYVWZKNXNjalE0WDhuU3hrMVRwMlE0ZVl0ZXBxMEVOVzFMRVJtUVBtUDUtQW5hNnZWSUlkU202dTlEQnhjbnV5Y2YybVM5MA?oc=5",
-     "published": "2026-11-24"
-    },
-    {
-     "title": "트리니티항공, 인천~나고야 신규 취항 앞둬 항공권 할인",
-     "outlet": "뉴스프리존",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxbHRkb0xvZkhSdzNWb3U0WUJqcHFCcnItNm43dVY4UjgtNnAweTVia1FrVmNnS2RDSlc1U21hQ3ZlNFB0bFlIbnluUmo4cWFsYzZuS0RzZzNQRXVkbkk2Zml3OHlQM0dFSmZRdlhJV2xMT0XSAXdBVV95cUxNWklHSTFPZDIyQ0JpVERkVzF6RjZVcWtJNHMzTDBYQm5SYXRNV29sLUhqYU9WMDAxWWt5SjFITGxsZ3gxS2QtTkU3Y1pmbGk3OFJqVHBXa19oR2xSVldYMXVpVjRyR0tmblFvZmdQVWowbTVzTkxzUQ?oc=5",
-     "published": "2026-11-24"
-    },
-    {
      "title": "트리니티항공, 나고야 주부 국제공항과 공동 프로모션 실시",
      "outlet": "오늘경제",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jdTVDWUJhQnJhbm1RZlJnUDlnSGdxT2RpWkE5VlFQWkl3YWtLaU82VVk3T0tNeEdMbnI5Q2JZSW5nV0thdDFCRkNJblRibTFlckZ5Y0ZyQUQzMUZFRUEza3FDZFcybjRVM3JzZVpCZkJKQ0E?oc=5",
-     "published": "2026-11-24"
-    },
-    {
-     "title": "트리니티항공, 인천~나고야 신규 취항 앞두고 할인 프로모션",
-     "outlet": "인사이트코리아",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xR1otS0xPRG9tSFMxRnFPYkNNRTJTbHpaUGMzMWRQU0pIcGNudDhhLV9sOFVKaXl2eGlfdS1STGtuSG5BdHhVZ1JPLWdYVGpwUlF6cUhTSk9reG01dWt6aWF0S1BWeFFnOGx4Z3dJSFZ2TnfSAXdBVV95cUxOczFCT1VTdzhWd3ctdE1SVnhQU21JbUYwdTNHd250bjRHT2FueFZpMktMUUg2dV9pS1YzRFFaNWdHR3Z3c2NkSk5abF9zWFBFbHZfdm5JZ0MxQUU4UThCZkFfV3paR2ttZjZUaHN5ZHlDN19iNzdwYw?oc=5",
      "published": "2026-11-24"
     },
     {
@@ -1335,33 +1311,9 @@
      "published": "2026-11-24"
     },
     {
-     "title": "트리니티항공, 인천~나고야 취항 앞두고 할인",
-     "outlet": "비건뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oSzFsNEdHMjVGTS1nam9DaWh0UVY3MnlpWHVSYzN0d21KbTZaLVNpMTFCMUEwRS1Xd0dxNnUtelZVdEVJcUM4YXNPQXVobHZlREdXZVZ4YmxseFR5VHZ4eVk0eGJUQQ?oc=5",
-     "published": "2026-11-24"
-    },
-    {
-     "title": "트리니티항공, 인천~나고야 신규 취항 기념…항공권 프로모션",
-     "outlet": "서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RZGRYUWU0RnVXQ0NZUXVnYUtDVmhmb3hyQzE1ZThGblpJZnhPRTFoNExmTEI1SFZwT1J3S0V6blp4SEEydmtTZU5neTI3OEZXaE9XUFNlb01sSFVuV2tnVXZSYTc?oc=5",
-     "published": "2026-11-24"
-    },
-    {
-     "title": "트리니티항공, 인천~나고야 신규 취항 기념 항공권 할인",
-     "outlet": "이코노미스트",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96bjlXVkhsZHE5dml6dnV0MnMtaW1WMHEwZERfNWpMdnlJN041YTFyTnNoQ0VCWXk2OHFsT1hEcXFBTldtYThyT3dSeFo4Y2tKenlRMmtnWjZLNGNTV3g1TS13?oc=5",
-     "published": "2026-11-24"
-    },
-    {
      "title": "[대구소식]트리니티항공, 日 나고야공항과 공동 프로모션 등",
      "outlet": "뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwdTV4MnZLdUwyNDIydGNBb0k5dG13UURHRzR6ZzdGWjVESEI4aGstMDN6QVVrWHFlODF4OVktdEM0dHNlUjY2bTJxZU4wU3FJVTdKd2NrcGczSVdTU2ZOZtIBeEFVX3lxTE8teUgxT3JMeEpZemFVeHdvcmhUMW9VRWpva1RLMTJBMk5XVmVGNVJsU2xPdDVyYW5HdUpEbWtQWncyaTlWVnkxYTZ2dGFTcTd3WmpqYkFlVlhNOVNRUlV3ejVBU3RteXBQQWxvUlBvUy1mWW51SHJfag?oc=5",
-     "published": "2026-11-24"
-    },
-    {
-     "title": "트리니티항공, 인천-나고야 신규 취항 기념 항공권 할인",
-     "outlet": "브릿지경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DU0JOam8zRkNaTHUxU2h4NFcwTmxaZENxMzJGbU1RU3lNdWVhdDhESEpid3N2MG12NTVaMjdUbFhtbE1nSTI5T2dieFQ2ekNqMlNqYTNXVmRFUQ?oc=5",
      "published": "2026-11-24"
     }
    ],
@@ -2443,7 +2395,7 @@
    "status": "live"
   },
   {
-   "id": "trinity-44da0fed79",
+   "id": "trinity-e281dceefc",
    "airline_id": "trinity",
    "airline": "트리니티항공",
    "airlines_mentioned": [
@@ -2493,7 +2445,7 @@
    "first_published": "2026-12-02",
    "last_published": "2026-12-02",
    "first_seen": "2026-12-02T09:14:04+09:00",
-   "last_seen": "2026-12-02T09:14:04+09:00",
+   "last_seen": "2026-12-02T13:18:28+09:00",
    "articles": [
     {
      "title": "트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
@@ -2508,9 +2460,33 @@
      "published": "2026-12-02"
     },
     {
+     "title": "트리니티항공, 항공권 할인에 현지 관광 혜택까지…겨울 특가 진행",
+     "outlet": "ER 이코노믹리뷰",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82UEVYb2M2dW96cTFzMGpUNnZUdm4wRkdoLTRmZm9OTXlqMWVZYlJrbjN6ZVVKem05TlFWYVo0T2I2ZmFhbXRMVkMwZWRDMDV2am5CR3NuWENhbnlsNjU1UGViX1NnZDJqRXRubQ?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "트리니티항공, 오는 13일까지 해외 노선 항공권 혜택… 최대 12% 할인",
+     "outlet": "컨슈머타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9saXNGX1RaQTJmbXpuTFJ2ejVCZXdVWWZ4a1FwS2s1QVpLeXNjUm1ER3BOQzZNSG1fRWdTd1lGaENKcEVZVVZtZmw1M1hqZGZLdUVNMk51YVVhZTk3TUxMV2tfSEN3SFdLWnc?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
+     "outlet": "BBS불교방송",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15NjVXcmtlbTJ1MzhWTF81VUJib1otRUhDaGR2QnhrQm9ENTZZcHRvMjNKWXZyZF8wRU9YLTdtNFZ2VkE4VEMtaHc1aTliY3hTZUpob09uNDZIbng1eF91aWhHcWNvN2Qtclo0?oc=5",
+     "published": "2026-12-02"
+    },
+    {
      "title": "트리니티항공, 해외항공권 할인 프로모션...최대 12% 혜택",
      "outlet": "싱글리스트",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sWkRnTjJnZmpiYXJjYVVSQXFTZHQ1ckYxRXFvcmtnYzFVZGRPQ1lUX3BVVWdDYXNRZW42b1lqbXRycWhwWlhXeG9ub3lQWFljdm1rLVl3UlJoTHFPWkE3MmlTUk1YUQ?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BS1labnFZUnZwcVNtdHp4ZjRIZ1ljUXdUa3hZbzQzc2Ffa2x2NjYzem96UG5FeFFkRFhrTGRsVEt5Q0VUd1phYjhkeVdWdkotbGR3NGpNMnBBeHhJS2tCQ9IBeEFVX3lxTE1RRWxwTmFpX25OOFc4b3ZmUHFzZlhFYXlpdGlkQWlpaTB2RkRRbUlyUktQMmpFMjJSSFdaQjBxRE1BMWhneU5MVTFLcGduVWZPVDdTczE4Q01zRERITXg4SUpsZEdfbmhhNzZkZkZZQWJNSkE3eEdfdg?oc=5",
      "published": "2026-12-02"
     }
    ],
@@ -4318,126 +4294,6 @@
      "outlet": "Rus Tourism News",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY3ZPdGJMWnJpbVJldUpHVnNDQ29EQ05oUUJqc281WE0xNkhxY3F6OU5mNk1DV3RnX3FFWFNMdEkwb0I0TVRYSXRydm50OHhnWXNjUTgwVFlWRVlrUmx4Vmo2Wmd1YURZQnRXbE1ZUURPd29GeVpNcTRESU03VEhLckd3QmFuR1F3b1BlY0ZyYmFldHBJdUFybTgyanp0bnM3Z2NGRmNVcFJwQTQ?oc=5",
      "published": "2026-11-20"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "trinity-99e3752e03",
-   "airline_id": "trinity",
-   "airline": "트리니티항공",
-   "airlines_mentioned": [
-    "트리니티항공"
-   ],
-   "kind": "domestic",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.twayair.com/",
-   "iata": [
-    "TW"
-   ],
-   "agencies": [],
-   "event_name": "항공권 할인 제공",
-   "headline": "트리니티항공, 페이팔 결제 항공권 최대 9% 할인… 해외 7개 지역 대상",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "트리니티항공, 페이팔 결제 항공권 최대 9% 할인… 해외 7개 지역 대상",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQanZWU0hwckVJOVVDOXE1djFRMlhOYWRrcDczcllqa1JOMnF4ZnI3LVpWQ0VZbVhfaHdJNGZ3XzB2NC1RelViVTUtbjFWV1Vhak85bXRUNUMwaFZPZEk3MFlHbFp5OHFrNVFWY1I3U0Uyd2F0YThwdzdtb3FlNEs1UVY1T3BNWVE?oc=5"
-    }
-   },
-   "from_icn": "unknown",
-   "discount": "최대 9%",
-   "verification": "news",
-   "first_published": "2026-11-18",
-   "last_published": "2026-11-21",
-   "first_seen": "2026-11-18T09:14:17+09:00",
-   "last_seen": "2026-11-29T22:17:31+09:00",
-   "articles": [
-    {
-     "title": "트리니티항공, 페이팔 결제 항공권 최대 9% 할인… 해외 7개 지역 대상",
-     "outlet": "여행레저신문",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQanZWU0hwckVJOVVDOXE1djFRMlhOYWRrcDczcllqa1JOMnF4ZnI3LVpWQ0VZbVhfaHdJNGZ3XzB2NC1RelViVTUtbjFWV1Vhak85bXRUNUMwaFZPZEk3MFlHbFp5OHFrNVFWY1I3U0Uyd2F0YThwdzdtb3FlNEs1UVY1T3BNWVE?oc=5",
-     "published": "2026-11-21"
-    },
-    {
-     "title": "트리니티항공, 페이팔 손잡고 해외발 항공권 최대 9% 할인",
-     "outlet": "쿠키뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZVDdkWE5xQU1JTWNxQlgzWDUyNjNIY2pOT1Jva0IzMkh2RUdnTTViQ1hGcUpYTWZtUkREM0Z4SFZDSUUzdnctamNXdFg3cVdwLUl6TDFlZnJWcnUtZFlPLS0zWQ?oc=5",
-     "published": "2026-11-21"
-    },
-    {
-     "title": "트리니티항공, 페이팔 손잡고 해외 고객 항공권 할인…“한국 여행 더 편리하게”",
-     "outlet": "데일리스포츠한국",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQc1huUWtmUTFYdjFPM1dKMHQtQmtZUVcxOGh3TTJBYklCNHJNZW5Ca0VzZGROMUFkR01GUFR1UU9wVDVQLTN2SG5Jajc0NDNDOGJPOWxTT3VlMFZqeFJweVNPMDM2bzdDOVh0bDlZbV9BcGpNLWI0QVpsc9IBf0FVX3lxTE1uRnhKd0h1Zl9ydGFKWTV2dTVWQ2loS1p4dVF0WGI3dThzTmwwREVjRTZzaEJKX0UwNHdjT2Q1S2gxTXloTlNJNjBYZWZCTkdoSU5xQjNncWIxaFlTak5KWGNOa0xQakZCbF9LcVgxbGJNZGlNMHRsMnpwd21KczQ?oc=5",
-     "published": "2026-11-18"
-    },
-    {
-     "title": "트리니티항공, 페이팔과 손잡고 ‘인바운드 여객’ 잡는다…항공권 최대 9% 할인",
-     "outlet": "인더스트리뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKMDNDZTlTbGxyOVBvTVJQN09kVDZOTzY1dFNXNzBIcFR3VTdwaE9BYkpNV2lnX29KYVpTUGRXZWFWOTZ6VWtmZVktLXBZR3ZzVk5DWGZMUXI0LVh0Q2pkNGFBa2M3YnE2aEkyQXBQN2h0QQ?oc=5",
-     "published": "2026-11-18"
-    },
-    {
-     "title": "트리니티항공, 페이팔 결제 시 항공권 최대 9% 할인...해외 고객 공략",
-     "outlet": "중앙이코노미뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mallDSFNGaFl5Qmd5VzNucnRjRVVMT2VnQUI1OWl5RUZjZkR0OUVDQzRvTUtzOEplbEpUZUc2XzMwcS1neXp0Um1Yb1FpaTBwR01VZENlOUVDRTBmbVZGNjhtVW56c3NJR3I5cU16N1hNQQ?oc=5",
-     "published": "2026-11-18"
-    },
-    {
-     "title": "트리니티항공, 간편결제 '페이팔'과 맞손…방한객 항공권 할인",
-     "outlet": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZTW1JWmJlZm91VkU5Z0NERDhKRHV6VVJzNnpXTWRQbUFMSGNMQWhMSVZWOFl5WkN3Z0JZX1pWR1htVTUzbzdLRW1fWnZnVGVxcktZOHVqTTVoX2cwUHBaMGU3eVY?oc=5",
-     "published": "2026-11-18"
-    },
-    {
-     "title": "트리니티항공, 페이팔과 제휴…해외 고객 항공권 최대 9% 할인",
-     "outlet": "서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRUk5ZUdfSFQzc1NaWnlpenZleklqcFItOVJ2ZGhuVlpRUnl5UC1EOHVpY2FISTJVV2JMOHFrNEwwSkpEQzYyeXNtVVFBWlZCX3lOeVBiT0x6UzhfSnhkejlsTmw?oc=5",
-     "published": "2026-11-18"
-    },
-    {
-     "title": "트리니티항공, 페이팔 손잡고 해외 고객 유치...\"항공권 할인 제공\"",
-     "outlet": "팍스경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GdlI1MjlQd1hSZ0Nta0wydkt0WVZyZGhRWWVqbk5Telk5eFRyTlZrNENpaEpreHdKVS1XSmhkVC1uTmpLVDBYZVhRUHE1UG93T01xTU50NEZiYXVQa1JjeV9jVWU2dVE?oc=5",
-     "published": "2026-11-18"
-    },
-    {
-     "title": "트리니티항공, 페이팔 결제 시 항공권 최대 9% 할인",
-     "outlet": "이코노미스트",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvcmRIOU1XVDg3LUh6amp0SmJZWFZVSVB4VUFxZGlhbkdrQTZZR2piV1hFNlNyZWZMRVlVYWhSNDBQS3dqbTRzMEdpQ0lHdHh4Yzh3Q0NyVjRmZ29MVThmbXB3?oc=5",
-     "published": "2026-11-18"
-    },
-    {
-     "title": "트리니티항공, 페이팔 결제 시 항공권 최대 9% 할인…해외 고객 대상",
-     "outlet": "뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QTldFejJlbmtJRVBFNldaOEJPQlM2T3o4MTRoanBRMDdSdXZyVkxQLVBjTy1WMk9wbjVtckR5WFU1WEZ2WDRycDlpNGczeWJLS3ZzeU00cE12d3ppS0E?oc=5",
-     "published": "2026-11-18"
-    },
-    {
-     "title": "트리니티항공, 페이팔 손잡고 해외 고객 항공권 할인",
-     "outlet": "위메이크뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZdkJEaUUxR2taWGdOWFlwR2UzdXVUTkJ0S0dQUndWQmJTdUswTG9TZUlrUlMyZ3FjUTB2STluc2hCQ29fVkpzQldWbXUxam5RVnc0MXNmTFRBU3M?oc=5",
-     "published": "2026-11-18"
-    },
-    {
-     "title": "한국 오는 외국인 항공권 최대 9% 할인…트리니티항공, 페이팔과 제휴",
-     "outlet": "헤럴드경제",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xNktyNEZZdjJyOUxscmQ3a1BabXhfOXFKYTQ1OERBR0ktc240VEloMEhma2xqQ2tJSmgzTUJfY3VyeE84X2lLMGZvd0V3NjlsZVFlM2dR?oc=5",
-     "published": "2026-11-18"
     }
    ],
    "status": "undated"
@@ -8374,76 +8230,6 @@
    "status": "undated"
   },
   {
-   "id": "h-myrealtrip-6cb33f4323",
-   "airline_id": "h-myrealtrip",
-   "airline": "마이리얼트립",
-   "airlines_mentioned": [
-    "마이리얼트립"
-   ],
-   "kind": "platform",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "hotel",
-   "official_url": "https://www.myrealtrip.com/",
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "연말 여행 경비 확 줄인다… 마이리얼트립, 최대 57% 할인 기획전",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "연말 여행 경비 확 줄인다… 마이리얼트립, 최대 57% 할인 기획전",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xMnhscEJzTWZpUW9ObDhwZ2lpdFlwekRwMFhkcnliT0lMSnZhRnBPdUthWVUwWDFPRjBpaXlOLWdidWtQZ2taZ0NXMl93ZHNxeWdfaVplMUNNRE5UZ0FvTlh4T3pKUmU5Zld1cA?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 57%",
-   "verification": "news",
-   "first_published": "2026-12-01",
-   "last_published": "2026-12-01",
-   "first_seen": "2026-12-01T13:18:16+09:00",
-   "last_seen": "2026-12-01T18:16:07+09:00",
-   "articles": [
-    {
-     "title": "연말 여행 경비 확 줄인다… 마이리얼트립, 최대 57% 할인 기획전",
-     "outlet": "뉴스탭",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xMnhscEJzTWZpUW9ObDhwZ2lpdFlwekRwMFhkcnliT0lMSnZhRnBPdUthWVUwWDFPRjBpaXlOLWdidWtQZ2taZ0NXMl93ZHNxeWdfaVplMUNNRE5UZ0FvTlh4T3pKUmU5Zld1cA?oc=5",
-     "published": "2026-12-01"
-    },
-    {
-     "title": "마이리얼트립, 연말·겨울 여행 기획전 '마리특' 개최…장바구니 결제 시 추가 할인",
-     "outlet": "IT타임스",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90VldJTmtobFF2eHVrZGY4Yl84RVJqV21fbl9xY3d4R3BFSW5sQzJMRzYzSnIyeF9DVjdObUhaT1VQTGZUN2Z0WDFYNDhvNlk5R1pBR1puaHNnTVdvaVJuQ0hWMVdjVl9Z?oc=5",
-     "published": "2026-12-01"
-    },
-    {
-     "title": "\"숙소·투어 한 번에 결제\"…마이리얼트립, 5% 추가 할인",
-     "outlet": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TeGc4SlRvZUh6Vm85ckJ5T3ozQmJ5X25ZemhjMUcxU3FSMlJmT1FSNk53Smh5WGxaQTJhcnVtWUl3TWU2ejBPN3MwZlJSZEYzZi0yZEhubW00bUF5UkJaTA?oc=5",
-     "published": "2026-12-01"
-    },
-    {
-     "title": "마이리얼트립, 겨울 여행 특가전…최대 57% 할인",
-     "outlet": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IdU1aZEEwQ200Z21PbFl4bmdsVWFMX0J3T0NwOF9NYkZMTDIzY0VpekpaMlVYMXpPRUxlS09iWHh2RTlkN3FvSElac0g1QUFQRE01ejl5NEVWZw?oc=5",
-     "published": "2026-12-01"
-    }
-   ],
-   "status": "undated"
-  },
-  {
    "id": "jinair-17aaf2c8bf",
    "airline_id": "jinair",
    "airline": "진에어",
@@ -8841,6 +8627,231 @@
    "status": "undated"
   },
   {
+   "id": "trinity-99e3752e03",
+   "airline_id": "trinity",
+   "airline": "트리니티항공",
+   "airlines_mentioned": [
+    "트리니티항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": "international",
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.twayair.com/",
+   "iata": [
+    "TW"
+   ],
+   "agencies": [],
+   "event_name": "항공권 할인 제공",
+   "headline": "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [
+    {
+     "origin": "인천(ICN)",
+     "destination": "나고야(NGO)"
+    }
+   ],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "트리니티항공, 페이팔 결제 항공권 최대 9% 할인… 해외 7개 지역 대상",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQanZWU0hwckVJOVVDOXE1djFRMlhOYWRrcDczcllqa1JOMnF4ZnI3LVpWQ0VZbVhfaHdJNGZ3XzB2NC1RelViVTUtbjFWV1Vhak85bXRUNUMwaFZPZEk3MFlHbFp5OHFrNVFWY1I3U0Uyd2F0YThwdzdtb3FlNEs1UVY1T3BNWVE?oc=5"
+    },
+    "route": {
+     "title": "트리니티항공-나고야 주부 국제공항, 인천-나고야 신규 취항 기념 공동 프로모션 운영",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94Q2x3RUtRYTlSYnpycnpVRlAySGZsY1JrVHZld0dHN2c5NkRJS1ZLaGFjbGxPSzBPS1VxSWJGY1hsZTRETWU4SXBPMEw3SHZoTEQzNDZ3anlpT2RES1U1dGRkelFHZ1UzUkVvdl95Xzg4UQ?oc=5"
+    }
+   },
+   "from_icn": "yes",
+   "discount": "최대 9%",
+   "verification": "news",
+   "first_published": "2026-11-18",
+   "last_published": "2026-12-02",
+   "first_seen": "2026-11-18T09:14:17+09:00",
+   "last_seen": "2026-12-02T13:18:28+09:00",
+   "articles": [
+    {
+     "title": "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
+     "outlet": "중앙이코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53TXE4Ymw4N3M3S2VLaHg1MHZlVy1YaGNmcG9qWk1VZk9ZbTFFbVVBY2w3T3NXY1RIYzFzNDdqTzdLc2swZHA4b0ptdFg5NS1uSF9iWVJmVE9sakZGbEt6eGl2MjI3OXR3U3BIa2xjUnRKZw?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "[항공 Pick] 진에어, 스타링크 와이파이 도입…트리니티, 국제선 프로모션",
+     "outlet": "라이센스뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kOFQ5Y3hhLXNDeWViUlJZT21sN1QtdTFja3lENWtZbWk2MkZncDRRVkUyTW9SVXphb0VXbXRfbThpelFpQ0tseFlLWmdteDNmbUdLZE8zTHdMTk5LR3VFUENieXFOa0hIX1hN?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "“항공권부터 현지 교통까지”…트리니티항공, 연말 프로모션",
+     "outlet": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pbmgtN05YbTJ1UHZuQ1hjUEJpblV1enNqRkgwNk8tVmN4dTBiRTdnc2pQcUhCenU4UDdBWjhyZ19Hc0hTaVZvV29hNWRFekROS25iUjFiZzVqSWhkVkhRZllLVG4?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "트리니티항공, 연말연초 해외여행객 대상 '항공권 할인' 나서",
+     "outlet": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95UjhiM0FudVE0NWZlTmNZaFpQSHJDSlRqRVpjTkdlWndDOFZsREx5c3ozbm5rV0NkTFdtcDlqQS1ReW55OW43VktBVEVzQmQ2dTF0c2NTNGd4Z9IBVEFVX3lxTFB0R3hWSG1mTkNJSzAwdVpXQ3BrRU0zTUJuU0RhNXZKdjhKNmZOUWY4OC1odDBfQ2dZSS1Cd0k4VUItSk9GQXV1RFd6X28tT2NNYktvQQ?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "“항공권 결제부터 쇼핑 할인까지”…트리니티항공, 외국인 혜택 확대",
+     "outlet": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMNVY4bDg2VHNRdFl3cl94TGZMcGZmRDRaS3o0Z2k5MWZJd0RpZXg4Q3JSS09WVmR3MFNUNGpNUEJSQzRBLV8zZGVuNjlPMjZpTDVaNkpqdVJsVTFXUGM1MWFYMk4?oc=5",
+     "published": "2026-11-27"
+    },
+    {
+     "title": "팔로워 늘면 항공권 할인도 커진다…트리니티항공, SNS 이벤트",
+     "outlet": "스포츠서울",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DZkpyRTYwSUJ5Y1g0SDEwOUVxdkRnblJKbE4xZW1JV0xXZmZnNjdpQ3NJaVNoMFd2UG1xazZEaTd6R1FEMl8wZ045YnhsUE8yUWNWaHhHWG0?oc=5",
+     "published": "2026-11-25"
+    },
+    {
+     "title": "트리니티항공-나고야 주부 국제공항, 인천-나고야 신규 취항 기념 공동 프로모션 운영",
+     "outlet": "디스커버리뉴스(DISCOVERYNEWS)",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94Q2x3RUtRYTlSYnpycnpVRlAySGZsY1JrVHZld0dHN2c5NkRJS1ZLaGFjbGxPSzBPS1VxSWJGY1hsZTRETWU4SXBPMEw3SHZoTEQzNDZ3anlpT2RES1U1dGRkelFHZ1UzUkVvdl95Xzg4UQ?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "올겨울 ‘인천-나고야’ 노선 운임 부담 낮춘다···트리니티, 공동 프로모션 진행",
+     "outlet": "이뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ITWVUR0J0WTh4d2hlN3RNRE1KMjlLa0xRU09oZFpLV3dMRXFUa2p3V0ZrbU9zUDJ3ck1nWF93U2FBQ2dBVGtBSTNueDYtSkpub3Y4WnNpb1dpcmpwY2VHWmlESFFLZHZNOU9fRTA5TGjSAXRBVV95cUxPZklQaEVJZi05VlgxdF9TVFQ5bGxsRzd2YWREbnU4OHNmWEFJQ3pYVWZKNXNjalE0WDhuU3hrMVRwMlE0ZVl0ZXBxMEVOVzFMRVJtUVBtUDUtQW5hNnZWSUlkU202dTlEQnhjbnV5Y2YybVM5MA?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "트리니티항공, 인천~나고야 신규 취항 앞둬 항공권 할인",
+     "outlet": "뉴스프리존",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxbHRkb0xvZkhSdzNWb3U0WUJqcHFCcnItNm43dVY4UjgtNnAweTVia1FrVmNnS2RDSlc1U21hQ3ZlNFB0bFlIbnluUmo4cWFsYzZuS0RzZzNQRXVkbkk2Zml3OHlQM0dFSmZRdlhJV2xMT0XSAXdBVV95cUxNWklHSTFPZDIyQ0JpVERkVzF6RjZVcWtJNHMzTDBYQm5SYXRNV29sLUhqYU9WMDAxWWt5SjFITGxsZ3gxS2QtTkU3Y1pmbGk3OFJqVHBXa19oR2xSVldYMXVpVjRyR0tmblFvZmdQVWowbTVzTkxzUQ?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "트리니티항공, 인천~나고야 신규 취항 앞두고 할인 프로모션",
+     "outlet": "인사이트코리아",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xR1otS0xPRG9tSFMxRnFPYkNNRTJTbHpaUGMzMWRQU0pIcGNudDhhLV9sOFVKaXl2eGlfdS1STGtuSG5BdHhVZ1JPLWdYVGpwUlF6cUhTSk9reG01dWt6aWF0S1BWeFFnOGx4Z3dJSFZ2TnfSAXdBVV95cUxOczFCT1VTdzhWd3ctdE1SVnhQU21JbUYwdTNHd250bjRHT2FueFZpMktMUUg2dV9pS1YzRFFaNWdHR3Z3c2NkSk5abF9zWFBFbHZfdm5JZ0MxQUU4UThCZkFfV3paR2ttZjZUaHN5ZHlDN19iNzdwYw?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "트리니티항공, 인천~나고야 취항 앞두고 할인",
+     "outlet": "비건뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oSzFsNEdHMjVGTS1nam9DaWh0UVY3MnlpWHVSYzN0d21KbTZaLVNpMTFCMUEwRS1Xd0dxNnUtelZVdEVJcUM4YXNPQXVobHZlREdXZVZ4YmxseFR5VHZ4eVk0eGJUQQ?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "트리니티항공, 인천~나고야 신규 취항 기념…항공권 프로모션",
+     "outlet": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RZGRYUWU0RnVXQ0NZUXVnYUtDVmhmb3hyQzE1ZThGblpJZnhPRTFoNExmTEI1SFZwT1J3S0V6blp4SEEydmtTZU5neTI3OEZXaE9XUFNlb01sSFVuV2tnVXZSYTc?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "트리니티항공, 인천~나고야 신규 취항 기념 항공권 할인",
+     "outlet": "이코노미스트",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96bjlXVkhsZHE5dml6dnV0MnMtaW1WMHEwZERfNWpMdnlJN041YTFyTnNoQ0VCWXk2OHFsT1hEcXFBTldtYThyT3dSeFo4Y2tKenlRMmtnWjZLNGNTV3g1TS13?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "트리니티항공, 인천-나고야 신규 취항 기념 항공권 할인",
+     "outlet": "브릿지경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DU0JOam8zRkNaTHUxU2h4NFcwTmxaZENxMzJGbU1RU3lNdWVhdDhESEpid3N2MG12NTVaMjdUbFhtbE1nSTI5T2dieFQ2ekNqMlNqYTNXVmRFUQ?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "네이버페이로 항공권 결제하면 포인트 적립…트리니티항공 할인 행사",
+     "outlet": "스포츠서울",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tSFVWVmljeFdXc1dINjlzVDdBSjlzXzlEOUxCcHJXNldycXJMZC0tdWtnU1pwT0s5UzZMSmNHMk15TWpKQ1doeEQyUE5RTGM4ekp5OHFkRGs?oc=5",
+     "published": "2026-11-22"
+    },
+    {
+     "title": "트리니티항공, 페이팔 결제 항공권 최대 9% 할인… 해외 7개 지역 대상",
+     "outlet": "여행레저신문",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQanZWU0hwckVJOVVDOXE1djFRMlhOYWRrcDczcllqa1JOMnF4ZnI3LVpWQ0VZbVhfaHdJNGZ3XzB2NC1RelViVTUtbjFWV1Vhak85bXRUNUMwaFZPZEk3MFlHbFp5OHFrNVFWY1I3U0Uyd2F0YThwdzdtb3FlNEs1UVY1T3BNWVE?oc=5",
+     "published": "2026-11-21"
+    },
+    {
+     "title": "항공권 할인에 네이버페이 적립까지...트리니티항공, 고객 확보 경쟁 확대",
+     "outlet": "월요신문",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iNjlPT2R1RlE4Y3Zxay1LTFdBRzFMTTk1MGdwY0NOQmFTY3dIaGhfeEYzZF9wTDA0TVBHX3pDdGh6S1RtT2d4MEZRMjY5LXdPdjk3N3U0ZXJ2RF9QS2I3STh1NXl0MlpqSVE?oc=5",
+     "published": "2026-11-21"
+    },
+    {
+     "title": "트리니티항공, 페이팔 손잡고 해외발 항공권 최대 9% 할인",
+     "outlet": "쿠키뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZVDdkWE5xQU1JTWNxQlgzWDUyNjNIY2pOT1Jva0IzMkh2RUdnTTViQ1hGcUpYTWZtUkREM0Z4SFZDSUUzdnctamNXdFg3cVdwLUl6TDFlZnJWcnUtZFlPLS0zWQ?oc=5",
+     "published": "2026-11-21"
+    },
+    {
+     "title": "트리니티항공, 페이팔 손잡고 해외 고객 항공권 할인…“한국 여행 더 편리하게”",
+     "outlet": "데일리스포츠한국",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQc1huUWtmUTFYdjFPM1dKMHQtQmtZUVcxOGh3TTJBYklCNHJNZW5Ca0VzZGROMUFkR01GUFR1UU9wVDVQLTN2SG5Jajc0NDNDOGJPOWxTT3VlMFZqeFJweVNPMDM2bzdDOVh0bDlZbV9BcGpNLWI0QVpsc9IBf0FVX3lxTE1uRnhKd0h1Zl9ydGFKWTV2dTVWQ2loS1p4dVF0WGI3dThzTmwwREVjRTZzaEJKX0UwNHdjT2Q1S2gxTXloTlNJNjBYZWZCTkdoSU5xQjNncWIxaFlTak5KWGNOa0xQakZCbF9LcVgxbGJNZGlNMHRsMnpwd21KczQ?oc=5",
+     "published": "2026-11-18"
+    },
+    {
+     "title": "트리니티항공, 페이팔과 손잡고 ‘인바운드 여객’ 잡는다…항공권 최대 9% 할인",
+     "outlet": "인더스트리뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKMDNDZTlTbGxyOVBvTVJQN09kVDZOTzY1dFNXNzBIcFR3VTdwaE9BYkpNV2lnX29KYVpTUGRXZWFWOTZ6VWtmZVktLXBZR3ZzVk5DWGZMUXI0LVh0Q2pkNGFBa2M3YnE2aEkyQXBQN2h0QQ?oc=5",
+     "published": "2026-11-18"
+    },
+    {
+     "title": "트리니티항공, 페이팔 결제 시 항공권 최대 9% 할인...해외 고객 공략",
+     "outlet": "중앙이코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mallDSFNGaFl5Qmd5VzNucnRjRVVMT2VnQUI1OWl5RUZjZkR0OUVDQzRvTUtzOEplbEpUZUc2XzMwcS1neXp0Um1Yb1FpaTBwR01VZENlOUVDRTBmbVZGNjhtVW56c3NJR3I5cU16N1hNQQ?oc=5",
+     "published": "2026-11-18"
+    },
+    {
+     "title": "트리니티항공, 간편결제 '페이팔'과 맞손…방한객 항공권 할인",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZTW1JWmJlZm91VkU5Z0NERDhKRHV6VVJzNnpXTWRQbUFMSGNMQWhMSVZWOFl5WkN3Z0JZX1pWR1htVTUzbzdLRW1fWnZnVGVxcktZOHVqTTVoX2cwUHBaMGU3eVY?oc=5",
+     "published": "2026-11-18"
+    },
+    {
+     "title": "트리니티항공, 페이팔과 제휴…해외 고객 항공권 최대 9% 할인",
+     "outlet": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tRUk5ZUdfSFQzc1NaWnlpenZleklqcFItOVJ2ZGhuVlpRUnl5UC1EOHVpY2FISTJVV2JMOHFrNEwwSkpEQzYyeXNtVVFBWlZCX3lOeVBiT0x6UzhfSnhkejlsTmw?oc=5",
+     "published": "2026-11-18"
+    },
+    {
+     "title": "트리니티항공, 페이팔 손잡고 해외 고객 유치...\"항공권 할인 제공\"",
+     "outlet": "팍스경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GdlI1MjlQd1hSZ0Nta0wydkt0WVZyZGhRWWVqbk5Telk5eFRyTlZrNENpaEpreHdKVS1XSmhkVC1uTmpLVDBYZVhRUHE1UG93T01xTU50NEZiYXVQa1JjeV9jVWU2dVE?oc=5",
+     "published": "2026-11-18"
+    },
+    {
+     "title": "트리니티항공, 페이팔 결제 시 항공권 최대 9% 할인",
+     "outlet": "이코노미스트",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvcmRIOU1XVDg3LUh6amp0SmJZWFZVSVB4VUFxZGlhbkdrQTZZR2piV1hFNlNyZWZMRVlVYWhSNDBQS3dqbTRzMEdpQ0lHdHh4Yzh3Q0NyVjRmZ29MVThmbXB3?oc=5",
+     "published": "2026-11-18"
+    },
+    {
+     "title": "트리니티항공, 페이팔 결제 시 항공권 최대 9% 할인…해외 고객 대상",
+     "outlet": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QTldFejJlbmtJRVBFNldaOEJPQlM2T3o4MTRoanBRMDdSdXZyVkxQLVBjTy1WMk9wbjVtckR5WFU1WEZ2WDRycDlpNGczeWJLS3ZzeU00cE12d3ppS0E?oc=5",
+     "published": "2026-11-18"
+    },
+    {
+     "title": "트리니티항공, 페이팔 손잡고 해외 고객 항공권 할인",
+     "outlet": "위메이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZdkJEaUUxR2taWGdOWFlwR2UzdXVUTkJ0S0dQUndWQmJTdUswTG9TZUlrUlMyZ3FjUTB2STluc2hCQ29fVkpzQldWbXUxam5RVnc0MXNmTFRBU3M?oc=5",
+     "published": "2026-11-18"
+    },
+    {
+     "title": "한국 오는 외국인 항공권 최대 9% 할인…트리니티항공, 페이팔과 제휴",
+     "outlet": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xNktyNEZZdjJyOUxscmQ3a1BabXhfOXFKYTQ1OERBR0ktc240VEloMEhma2xqQ2tJSmgzTUJfY3VyeE84X2lLMGZvd0V3NjlsZVFlM2dR?oc=5",
+     "published": "2026-11-18"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-marriott-351fa15a6a",
    "airline_id": "h-marriott",
    "airline": "메리어트",
@@ -8893,6 +8904,82 @@
    "status": "undated"
   },
   {
+   "id": "h-myrealtrip-6cb33f4323",
+   "airline_id": "h-myrealtrip",
+   "airline": "마이리얼트립",
+   "airlines_mentioned": [
+    "마이리얼트립"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://www.myrealtrip.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "마이리얼트립, 겨울 여행 '마리특'…장바구니 추가 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "싱글리스트 요약문: 결제 수단에 따른 할인도 제공하며 매일 저녁 라이브 방송에서는 마이심 등 소개 상품을 최대 57% 할인한다.",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=786497"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 57%",
+   "verification": "news",
+   "first_published": "2026-12-01",
+   "last_published": "2026-12-02",
+   "first_seen": "2026-12-01T13:18:16+09:00",
+   "last_seen": "2026-12-02T13:18:28+09:00",
+   "articles": [
+    {
+     "title": "마이리얼트립, 겨울 여행 '마리특'…장바구니 추가 할인",
+     "outlet": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ERHJyOVR0NlgtUEk0NmRtbUFkbGtHbWoydUZ5VmJSNmduMnFOYVpXRzVyUTU1MWVKTGVhZ0lnRkoxeVpKOVdzb3lGbERRUHFKMkZhSVFRMnlEY01NS3kxSlA2ZFF5UQ?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "연말 여행 경비 확 줄인다… 마이리얼트립, 최대 57% 할인 기획전",
+     "outlet": "뉴스탭",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xMnhscEJzTWZpUW9ObDhwZ2lpdFlwekRwMFhkcnliT0lMSnZhRnBPdUthWVUwWDFPRjBpaXlOLWdidWtQZ2taZ0NXMl93ZHNxeWdfaVplMUNNRE5UZ0FvTlh4T3pKUmU5Zld1cA?oc=5",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "마이리얼트립, 연말·겨울 여행 기획전 '마리특' 개최…장바구니 결제 시 추가 할인",
+     "outlet": "IT타임스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90VldJTmtobFF2eHVrZGY4Yl84RVJqV21fbl9xY3d4R3BFSW5sQzJMRzYzSnIyeF9DVjdObUhaT1VQTGZUN2Z0WDFYNDhvNlk5R1pBR1puaHNnTVdvaVJuQ0hWMVdjVl9Z?oc=5",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "\"숙소·투어 한 번에 결제\"…마이리얼트립, 5% 추가 할인",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TeGc4SlRvZUh6Vm85ckJ5T3ozQmJ5X25ZemhjMUcxU3FSMlJmT1FSNk53Smh5WGxaQTJhcnVtWUl3TWU2ejBPN3MwZlJSZEYzZi0yZEhubW00bUF5UkJaTA?oc=5",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "마이리얼트립, 겨울 여행 특가전…최대 57% 할인",
+     "outlet": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IdU1aZEEwQ200Z21PbFl4bmdsVWFMX0J3T0NwOF9NYkZMTDIzY0VpekpaMlVYMXpPRUxlS09iWHh2RTlkN3FvSElac0g1QUFQRE01ejl5NEVWZw?oc=5",
+     "published": "2026-12-01"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-other-156b9c4182",
    "airline_id": "h-other",
    "airline": "브랜드 미확인",
@@ -8939,6 +9026,60 @@
      "title": "The 61 best Travel Tuesday of 2026, including 65% off all-inclusive stays, 50% of flights, 60% off cruises and more",
      "outlet": "Yahoo",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaWZraHpGeGxPMTROM1gxOXpqZGVUZzEzX2R6T0Qxckl4cnc2bllFckhtRDA0MlZLb2FDSzFBT2IyNnMzQmxkRy1lYnFiSjVwMGxqSWlwdjAyN0tPTmJhSGNKcHZJaF9jSFphX1NkODVJMXBrYTBlMDhhR1RZYVdKbGNlZ2RDOWJWdVNZeUs5SXBhN3JuaHg5RlNqdFJVdDFmRGRhc01hY1Z4bU5jdVRxSGROMUFUeks3dHo0QldLS1ZjRGljYUtIZE40ZEdlMmFvbUFrMUd3V1M3alZZR1hWRUFZZWxEcl9sVWtOWE9ONjAtNHR1WTc0YThSaGVmQXM?oc=5",
+     "published": "2026-12-02"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-61108b8ca7",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "라쿠텐 트래블, 일본 숙소 조식 순위 공개…최대 50% 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "일본"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "라쿠텐 트래블, 일본 숙소 조식 순위 공개…최대 50% 할인",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=786496"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 50%",
+   "verification": "news",
+   "first_published": "2026-12-02",
+   "last_published": "2026-12-02",
+   "first_seen": "2026-12-02T13:18:28+09:00",
+   "last_seen": "2026-12-02T13:18:28+09:00",
+   "articles": [
+    {
+     "title": "라쿠텐 트래블, 일본 숙소 조식 순위 공개…최대 50% 할인",
+     "outlet": "싱글리스트",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=786496",
      "published": "2026-12-02"
     }
    ],
@@ -14469,6 +14610,88 @@
    "status": "ended"
   },
   {
+   "id": "trinity-3b0da6c719",
+   "airline_id": "trinity",
+   "airline": "트리니티항공",
+   "airlines_mentioned": [
+    "트리니티항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": "international",
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.twayair.com/",
+   "iata": [
+    "TW"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "트리니티항공, 고객 참여형 SNS 이벤트… 국제선 항공권 최대 10만원 할인",
+   "sale_start": null,
+   "sale_end": "2026-11-29",
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "트리니티항공, 국제선 최대 10만원 할인…29일까지 인스타그램 팔로우 이벤트",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1abGpQVzcwWVV6cTBSVHNLLVZnUHJmRF93UWZqNkk5YlltVEJfemYxNW1yanYzR01EYWhoWVNlOFMwUjM2YmxDU01xTENOTUg2TnpBb1lNcHlvRWV5ektabnp0YldEQ3k5bmc?oc=5"
+    },
+    "discount": {
+     "title": "트리니티항공, 고객 참여형 SNS 이벤트… 국제선 항공권 최대 10만원 할인",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd05VMEtwOGRHaUZpU0QyaTBwcWpHb2ZYaUs4Um1oSkphV2FtSkgxZ0ZuZklUWkMtT3dyQ01fUjJIUDZvNE84SWdFRlZyajN0UVlMN3laLXpabElFb0YxZjZqblpqMlRMTW5mcV9uVm1GUjFycXh6clFZMTdSRWxVTWxMd1I1QQ?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "최대 10만원 할인",
+   "verification": "news",
+   "first_published": "2026-11-25",
+   "last_published": "2026-11-25",
+   "first_seen": "2026-11-25T09:14:02+09:00",
+   "last_seen": "2026-11-30T03:17:55+09:00",
+   "articles": [
+    {
+     "title": "트리니티항공, 고객 참여형 SNS 이벤트… 국제선 항공권 최대 10만원 할인",
+     "outlet": "뷰티트래블뉴스",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd05VMEtwOGRHaUZpU0QyaTBwcWpHb2ZYaUs4Um1oSkphV2FtSkgxZ0ZuZklUWkMtT3dyQ01fUjJIUDZvNE84SWdFRlZyajN0UVlMN3laLXpabElFb0YxZjZqblpqMlRMTW5mcV9uVm1GUjFycXh6clFZMTdSRWxVTWxMd1I1QQ?oc=5",
+     "published": "2026-11-25"
+    },
+    {
+     "title": "트리니티항공, 인스타그램 팔로우 이벤트...국제선 최대 10만원 할인",
+     "outlet": "중앙이코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vNHdWMklJa1VtWFhVcDZEeVFEM2xTVUNaMFd6bHI3QkF2bnN0azJkczdWOWM5ZFdicWVBZXBjRXBtOFFhemttMGRFSTN2c2pZQWE2YjhzZkMzOUFqNXA4N1ZZUmZWeGItRVJvRm9rNUFkUQ?oc=5",
+     "published": "2026-11-25"
+    },
+    {
+     "title": "트리니티항공, SNS 팔로워 확대 나서···국제선 최대 10만원 할인",
+     "outlet": "뉴스프리존",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96MU5SaTlTTzNaUHVkLWFKa0hjcW5STTllLXJPUms3QnJjY0FnSDdzcllzZGczT0JVTU8xZGNmMnUyOW5OdWdKWFUwMFVrbzdzdC1fTGx2cTlEd1hnRkNUQmhKOURNYlR3eFMtR1U0cVo2S2fSAXdBVV95cUxNLU84Q0p6NEprQmduUk1CNkRMRmE3R2ZpM0R2V0ZJT1VvaXlUak10cEdCbW1PNU8zWW5JTERmdE5mNExqbXh1VndtanVjRGlQMzZpX01nTzlmeVpCeFFvSEdvZ085M0cxenhZNWg2aWVmT1ZjQXdFaw?oc=5",
+     "published": "2026-11-25"
+    },
+    {
+     "title": "트리니티항공, 국제선 탑승률 90%… SNS 팔로워 확대에 최대 10만 원 할인",
+     "outlet": "한국일보",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VSXRKOXZxRHc0ak84cVplX1pKUkJFMFROcnN3WjJNOXFfaU1rUXVIdjhDZno1cmpLakxtaTFTV2F6Q0t5V3hBV1Y4X2pqbkpBT1RDT3BySEtTMjNqSWxBNWo5SjlkQnQtSHE3dVpR?oc=5",
+     "published": "2026-11-25"
+    },
+    {
+     "title": "트리니티항공, 국제선 최대 10만원 할인…29일까지 인스타그램 팔로우 이벤트",
+     "outlet": "컨슈머타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1abGpQVzcwWVV6cTBSVHNLLVZnUHJmRF93UWZqNkk5YlltVEJfemYxNW1yanYzR01EYWhoWVNlOFMwUjM2YmxDU01xTENOTUg2TnpBb1lNcHlvRWV5ektabnp0YldEQ3k5bmc?oc=5",
+     "published": "2026-11-25"
+    }
+   ],
+   "status": "ended"
+  },
+  {
    "id": "qatar-0c2458bdf7",
    "airline_id": "qatar",
    "airline": "카타르항공",
@@ -14598,100 +14821,6 @@
      "outlet": "브레이크뉴스",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vSTlrSkxQYXVFd0NvUWllbVlfa053WWU5cFh6Z0tmSFJQT0Ria09SRllBcEk2Ujg0ZGJtVGR6NTJuTGhYMXJj?oc=5",
      "published": "2026-11-23"
-    }
-   ],
-   "status": "ended"
-  },
-  {
-   "id": "trinity-8fc6269b3a",
-   "airline_id": "trinity",
-   "airline": "트리니티항공",
-   "airlines_mentioned": [
-    "트리니티항공"
-   ],
-   "kind": "domestic",
-   "category": "flight",
-   "section": "flight",
-   "route": "international",
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.twayair.com/",
-   "iata": [
-    "TW"
-   ],
-   "agencies": [],
-   "event_name": "항공권 결제부터 쇼핑 할인까지",
-   "headline": "“항공권 결제부터 쇼핑 할인까지”…트리니티항공, 외국인 혜택 확대",
-   "sale_start": null,
-   "sale_end": "2026-11-29",
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "트리니티항공, 국제선 최대 10만원 할인…29일까지 인스타그램 팔로우 이벤트",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1abGpQVzcwWVV6cTBSVHNLLVZnUHJmRF93UWZqNkk5YlltVEJfemYxNW1yanYzR01EYWhoWVNlOFMwUjM2YmxDU01xTENOTUg2TnpBb1lNcHlvRWV5ektabnp0YldEQ3k5bmc?oc=5"
-    },
-    "discount": {
-     "title": "트리니티항공, 고객 참여형 SNS 이벤트… 국제선 항공권 최대 10만원 할인",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd05VMEtwOGRHaUZpU0QyaTBwcWpHb2ZYaUs4Um1oSkphV2FtSkgxZ0ZuZklUWkMtT3dyQ01fUjJIUDZvNE84SWdFRlZyajN0UVlMN3laLXpabElFb0YxZjZqblpqMlRMTW5mcV9uVm1GUjFycXh6clFZMTdSRWxVTWxMd1I1QQ?oc=5"
-    }
-   },
-   "from_icn": "unknown",
-   "discount": "최대 10만원 할인",
-   "verification": "news",
-   "first_published": "2026-11-25",
-   "last_published": "2026-11-27",
-   "first_seen": "2026-11-25T09:14:02+09:00",
-   "last_seen": "2026-11-30T03:17:55+09:00",
-   "articles": [
-    {
-     "title": "“항공권 결제부터 쇼핑 할인까지”…트리니티항공, 외국인 혜택 확대",
-     "outlet": "서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMNVY4bDg2VHNRdFl3cl94TGZMcGZmRDRaS3o0Z2k5MWZJd0RpZXg4Q3JSS09WVmR3MFNUNGpNUEJSQzRBLV8zZGVuNjlPMjZpTDVaNkpqdVJsVTFXUGM1MWFYMk4?oc=5",
-     "published": "2026-11-27"
-    },
-    {
-     "title": "트리니티항공, 고객 참여형 SNS 이벤트… 국제선 항공권 최대 10만원 할인",
-     "outlet": "뷰티트래블뉴스",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd05VMEtwOGRHaUZpU0QyaTBwcWpHb2ZYaUs4Um1oSkphV2FtSkgxZ0ZuZklUWkMtT3dyQ01fUjJIUDZvNE84SWdFRlZyajN0UVlMN3laLXpabElFb0YxZjZqblpqMlRMTW5mcV9uVm1GUjFycXh6clFZMTdSRWxVTWxMd1I1QQ?oc=5",
-     "published": "2026-11-25"
-    },
-    {
-     "title": "트리니티항공, 인스타그램 팔로우 이벤트...국제선 최대 10만원 할인",
-     "outlet": "중앙이코노미뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vNHdWMklJa1VtWFhVcDZEeVFEM2xTVUNaMFd6bHI3QkF2bnN0azJkczdWOWM5ZFdicWVBZXBjRXBtOFFhemttMGRFSTN2c2pZQWE2YjhzZkMzOUFqNXA4N1ZZUmZWeGItRVJvRm9rNUFkUQ?oc=5",
-     "published": "2026-11-25"
-    },
-    {
-     "title": "트리니티항공, SNS 팔로워 확대 나서···국제선 최대 10만원 할인",
-     "outlet": "뉴스프리존",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96MU5SaTlTTzNaUHVkLWFKa0hjcW5STTllLXJPUms3QnJjY0FnSDdzcllzZGczT0JVTU8xZGNmMnUyOW5OdWdKWFUwMFVrbzdzdC1fTGx2cTlEd1hnRkNUQmhKOURNYlR3eFMtR1U0cVo2S2fSAXdBVV95cUxNLU84Q0p6NEprQmduUk1CNkRMRmE3R2ZpM0R2V0ZJT1VvaXlUak10cEdCbW1PNU8zWW5JTERmdE5mNExqbXh1VndtanVjRGlQMzZpX01nTzlmeVpCeFFvSEdvZ085M0cxenhZNWg2aWVmT1ZjQXdFaw?oc=5",
-     "published": "2026-11-25"
-    },
-    {
-     "title": "트리니티항공, 국제선 탑승률 90%… SNS 팔로워 확대에 최대 10만 원 할인",
-     "outlet": "한국일보",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VSXRKOXZxRHc0ak84cVplX1pKUkJFMFROcnN3WjJNOXFfaU1rUXVIdjhDZno1cmpLakxtaTFTV2F6Q0t5V3hBV1Y4X2pqbkpBT1RDT3BySEtTMjNqSWxBNWo5SjlkQnQtSHE3dVpR?oc=5",
-     "published": "2026-11-25"
-    },
-    {
-     "title": "트리니티항공, 국제선 최대 10만원 할인…29일까지 인스타그램 팔로우 이벤트",
-     "outlet": "컨슈머타임스",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1abGpQVzcwWVV6cTBSVHNLLVZnUHJmRF93UWZqNkk5YlltVEJfemYxNW1yanYzR01EYWhoWVNlOFMwUjM2YmxDU01xTENOTUg2TnpBb1lNcHlvRWV5ektabnp0YldEQ3k5bmc?oc=5",
-     "published": "2026-11-25"
-    },
-    {
-     "title": "팔로워 늘면 항공권 할인도 커진다…트리니티항공, SNS 이벤트",
-     "outlet": "스포츠서울",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DZkpyRTYwSUJ5Y1g0SDEwOUVxdkRnblJKbE4xZW1JV0xXZmZnNjdpQ3NJaVNoMFd2UG1xazZEaTd6R1FEMl8wZ045YnhsUE8yUWNWaHhHWG0?oc=5",
-     "published": "2026-11-25"
     }
    ],
    "status": "ended"
