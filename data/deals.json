@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T13:18:28+09:00",
+ "generated_at": "2026-12-02T18:16:04+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2287,
+  "rss_items": 2383,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2180,
-  "outlet_new_articles": 1,
-  "outlet_enriched": 2,
+  "outlet_items": 2176,
+  "outlet_new_articles": 0,
+  "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 101,
-  "articles": 1070,
-  "new_articles": 10,
-  "deals": 229
+  "articles": 1076,
+  "new_articles": 6,
+  "deals": 230
  },
  "deals": [
   {
@@ -2395,7 +2395,7 @@
    "status": "live"
   },
   {
-   "id": "trinity-e281dceefc",
+   "id": "trinity-b8d133f174",
    "airline_id": "trinity",
    "airline": "트리니티항공",
    "airlines_mentioned": [
@@ -2445,7 +2445,7 @@
    "first_published": "2026-12-02",
    "last_published": "2026-12-02",
    "first_seen": "2026-12-02T09:14:04+09:00",
-   "last_seen": "2026-12-02T13:18:28+09:00",
+   "last_seen": "2026-12-02T18:16:04+09:00",
    "articles": [
     {
      "title": "트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
@@ -2472,6 +2472,12 @@
      "published": "2026-12-02"
     },
     {
+     "title": "트리니티항공, 13일까지 해외 노선 항공권 할인 프로모션… 최대 12% 혜택",
+     "outlet": "내외경제TV",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zZE5QVkdUd3hGUGtPbUZhYWlmUHMxOGE4VzNhWkM4dmhvWVJtRkZBWjhRVXJ4VW53dzdZSUladlVOeVNoRXdTWnQyQ2JaRUhldVhQdDM4Y1NPQnFEZ0dqZVNyX3RqUjBydUpZ?oc=5",
+     "published": "2026-12-02"
+    },
+    {
      "title": "트리니티항공, 해외 노선 항공권 최대 12% 할인 프로모션",
      "outlet": "BBS불교방송",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15NjVXcmtlbTJ1MzhWTF81VUJib1otRUhDaGR2QnhrQm9ENTZZcHRvMjNKWXZyZF8wRU9YLTdtNFZ2VkE4VEMtaHc1aTliY3hTZUpob09uNDZIbng1eF91aWhHcWNvN2Qtclo0?oc=5",
@@ -2487,6 +2493,18 @@
      "title": "트리니티항공, 해외 노선 항공권 할인 쏜다…\"최대 12%\"",
      "outlet": "뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BS1labnFZUnZwcVNtdHp4ZjRIZ1ljUXdUa3hZbzQzc2Ffa2x2NjYzem96UG5FeFFkRFhrTGRsVEt5Q0VUd1phYjhkeVdWdkotbGR3NGpNMnBBeHhJS2tCQ9IBeEFVX3lxTE1RRWxwTmFpX25OOFc4b3ZmUHFzZlhFYXlpdGlkQWlpaTB2RkRRbUlyUktQMmpFMjJSSFdaQjBxRE1BMWhneU5MVTFLcGduVWZPVDdTczE4Q01zRERITXg4SUpsZEdfbmhhNzZkZkZZQWJNSkE3eEdfdg?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "트리니티항공, 연말연초 국제선 할인… 항공권 최대 12% 할인",
+     "outlet": "브릿지경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5NmdSWk8yTTc1YWpKSl9zLUF4cFp2UDhoOHlZMTloWjdkc09rUjlFcloya3hKTXVvTFRLS21hS0YwS292OGxPV2l3aDFVRGQ2MldIUHRhTTl6UQ?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "트리니티항공, 해외 노선 항공권 할인⋯최대 12%",
+     "outlet": "아이뉴스24",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xWUNNVHFCZk81ckxlRHZ4RGEzOWVlbWlxMFo3b1gxTXFWbU15bTlTbzRJMFVhNUxndmdhMENvSlI5R2E5X2tUY0VPdw?oc=5",
      "published": "2026-12-02"
     }
    ],
@@ -8678,12 +8696,24 @@
    "first_published": "2026-11-18",
    "last_published": "2026-12-02",
    "first_seen": "2026-11-18T09:14:17+09:00",
-   "last_seen": "2026-12-02T13:18:28+09:00",
+   "last_seen": "2026-12-02T18:16:04+09:00",
    "articles": [
     {
      "title": "트리니티항공, 연말연초 해외여행객 대상 할인 프로모션 진행",
      "outlet": "중앙이코노미뉴스",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53TXE4Ymw4N3M3S2VLaHg1MHZlVy1YaGNmcG9qWk1VZk9ZbTFFbVVBY2w3T3NXY1RIYzFzNDdqTzdLc2swZHA4b0ptdFg5NS1uSF9iWVJmVE9sakZGbEt6eGl2MjI3OXR3U3BIa2xjUnRKZw?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "유럽 기차·투어 할인 혜택 더했다···트리니티항공 ‘연말연초’ 항공권 할인",
+     "outlet": "이뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kdWc1ak9OQVBBbHctZXlwTXdRNm1vR3FFeldUR2pXRGgxbHl1WHFWM3NVakU0c2EyMVlEMG10UjQxUktRYVVQM2lZbDBHbGpSUVNaeWNsS2M2NDExVFVkYjgxWXJjT1BmNi1JdzF6NEXSAXRBVV95cUxPQ0lZYm1ZWUpJc3FYMUdUTHBPM0ZELU9qcWZHTHV5MC1lQ0pDekJLTXR5OVFBWERvLWt3QmtrQlVBaC1HaUMxRXBRRzc5TUhOZ1Y4LW1wbEw5bUpybXhhd2dJSkJydkhaMTIzbHFKWXNJYUthaw?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "트리니티항공, 연말 해외여행객 대상 항공권 할인 행사",
+     "outlet": "인사이트코리아",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12SjFFbEFyRWNhLUl3dlU5Z25VcEEzaXB4Um9OaEcwQjViSHZwTnlBeXBFaWhqTkQ5bGplRkFDYjJKZVZYcll3Y1RPSFFkcnZkTDBmbExLZTZ2dUlBbFhSWkRsTG1zc1JsSFBmdTBFby1qeWvSAXdBVV95cUxPdDNlM210OTFoSmRUb1lyQWs0ejl1WUdjYldIMnVLRXpDTEhHa2lzR0ROMy00VmI0Mk0waEhVakhLajdCbVJjNXdCSG5oWGxDRHQxSlowSzlTczlTeDlfcWRtS0xMOFVOT1d5WWJCUjhreW1rS3BjNA?oc=5",
      "published": "2026-12-02"
     },
     {
@@ -8975,6 +9005,69 @@
      "outlet": "파이낸셜뉴스",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IdU1aZEEwQ200Z21PbFl4bmdsVWFMX0J3T0NwOF9NYkZMTDIzY0VpekpaMlVYMXpPRUxlS09iWHh2RTlkN3FvSElac0g1QUFQRE01ejl5NEVWZw?oc=5",
      "published": "2026-12-01"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "jinair-d031278d1e",
+   "airline_id": "jinair",
+   "airline": "진에어",
+   "airlines_mentioned": [
+    "진에어"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": "international",
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.jinair.com/",
+   "iata": [
+    "LJ"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "진에어, 제주행 편도 2만원대부터...국제선 부가서비스 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [
+    {
+     "origin": null,
+     "destination": "제주(CJU)"
+    }
+   ],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "진에어, 제주행 편도 2만원대부터...국제선 부가서비스 할인",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPT3hoOGJmcEFCZmtlaEFvLWRaX29CeUVkdHFKODRxZUZBRks0dVNqcXJlSXlBSGY3dDBncHVBelppWEc0S1VTZFVNaW4wWHNDTkhUMzE0a3JCbnZPc3AwU0FxSk1PckJ5WGVGWA?oc=5"
+    },
+    "route": {
+     "title": "진에어, 제주행 편도 2만원대부터...국제선 부가서비스 할인",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPT3hoOGJmcEFCZmtlaEFvLWRaX29CeUVkdHFKODRxZUZBRks0dVNqcXJlSXlBSGY3dDBncHVBelppWEc0S1VTZFVNaW4wWHNDTkhUMzE0a3JCbnZPc3AwU0FxSk1PckJ5WGVGWA?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "2만원대부터",
+   "verification": "news",
+   "first_published": "2026-12-02",
+   "last_published": "2026-12-02",
+   "first_seen": "2026-12-02T18:16:04+09:00",
+   "last_seen": "2026-12-02T18:16:04+09:00",
+   "articles": [
+    {
+     "title": "진에어, 제주행 편도 2만원대부터...국제선 부가서비스 할인",
+     "outlet": "교통뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPT3hoOGJmcEFCZmtlaEFvLWRaX29CeUVkdHFKODRxZUZBRks0dVNqcXJlSXlBSGY3dDBncHVBelppWEc0S1VTZFVNaW4wWHNDTkhUMzE0a3JCbnZPc3AwU0FxSk1PckJ5WGVGWA?oc=5",
+     "published": "2026-12-02"
     }
    ],
    "status": "undated"
