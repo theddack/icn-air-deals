@@ -41,17 +41,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # 수집 작업이 막 올린 data 커밋까지 받도록 시작 시점의 최신 main
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
       # 지난 실행이 캐시에 남긴 발송 기록 (가장 최근 것)
       - name: Restore sent log cache
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .telegram-cache
           key: telegram-sent-${{ github.run_id }}
@@ -87,7 +87,7 @@ jobs:
 
       - name: Save sent log cache
         if: always()
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: .telegram-cache
           key: telegram-sent-${{ github.run_id }}-${{ github.run_attempt }}

@@ -28,11 +28,11 @@ jobs:
     steps:
       # 실행이 만들어진 시점의 커밋이 아니라 시작할 때의 최신 main을 받는다. concurrency로 기다린 실행이
       # 앞 실행의 data 커밋 없이 옛 파일로 수집하면 data push가 충돌난다 (2026-10-24 검토)
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -99,8 +99,8 @@ jobs:
           if [ -f data/ttang.json ]; then cp data/ttang.json _site/; fi
           if [ -f data/price_history.json ]; then cp data/price_history.json _site/; fi
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
@@ -112,4 +112,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
