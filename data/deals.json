@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:18:15+09:00",
+ "generated_at": "2026-12-03T18:16:02+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2263,
+  "rss_items": 2322,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2254,
-  "outlet_new_articles": 0,
+  "outlet_items": 2297,
+  "outlet_new_articles": 1,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
-  "articles_with_summary": 101,
-  "articles": 1083,
-  "new_articles": 9,
-  "deals": 231
+  "articles_with_summary": 102,
+  "articles": 1087,
+  "new_articles": 4,
+  "deals": 233
  },
  "deals": [
   {
@@ -2546,6 +2546,80 @@
      "outlet": "Upgraded Points",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50V3pPX3hyNk1vT0xYTHNLSUlCVnlmQWNhRlR2VWFpQ0otY0Fqdi1GQ21OalFBZ0o5WWVESnE0bGtlbk52V2xnMXZES0FpWWlIQWxtNHVJUTJjX3pXMF9v?oc=5",
      "published": "2026-11-13"
+    }
+   ],
+   "status": "live"
+  },
+  {
+   "id": "trinity-c041c998af",
+   "airline_id": "trinity",
+   "airline": "트리니티항공",
+   "airlines_mentioned": [
+    "트리니티항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": "international",
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.twayair.com/",
+   "iata": [
+    "TW"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "트리니티항공, 12월 결제 할인 프로모션...국제선 항공권 최대 8만원 할인",
+   "sale_start": null,
+   "sale_end": "2026-12-31",
+   "travel_start": "2026-12-13",
+   "travel_end": "2027-01-31",
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "한국면세뉴스 요약문: …리니티항공은 이달 31일까지 공식 홈페이지와 모바일 앱·웹에서 '이달의 결제 할인 혜택' 프로모션을 진행한다…",
+     "url": "http://www.kdfnews.com/news/articleView.html?idxno=191791"
+    },
+    "travel": {
+     "title": "한국면세뉴스 요약문: 해당 혜택은 오는 13일까지 이용할 수 있으며 항공권 탑승 기간은 내년 1월 31일까지다.",
+     "url": "http://www.kdfnews.com/news/articleView.html?idxno=191791"
+    },
+    "discount": {
+     "title": "트리니티항공, 12월 결제 할인 프로모션...국제선 항공권 최대 8만원 할인",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pUDZKcVNtUnRucTFxYWlUcFotSm9CY3NtbXNwNnZ6QmV6cGdBcEI0V3BKMmtYMXFTWmVKZkFHX2VIMS1oWGJKN0twR01vaVpGN0dxekdUcWVpQ2hoQzBwY05ORkxsb0Q0T0o4cnJ3NTBhdw?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "최대 8만원 할인",
+   "verification": "news",
+   "first_published": "2026-12-03",
+   "last_published": "2026-12-03",
+   "first_seen": "2026-12-03T18:16:02+09:00",
+   "last_seen": "2026-12-03T18:16:02+09:00",
+   "articles": [
+    {
+     "title": "트리니티항공, 12월 결제 할인 프로모션...국제선 항공권 최대 8만원 할인",
+     "outlet": "중앙이코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pUDZKcVNtUnRucTFxYWlUcFotSm9CY3NtbXNwNnZ6QmV6cGdBcEI0V3BKMmtYMXFTWmVKZkFHX2VIMS1oWGJKN0twR01vaVpGN0dxekdUcWVpQ2hoQzBwY05ORkxsb0Q0T0o4cnJ3NTBhdw?oc=5",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "트리니티항공, 이달의 결제 할인 프로모션…'최대 8만원'",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rdkN2SnBuQWlZTndIV1ZnWXNPeEJQVzBVNXBNMWV6cnpjT0N6VnkzTmxxN3FjU3ZXTWo0UVVaUXF0TFUzbURqUU8wblFVZVI4cE9fZllOZk5sV3ZWVmpMZ9IBeEFVX3lxTE02SGxkYVd5NGJlbUQ5U0dKVmpRVDAtdUJzSWI1V2FzQzhyZ0xySVJTMC16OUVNVUgyVEJHY3otMF9qZ2liQTRvV2NVLWhsNnBYTzc3LS1wa1Z2amMxTGp0aC1JTlJTYng5LXduOVJuNVlFcXVNVkQtSQ?oc=5",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "트리니티항공, 항공권에 사전 좌석 할인 더했다…겨울 여행객 수요 공략",
+     "outlet": "한국면세뉴스",
+     "url": "http://www.kdfnews.com/news/articleView.html?idxno=191791",
+     "published": "2026-12-03"
     }
    ],
    "status": "live"
@@ -8504,6 +8578,55 @@
      "title": "여기어때 \"마카오 여행, 최대 19만원 할인해드려요\"",
      "outlet": "브레이크뉴스",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5uVVJTVlJVcVJFcTZTNk1IVjVZWEZNZ25qWTR4ZW9ualdGblpnNWtXdWtkTUI2OFlDT19hQTRhR1I4UQ?oc=5",
+     "published": "2026-12-03"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-yeogi-0f45b151ff",
+   "airline_id": "h-yeogi",
+   "airline": "여기어때",
+   "airlines_mentioned": [
+    "여기어때"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": "https://www.yeogi.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "여기어때, 마카오정부관광청과 공동 프로모션…숙소·항공 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "마카오"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-03",
+   "last_published": "2026-12-03",
+   "first_seen": "2026-12-03T18:16:02+09:00",
+   "last_seen": "2026-12-03T18:16:02+09:00",
+   "articles": [
+    {
+     "title": "여기어때, 마카오정부관광청과 공동 프로모션…숙소·항공 할인",
+     "outlet": "www.thepowernews.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93UjNvamlKZUk2YzlSQS1BR0Nfd1l6ZFBlTVhWaUt2RnRLYVlQSENKMkRwVnphVHlHYmhnSmVVOE9iVlh2dzVrRmt4eF93V3AzRWxXbmJtUG5vZDJBOXRKSnd4RHNXdVJVeVV0ejZRWW5IM2tnLU5ET2RkOWt0Zw?oc=5",
      "published": "2026-12-03"
     }
    ],
