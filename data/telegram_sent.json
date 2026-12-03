@@ -6555,6 +6555,110 @@
    "kinds": {
     "new": "2026-12-03"
    }
+  },
+  "h-other-b80f90a528": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-03",
+    "dests": [],
+    "last": "2026-12-02",
+    "urls": [
+     "b80f90a528"
+    ]
+   },
+   "kinds": {
+    "closing_today": "2026-12-03",
+    "new": "2026-12-03"
+   }
+  },
+  "trinity-c041c998af": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-31",
+    "dests": [],
+    "last": "2026-12-03",
+    "urls": [
+     "9ecb77c73c",
+     "c041c998af",
+     "c9c243539c"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-03"
+   }
+  },
+  "h-yeogi-6dd057a032": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-03",
+    "urls": [
+     "6dd057a032",
+     "8f90d57d89",
+     "90bedb0e4b",
+     "db6f42fd9b"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-03"
+   }
+  },
+  "h-yeogi-0f45b151ff": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-03",
+    "urls": [
+     "0f45b151ff"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-03"
+   }
+  },
+  "sunphuquoc-9122c213ad": {
+   "info": {
+    "airline": "sunphuquoc",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [
+     "다낭"
+    ],
+    "last": "2026-12-03",
+    "urls": [
+     "9122c213ad"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-03"
+   }
+  },
+  "h-tripbtoz-c5fc184ada": {
+   "info": {
+    "airline": "h-tripbtoz",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-03",
+    "urls": [
+     "c5fc184ada"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-03"
+   }
   }
  },
  "slots": {
@@ -6587,10 +6691,11 @@
    "evening": "sent"
   },
   "2026-12-03": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-03T09:19:23+09:00",
+ "saved_at": "2026-12-03T18:24:31+09:00",
  "drops_day": "2026-12-03",
  "drops": {
   "RMQ": {
