@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:16:19+09:00",
+ "generated_at": "2026-12-04T22:17:40+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,23 +10,23 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2480,
+  "rss_items": 2425,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2089,
+  "outlet_items": 1996,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 101,
-  "articles": 1095,
-  "new_articles": 0,
+  "articles": 1096,
+  "new_articles": 1,
   "deals": 233
  },
  "deals": [
   {
-   "id": "airpremia-e87a8075fb",
+   "id": "airpremia-c91ee1a96c",
    "airline_id": "airpremia",
    "airline": "에어프레미아",
    "airlines_mentioned": [
@@ -72,7 +72,7 @@
    "first_published": "2026-12-04",
    "last_published": "2026-12-04",
    "first_seen": "2026-12-04T09:19:30+09:00",
-   "last_seen": "2026-12-04T13:17:32+09:00",
+   "last_seen": "2026-12-04T22:17:40+09:00",
    "articles": [
     {
      "title": "에어부산, 광저우발 입국객 환영→에어프레미아, 전 노선 크리스마스 할인",
@@ -108,6 +108,12 @@
      "title": "에어프레미아, 크리스마스 맞아 미주·아시아 전 노선 프로모션",
      "outlet": "서울경제TV",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DQm0xUWxrS0xyZVdZeURPZWNGblRxWGNwMHluNFVuNXJEUUNIMFpJOTM3VHVJMVRtLWhYaDRUMFZ5dm5GWVNMRmFiNFhXNEx5M2s0VTJmRGxtQ3dwejRIajVBSWE?oc=5",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "하와이 왕복 83만원대…에어프레미아 크리스마스 특가",
+     "outlet": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EYlcwUmkwaVg1cUZGV3JzbExDTzd1TjRMUV82RWhBN0dYUDk0RTduekFDWWIwSnN0SjNLRnZ1WHRrTVRBSHkzbG1GWUptSEhCY0V1U25oU3daRWRWSnc?oc=5",
      "published": "2026-12-04"
     }
    ],
