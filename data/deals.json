@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:19:30+09:00",
+ "generated_at": "2026-12-04T10:28:58+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,21 +10,97 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2253,
+  "rss_items": 2393,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2097,
-  "outlet_new_articles": 1,
+  "outlet_items": 2158,
+  "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 100,
-  "articles": 1083,
-  "new_articles": 1,
-  "deals": 232
+  "articles": 1088,
+  "new_articles": 5,
+  "deals": 233
  },
  "deals": [
+  {
+   "id": "airpremia-e87a8075fb",
+   "airline_id": "airpremia",
+   "airline": "에어프레미아",
+   "airlines_mentioned": [
+    "에어프레미아"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.airpremia.com/",
+   "iata": [
+    "YP"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "에어부산, 광저우발 입국객 환영→에어프레미아, 전 노선 크리스마스 할인",
+   "sale_start": "2026-12-07",
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "에어프레미아, 7일부터 미주·아시아 전 노선 대상 연말 운항 프로모션 운영",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WcE1oXzB4akJaRVZzMUZzZUVGWmFQcjJJSWpvaGZLblA0N2g1M1FFbEk2Vm04ZUNEU1hMTFdodTNUdjc3NzAtWkhhR1hfckNETFluZ3EweVlNOXpvRUNXOGJZckF6VUU0bm4zUFVhQTRNZw?oc=5"
+    },
+    "discount": {
+     "title": "에어프레미아, 전 노선 크리스마스 할인…이코노미 최대 25%",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aYlZhbzlJbE90NGpNbUJNVktRMjlDaWRtM0RQSjhlN2VjRXJBOVB1UGMxaGNMcjlKejFJbk5CVUxHM0xIM25zekxaQ2J2SzN3eUMtdG9XQ0JWckJMbnFCVm1tVlNNWDdNSnpPVHZ6RWrSAXRBVV95cUxPRzkwRTltUlFWOUgzVlQtQTU3TTA5YTczOXlwb0xoeS1sSmdlZmt0ajQ3T2ZWaXluWmNGdTRMUGtJVFNDVVZOWlFaS1hTWUhPeDlXejdaYTc3US00T3hHOUZBTXZLUlY3UTl1ajNPc0oxRGowQw?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "최대 25%",
+   "verification": "news",
+   "first_published": "2026-12-04",
+   "last_published": "2026-12-04",
+   "first_seen": "2026-12-04T09:19:30+09:00",
+   "last_seen": "2026-12-04T10:28:58+09:00",
+   "articles": [
+    {
+     "title": "에어부산, 광저우발 입국객 환영→에어프레미아, 전 노선 크리스마스 할인",
+     "outlet": "싱글리스트",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=787116",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "에어프레미아, 7일부터 미주·아시아 전 노선 대상 연말 운항 프로모션 운영",
+     "outlet": "디스커버리뉴스(DISCOVERYNEWS)",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WcE1oXzB4akJaRVZzMUZzZUVGWmFQcjJJSWpvaGZLblA0N2g1M1FFbEk2Vm04ZUNEU1hMTFdodTNUdjc3NzAtWkhhR1hfckNETFluZ3EweVlNOXpvRUNXOGJZckF6VUU0bm4zUFVhQTRNZw?oc=5",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "에어프레미아, 전 노선 크리스마스 할인…이코노미 최대 25%",
+     "outlet": "포인트데일리",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aYlZhbzlJbE90NGpNbUJNVktRMjlDaWRtM0RQSjhlN2VjRXJBOVB1UGMxaGNMcjlKejFJbk5CVUxHM0xIM25zekxaQ2J2SzN3eUMtdG9XQ0JWckJMbnFCVm1tVlNNWDdNSnpPVHZ6RWrSAXRBVV95cUxPRzkwRTltUlFWOUgzVlQtQTU3TTA5YTczOXlwb0xoeS1sSmdlZmt0ajQ3T2ZWaXluWmNGdTRMUGtJVFNDVVZOWlFaS1hTWUhPeDlXejdaYTc3US00T3hHOUZBTXZLUlY3UTl1ajNPc0oxRGowQw?oc=5",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "에어프레미아, 크리스마스 맞아 미주·아시아 전 노선 프로모션",
+     "outlet": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DQm0xUWxrS0xyZVdZeURPZWNGblRxWGNwMHluNFVuNXJEUUNIMFpJOTM3VHVJMVRtLWhYaDRUMFZ5dm5GWVNMRmFiNFhXNEx5M2s0VTJmRGxtQ3dwejRIajVBSWE?oc=5",
+     "published": "2026-12-04"
+    }
+   ],
+   "status": "upcoming"
+  },
   {
    "id": "h-accor-db61177ccc",
    "airline_id": "h-accor",
@@ -2047,7 +2123,7 @@
    "first_published": "2026-12-02",
    "last_published": "2026-12-02",
    "first_seen": "2026-12-02T09:14:04+09:00",
-   "last_seen": "2026-12-02T22:17:33+09:00",
+   "last_seen": "2026-12-04T10:28:58+09:00",
    "articles": [
     {
      "title": "트리니티항공, 연말 해외여행 수요 공략…국제선 최대 12% 할인",
@@ -2059,6 +2135,12 @@
      "title": "트리니티항공, 겨울 해외여행 항공권 특가…최대 12% 할인",
      "outlet": "뷰티트래블뉴스",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOEEzcng5dF9SZGxNRVBMeTN1bmprbzdwcVRhY0V3RG13NHBEaHl4SlFCSFZuZ0pDYnNYNTVqTVQ4VHNEVXlWbEh3dHowQUdYX2x1Q1R4SDN2b2JRMXFXZUQzclVFMFY1aXhVeGk2YWhLSnFUUWR1NDhRbHRpNmdUZzVEcGxOUQ?oc=5",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "트리니티항공, 해외 노선 할인 프로모션…여행 수요 공략 나서",
+     "outlet": "메가경제",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2cFdWWG9BYXdNNlpfX2dYVEtfeENXV2dYbDFQbkNEOFlXUjNzWWhiX2tSd3dva3FITlNsSlUxSndiUVc3N21SVU0tSFR0d0MwaUlMdUtBVkk5cExCei1vZ2NZUFFHXy1aQlNPaXZfVFBUd9IBckFVX3lxTFB2cFdWWG9BYXdNNlpfX2dYVEtfeENXV2dYbDFQbkNEOFlXUjNzWWhiX2tSd3dva3FITlNsSlUxSndiUVc3N21SVU0tSFR0d0MwaUlMdUtBVkk5cExCei1vZ2NZUFFHXy1aQlNPaXZfVFBUdw?oc=5",
      "published": "2026-12-02"
     },
     {
@@ -8457,28 +8539,26 @@
    "status": "undated"
   },
   {
-   "id": "airpremia-f23a49fea1",
-   "airline_id": "airpremia",
-   "airline": "에어프레미아",
+   "id": "h-tripcom-09578db42c",
+   "airline_id": "h-tripcom",
+   "airline": "트립닷컴",
    "airlines_mentioned": [
-    "에어프레미아"
+    "트립닷컴"
    ],
-   "kind": "domestic",
-   "category": "flight",
-   "section": "flight",
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
    "route": null,
    "route_text": null,
    "scope": null,
    "lang": "ko",
    "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.airpremia.com/",
-   "iata": [
-    "YP"
-   ],
+   "baseline": "hotel",
+   "official_url": "https://kr.trip.com/",
+   "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "에어부산, 광저우발 입국객 환영→에어프레미아, 전 노선 크리스마스 할인",
+   "headline": "버스 번호로 호텔 특가 알렸다…트립닷컴, 대한민국광고대상 옥외광고 대상",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -8488,18 +8568,18 @@
    "conditions": [],
    "conflicts": [],
    "evidence": {},
-   "from_icn": "unknown",
+   "from_icn": null,
    "discount": null,
    "verification": "news",
    "first_published": "2026-12-04",
    "last_published": "2026-12-04",
-   "first_seen": "2026-12-04T09:19:30+09:00",
-   "last_seen": "2026-12-04T09:19:30+09:00",
+   "first_seen": "2026-12-04T10:28:58+09:00",
+   "last_seen": "2026-12-04T10:28:58+09:00",
    "articles": [
     {
-     "title": "에어부산, 광저우발 입국객 환영→에어프레미아, 전 노선 크리스마스 할인",
-     "outlet": "싱글리스트",
-     "url": "https://www.slist.kr/news/articleView.html?idxno=787116",
+     "title": "버스 번호로 호텔 특가 알렸다…트립닷컴, 대한민국광고대상 옥외광고 대상",
+     "outlet": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WaHAzcm51ajBtU0FVaVl2cmtGd2V0M2F5cWRuN3N6MkxQYW1QWTJUaFppRDlvLVhVZjBaakdGUWpneEg2X1UtUzZtZTNFTkktbnY3WkF4OWktd9IBWEFVX3lxTE41ZmJwRUQzNGpaNkUxaHNiXzl2Z3pybklNeDZmSm1xMWV1RGd3c0I1cXBHR1I4Rm4weUJwZUdTUlVBNVdfY1FXajBZQVJMdExTZWpyaG02eUY?oc=5",
      "published": "2026-12-04"
     }
    ],
