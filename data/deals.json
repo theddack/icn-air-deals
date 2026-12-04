@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T13:24:52+09:00",
+ "generated_at": "2026-12-04T18:11:42+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,18 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2337,
+  "rss_items": 2371,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2208,
+  "outlet_items": 2088,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 101,
-  "articles": 1093,
-  "new_articles": 0,
+  "articles": 1095,
+  "new_articles": 2,
   "deals": 233
  },
  "deals": [
@@ -7607,58 +7607,6 @@
    "status": "undated"
   },
   {
-   "id": "h-marriott-351fa15a6a",
-   "airline_id": "h-marriott",
-   "airline": "메리어트",
-   "airlines_mentioned": [
-    "메리어트"
-   ],
-   "kind": "hotel",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "Today Is The Last Day To Book Marriott Bonvoy's Travel Tuesday Sale And Save Up To 25% On Stays Through May",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "Today Is The Last Day To Book Marriott Bonvoy's Travel Tuesday Sale And Save Up To 25% On Stays Through May",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zUFVjUWJja0RVVFRGUy14ZDZVS3dDR1ZlWlgyalVGSHQ0QnRMZFBhcmxjYnZjMFpfd1NRbkZtRnd6Q3UzYUlEcDRuaUN4VDBFYmo3VmtJcUkxUlpfZEJ3bHQ0QnRRX0tzckxsaw?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 25%",
-   "verification": "news",
-   "first_published": "2026-12-02",
-   "last_published": "2026-12-02",
-   "first_seen": "2026-12-02T09:14:04+09:00",
-   "last_seen": "2026-12-02T09:14:04+09:00",
-   "articles": [
-    {
-     "title": "Today Is The Last Day To Book Marriott Bonvoy's Travel Tuesday Sale And Save Up To 25% On Stays Through May",
-     "outlet": "Travel Noire",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zUFVjUWJja0RVVFRGUy14ZDZVS3dDR1ZlWlgyalVGSHQ0QnRMZFBhcmxjYnZjMFpfd1NRbkZtRnd6Q3UzYUlEcDRuaUN4VDBFYmo3VmtJcUkxUlpfZEJ3bHQ0QnRRX0tzckxsaw?oc=5",
-     "published": "2026-12-02"
-    }
-   ],
-   "status": "undated"
-  },
-  {
    "id": "h-myrealtrip-6cb33f4323",
    "airline_id": "h-myrealtrip",
    "airline": "마이리얼트립",
@@ -7913,7 +7861,7 @@
    "status": "undated"
   },
   {
-   "id": "h-yeogi-0f45b151ff",
+   "id": "h-yeogi-5a732d0b37",
    "airline_id": "h-yeogi",
    "airline": "여기어때",
    "airlines_mentioned": [
@@ -7950,12 +7898,18 @@
    "first_published": "2026-12-03",
    "last_published": "2026-12-03",
    "first_seen": "2026-12-03T18:16:02+09:00",
-   "last_seen": "2026-12-03T18:16:02+09:00",
+   "last_seen": "2026-12-04T18:11:42+09:00",
    "articles": [
     {
      "title": "여기어때, 마카오정부관광청과 공동 프로모션…숙소·항공 할인",
      "outlet": "www.thepowernews.co.kr",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93UjNvamlKZUk2YzlSQS1BR0Nfd1l6ZFBlTVhWaUt2RnRLYVlQSENKMkRwVnphVHlHYmhnSmVVOE9iVlh2dzVrRmt4eF93V3AzRWxXbmJtUG5vZDJBOXRKSnd4RHNXdVJVeVV0ejZRWW5IM2tnLU5ET2RkOWt0Zw?oc=5",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "여기어때, 마카오정부관광청과 맞손···숙소·항공 등 할인",
+     "outlet": "스마트비즈",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yMlNzYVFwRE9YSVlYbFQ2N2tJMkFTU0NxTXNOVWJPcmlaLUQ3UTkzYkZBSUhidnVncjhUQUZ5UWx5dFFocGdaNEYxYkJFUFNjM1JaUmZFMmcyaW44WVcyLU9HVkpBbGwxei1IWQ?oc=5",
      "published": "2026-12-03"
     }
    ],
@@ -8552,6 +8506,64 @@
      "outlet": "Mashable",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NXzY2cm9rSkl3TmQxSnAzU0tmV2x0aW55XzlVWk5RejRZX0JuRXMybXpsQkpSYU44SDhpdWVCMW05dXJ3QXFnSDliUWhIdEZaZ3QxNk53VnBEN0tDNlJ6TUUyQlNOZ2xlREhmMkNOd28?oc=5",
      "published": "2026-12-03"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-marriott-351fa15a6a",
+   "airline_id": "h-marriott",
+   "airline": "메리어트",
+   "airlines_mentioned": [
+    "메리어트"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "[호텔·리조트 트렌드] 코트야드 바이 메리어트 세종, 겨울 객실 최대 25% 할인 프로모션 外",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "[호텔·리조트 트렌드] 코트야드 바이 메리어트 세종, 겨울 객실 최대 25% 할인 프로모션 外",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hV3dQYXhhLVRkZHFEa1JlMkd6R0l6ZVJ4UmY5dkpJSnZHVVkxMzFVbTFWR1Y2S050OWNzV0NRdzhiUHBVTVcyNVRYcXJTZ0FEc1pzMGhuTV9adzkxaGN4a0pfeWZ2V2l3ajlUQQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 25%",
+   "verification": "news",
+   "first_published": "2026-12-02",
+   "last_published": "2026-12-04",
+   "first_seen": "2026-12-02T09:14:04+09:00",
+   "last_seen": "2026-12-04T18:11:42+09:00",
+   "articles": [
+    {
+     "title": "[호텔·리조트 트렌드] 코트야드 바이 메리어트 세종, 겨울 객실 최대 25% 할인 프로모션 外",
+     "outlet": "베이비뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hV3dQYXhhLVRkZHFEa1JlMkd6R0l6ZVJ4UmY5dkpJSnZHVVkxMzFVbTFWR1Y2S050OWNzV0NRdzhiUHBVTVcyNVRYcXJTZ0FEc1pzMGhuTV9adzkxaGN4a0pfeWZ2V2l3ajlUQQ?oc=5",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "Today Is The Last Day To Book Marriott Bonvoy's Travel Tuesday Sale And Save Up To 25% On Stays Through May",
+     "outlet": "Travel Noire",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zUFVjUWJja0RVVFRGUy14ZDZVS3dDR1ZlWlgyalVGSHQ0QnRMZFBhcmxjYnZjMFpfd1NRbkZtRnd6Q3UzYUlEcDRuaUN4VDBFYmo3VmtJcUkxUlpfZEJ3bHQ0QnRRX0tzckxsaw?oc=5",
+     "published": "2026-12-02"
     }
    ],
    "status": "undated"
