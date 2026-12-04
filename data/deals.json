@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:14:09+09:00",
+ "generated_at": "2026-12-04T09:19:30+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2387,
+  "rss_items": 2253,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2087,
-  "outlet_new_articles": 0,
+  "outlet_items": 2097,
+  "outlet_new_articles": 1,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 100,
-  "articles": 1082,
-  "new_articles": 3,
-  "deals": 231
+  "articles": 1083,
+  "new_articles": 1,
+  "deals": 232
  },
  "deals": [
   {
@@ -8452,6 +8452,55 @@
      "outlet": "Mashable",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NXzY2cm9rSkl3TmQxSnAzU0tmV2x0aW55XzlVWk5RejRZX0JuRXMybXpsQkpSYU44SDhpdWVCMW05dXJ3QXFnSDliUWhIdEZaZ3QxNk53VnBEN0tDNlJ6TUUyQlNOZ2xlREhmMkNOd28?oc=5",
      "published": "2026-12-03"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "airpremia-f23a49fea1",
+   "airline_id": "airpremia",
+   "airline": "에어프레미아",
+   "airlines_mentioned": [
+    "에어프레미아"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.airpremia.com/",
+   "iata": [
+    "YP"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "에어부산, 광저우발 입국객 환영→에어프레미아, 전 노선 크리스마스 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-04",
+   "last_published": "2026-12-04",
+   "first_seen": "2026-12-04T09:19:30+09:00",
+   "last_seen": "2026-12-04T09:19:30+09:00",
+   "articles": [
+    {
+     "title": "에어부산, 광저우발 입국객 환영→에어프레미아, 전 노선 크리스마스 할인",
+     "outlet": "싱글리스트",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=787116",
+     "published": "2026-12-04"
     }
    ],
    "status": "undated"
