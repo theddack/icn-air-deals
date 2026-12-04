@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:37:49+09:00",
+ "generated_at": "2026-12-04T09:14:09+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2437,
+  "rss_items": 2387,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2045,
+  "outlet_items": 2087,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
-  "articles_with_summary": 102,
-  "articles": 1090,
-  "new_articles": 0,
-  "deals": 234
+  "articles_with_summary": 100,
+  "articles": 1082,
+  "new_articles": 3,
+  "deals": 231
  },
  "deals": [
   {
@@ -816,104 +816,6 @@
    "status": "live"
   },
   {
-   "id": "h-hotelscom-d44500b120",
-   "airline_id": "h-hotelscom",
-   "airline": "호텔스닷컴",
-   "airlines_mentioned": [
-    "호텔스닷컴"
-   ],
-   "kind": "platform",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "hotel",
-   "official_url": "https://kr.hotels.com/",
-   "iata": [],
-   "agencies": [],
-   "event_name": "블랙프라이 데이",
-   "headline": "호텔스닷컴 블랙프라이데이, 숙소 최대 50% 할인…27일·12월 1일엔 최대 75%",
-   "sale_start": "2026-11-18",
-   "sale_end": "2026-12-03",
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "TTL뉴스 요약문: …기간은 2026년 11월 18일부터 12월 3일까지이며, 숙박 기간은 2026년 11월 18일부터 2027년…",
-     "url": "http://www.ttlnews.com/news/articleView.html?idxno=3162661"
-    },
-    "discount": {
-     "title": "호텔스닷컴 블랙프라이데이, 숙소 최대 50% 할인…27일·12월 1일엔 최대 75%",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2hrbUNtYjZxY0g5WktZRllmWGd3UDNOZVMzbjNpNXQ3MjJZMlRSbzNpSXFNam9CT0Z1VGpKNE9sTDcwSzhVa0RmSjZQOXpjeW9jaEdTN0JuWDdFN09feTBhSXJvUUdfR2NCYjkxa0VWUHdMU0FRQk9XbWh0cGo3c2dvVQ?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 50%",
-   "verification": "news",
-   "first_published": "2026-11-16",
-   "last_published": "2026-11-17",
-   "first_seen": "2026-11-16T13:18:21+09:00",
-   "last_seen": "2026-11-20T03:40:04+09:00",
-   "articles": [
-    {
-     "title": "호텔스닷컴 블랙프라이데이, 숙소 최대 50% 할인…27일·12월 1일엔 최대 75%",
-     "outlet": "여행레저신문",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2hrbUNtYjZxY0g5WktZRllmWGd3UDNOZVMzbjNpNXQ3MjJZMlRSbzNpSXFNam9CT0Z1VGpKNE9sTDcwSzhVa0RmSjZQOXpjeW9jaEdTN0JuWDdFN09feTBhSXJvUUdfR2NCYjkxa0VWUHdMU0FRQk9XbWh0cGo3c2dvVQ?oc=5",
-     "published": "2026-11-17"
-    },
-    {
-     "title": "호텔스닷컴, 블랙 프라이데이 세일…수천 개 숙소 최대 50% 할인",
-     "outlet": "숙박매거진",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RaV91ZVhyc0VacnpUTU9NZTc3ZTNCeV8tMGtXUkplb3poTXVEU3g1QmVBbHFTbm5LRDZ6dU9JWUtfVG10dzNXeFRfZi05NXdPZzJNQ1dGOS1yR3R2cVJFOXNMMkNrQi1YLVRyMmxsdVRRUQ?oc=5",
-     "published": "2026-11-16"
-    },
-    {
-     "title": "[여행] 호텔스닷컴, 블랙 프라이데이 세일 진행…숙소 최대 50% 할인",
-     "outlet": "리뷰타임스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vV3BDLVFqWC15d0hZUXgwVFVTT29NeEJWZUFCa0k3UVZzcVFNOTl4VHYtd0NlUURuZ1VzdFJNY28xbElBcFdqNDVuN004VkRlWWlGY2dNZHhBWHpVVmhPSHJFYzJ4T0JvMTdiOE5NZ0E?oc=5",
-     "published": "2026-11-16"
-    },
-    {
-     "title": "호텔스닷컴, 블프 맞이 숙소 세일",
-     "outlet": "한스경제",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RU2tyTXMwTDRFTEpTbFFJaFVnb0czMWJHQTBYS3Z2cVcyTU9RQWNISGVGal9FNzZvcWowQkFvUnpEUVBKVHRvRXVzdC1BNGxQQWVZcUI1NGVMdGhZRFpqblk0alNtOWpfZ0R6S0c5VdIBb0FVX3lxTE9RU2tyTXMwTDRFTEpTbFFJaFVnb0czMWJHQTBYS3Z2cVcyTU9RQWNISGVGal9FNzZvcWowQkFvUnpEUVBKVHRvRXVzdC1BNGxQQWVZcUI1NGVMdGhZRFpqblk0alNtOWpfZ0R6S0c5VQ?oc=5",
-     "published": "2026-11-16"
-    },
-    {
-     "title": "호텔스닷컴, 블랙 프라이데이 세일…국내외 숙소 최대 50% 할인",
-     "outlet": "더퍼블릭",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QWDNyRUxMT1JEaXZqSndsb2VVS2RQLXZhc2EwQ3JKVGIyZS1naUhwb3g3OWp4b2prTWMwUUJULTZMY1QwTFdhUk45bm9MTUFqRVhkY1FiOTVuWktEYnZsVnRaV0dSdzV1Q1hlY1BBTdIBb0FVX3lxTE9QWDNyRUxMT1JEaXZqSndsb2VVS2RQLXZhc2EwQ3JKVGIyZS1naUhwb3g3OWp4b2prTWMwUUJULTZMY1QwTFdhUk45bm9MTUFqRVhkY1FiOTVuWktEYnZsVnRaV0dSdzV1Q1hlY1BBTQ?oc=5",
-     "published": "2026-11-16"
-    },
-    {
-     "title": "내년 연휴 숙소 미리 잡는다…호텔스닷컴, '블랙프라이 데이' 할인 돌입",
-     "outlet": "열린뉴스통신",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oc2I1TWVZRmltcENxVUZCX01PbE5qZTMzVWx4VXNHdmhnTmZKUUZPak9STlZCT19CR05kRU5OejA5Q1ctRllIWVVlOGY0WTUtUzk1MmRydUNpVi1STUV1Ym5CS1BFdw?oc=5",
-     "published": "2026-11-16"
-    },
-    {
-     "title": "호텔스닷컴, 블프 맞아 수천개 숙소 최대 50% 할인",
-     "outlet": "싱글리스트",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aNkY2NzRYQkRjbDRnMkN6ZFRNWUQ2alhGSW1mU1dnTldXSkdQOWtfVzBZV0g3SU9FR0drRmZXenR5ZXJyenhPTklWMW01aWc5dmFrTTRzZGxDa1VRYXhVd0hfZTRiQQ?oc=5",
-     "published": "2026-11-16"
-    },
-    {
-     "title": "호텔스닷컴, 블랙 프라이데이 세일 진행… 수천 개 숙소 최대 50% 할인",
-     "outlet": "TTL뉴스",
-     "url": "http://www.ttlnews.com/news/articleView.html?idxno=3162661",
-     "published": "2026-11-16"
-    }
-   ],
-   "status": "live"
-  },
-  {
    "id": "h-ihg-7d127a9c15",
    "airline_id": "h-ihg",
    "airline": "IHG",
@@ -1013,7 +915,7 @@
    "iata": [],
    "agencies": [],
    "event_name": "숙박세일페스타",
-   "headline": "“가평군서 자고, 먹고, 즐겼다”… 숙박세일 페스타 큰 성과",
+   "headline": "가평 숙박세일 페스타, 숙박 소비 16억5천만원 기록",
    "sale_start": "2026-11-22",
    "sale_end": null,
    "travel_start": null,
@@ -1041,22 +943,10 @@
    "discount": "최대 7만원 할인",
    "verification": "news",
    "first_published": "2026-10-21",
-   "last_published": "2026-12-01",
+   "last_published": "2026-11-30",
    "first_seen": "2026-10-21T23:28:51+09:00",
-   "last_seen": "2026-12-03T13:18:15+09:00",
+   "last_seen": "2026-12-02T09:14:04+09:00",
    "articles": [
-    {
-     "title": "“가평군서 자고, 먹고, 즐겼다”… 숙박세일 페스타 큰 성과",
-     "outlet": "일간투데이",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WZHgxUDJhT2Vqd3Njeko0SEo1Z2xha01WbDQxVHpxUmNocnhiekdfV2JDSTRmd1AtVlYzVjhlcEMyN0RaOTJ6dUliRWZITHBOcUtrVFlMOHU0XzZNVG9paFlRT3dMdzhlX19j?oc=5",
-     "published": "2026-12-01"
-    },
-    {
-     "title": "“가평서 자고, 먹고, 즐겼다”… 숙박세일 페스타 큰 성과",
-     "outlet": "경인종합일보",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrd1ozMU1lN2dlUm5lcHRLbE1QTXhUVU14WVNjbjdzeTI1R2llNEJ2eHQtUDdWdnlMY0U3Z004Y1ZSV09SZGpQd1pPdlRvYi1PNDdja0JJSXlYNzJpbzljNWRrbnBLLVJsM3RkdVUxa1JoUdIBckFVX3lxTFBrd1ozMU1lN2dlUm5lcHRLbE1QTXhUVU14WVNjbjdzeTI1R2llNEJ2eHQtUDdWdnlMY0U3Z004Y1ZSV09SZGpQd1pPdlRvYi1PNDdja0JJSXlYNzJpbzljNWRrbnBLLVJsM3RkdVUxa1JoUQ?oc=5",
-     "published": "2026-11-30"
-    },
     {
      "title": "가평 숙박세일 페스타, 숙박 소비 16억5천만원 기록",
      "outlet": "숙박매거진",
@@ -1109,12 +999,6 @@
      "title": "가평군 숙박세일 페스타, 숙박 소비액 16억 5천만 원…체류형 관광 활성화",
      "outlet": "뉴스21 통신",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3RlN6YktPZmxLa3kxeUNSeEtTWWFIQlZnYUNJaVpTX3NlLUFSMUlEVF9RTGpDV001Zm5TWnlYTmUyRXprWnVabGRmQmJvUjE0Z1ZZSWd3?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "“가평서 자고, 먹고, 즐겼다”… 숙박세일 페스타 성과 커",
-     "outlet": "문화일보",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4dU1MVWpNM2xkM3AxN29pYUE3eGxGaEx0ODZHN3hwRzNrQTNJV0RvTzdlVHBIN19LT3BlSHZ0UjFHZXdvYk5aQnpZeUxHTzNp?oc=5",
      "published": "2026-11-30"
     },
     {
@@ -1612,190 +1496,6 @@
      "outlet": "인더뉴스",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HTmw0VU11dEdkcEtPb3h1TUw5YjlwLS1MR0VPTmQ3T2tCZjFUakpxR2REbzA4TW42enMwYmc0bXp5S3pRVVctMEpQYTU0REFNTlloMXVuRFdTOHNYWDJ0V1NMSG4?oc=5",
      "published": "2026-11-30"
-    }
-   ],
-   "status": "live"
-  },
-  {
-   "id": "h-other-e8f2e26a93",
-   "airline_id": "h-other",
-   "airline": "브랜드 미확인",
-   "airlines_mentioned": [
-    "브랜드 미확인"
-   ],
-   "kind": "other",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "Boston Harbor Hotel Offers Up to 40% Off Through Dec. 3",
-   "sale_start": null,
-   "sale_end": "2026-12-03",
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "Boston Harbor Hotel Offers Up to 40% Off Through Dec. 3",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUNEdTJZZTJuSjNzSWZrUXNYYUxfM1o0aVFPajZVczNaLW1HOTAwNFFraVZPc3E1RFhRYkJreE9KdjVyMWo1T2MzM0VFWGQzRGNwLTJXeUNVMExkLWtuZ1ZKM1FWWUUtZk9pdHdCQXJrNkZTVzg4SWs3d0U3NGNEYUdIYWlFS0xid3Rqck00TFk?oc=5"
-    },
-    "discount": {
-     "title": "Boston Harbor Hotel Offers Up to 40% Off Through Dec. 3",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUNEdTJZZTJuSjNzSWZrUXNYYUxfM1o0aVFPajZVczNaLW1HOTAwNFFraVZPc3E1RFhRYkJreE9KdjVyMWo1T2MzM0VFWGQzRGNwLTJXeUNVMExkLWtuZ1ZKM1FWWUUtZk9pdHdCQXJrNkZTVzg4SWs3d0U3NGNEYUdIYWlFS0xid3Rqck00TFk?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 40%",
-   "verification": "news",
-   "first_published": "2026-11-24",
-   "last_published": "2026-11-24",
-   "first_seen": "2026-11-24T11:05:16+09:00",
-   "last_seen": "2026-11-24T11:05:16+09:00",
-   "articles": [
-    {
-     "title": "Boston Harbor Hotel Offers Up to 40% Off Through Dec. 3",
-     "outlet": "deeparrival.com",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUNEdTJZZTJuSjNzSWZrUXNYYUxfM1o0aVFPajZVczNaLW1HOTAwNFFraVZPc3E1RFhRYkJreE9KdjVyMWo1T2MzM0VFWGQzRGNwLTJXeUNVMExkLWtuZ1ZKM1FWWUUtZk9pdHdCQXJrNkZTVzg4SWs3d0U3NGNEYUdIYWlFS0xid3Rqck00TFk?oc=5",
-     "published": "2026-11-24"
-    }
-   ],
-   "status": "live"
-  },
-  {
-   "id": "h-banyantree-8d23e84e4b",
-   "airline_id": "h-banyantree",
-   "airline": "반얀트리",
-   "airlines_mentioned": [
-    "반얀트리"
-   ],
-   "kind": "hotel",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "domestic",
-   "lang": "ko",
-   "trial": false,
-   "baseline": "hotel",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": "창사 이래 첫 대규모 타임 세일",
-   "headline": "반얀트리, 호텔 자원 총출동 첫 '대규모 타임 세일' 3일까지 진행",
-   "sale_start": null,
-   "sale_end": "2026-12-03",
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "서울"
-   ],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "반얀트리, 호텔 자원 총출동 첫 '대규모 타임 세일' 3일까지 진행",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NZ3pyRDdyMl9PZ2lfSnJrazNVWmtjZVpIak96enYzbV93VXE5LW52bVZJUENjQWw3bkMtMEVlTTdLSE5xWDk0OHdFUGNMZkFTNVJrYnRhZlRPeFJqT1VPTmw1TmFzbjhlWlBDOA?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-11-27",
-   "last_published": "2026-11-28",
-   "first_seen": "2026-11-27T09:14:08+09:00",
-   "last_seen": "2026-11-29T02:49:01+09:00",
-   "articles": [
-    {
-     "title": "반얀트리, 호텔 자원 총출동 첫 '대규모 타임 세일' 3일까지 진행",
-     "outlet": "뉴스브라이트",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NZ3pyRDdyMl9PZ2lfSnJrazNVWmtjZVpIak96enYzbV93VXE5LW52bVZJUENjQWw3bkMtMEVlTTdLSE5xWDk0OHdFUGNMZkFTNVJrYnRhZlRPeFJqT1VPTmw1TmFzbjhlWlBDOA?oc=5",
-     "published": "2026-11-28"
-    },
-    {
-     "title": "[공간혁신] 도도했던 5성급 호텔이 블프 세일?…반얀트리 서울의 첫 할인이 던진 '셀프 어워딩'",
-     "outlet": "뉴스스페이스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DTjhMN0tsUTVkTzhUTWFLWlhzdWs5RzZBbTlreElwTm9wVDRLREVCQnpUZ1BrMDdGZUk4WlY4NzYwYjNtbWV6MWNOdk1Eb1hLSzdNUWRBYXczMGs2QnRxWQ?oc=5",
-     "published": "2026-11-27"
-    },
-    {
-     "title": "반얀트리 서울, 첫 전 부문 통합 할인…객실·다이닝·스파 등 통합 프로모션",
-     "outlet": "세계일보",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93eEtVSk91TUZCY1N0NnJDaTIyY2VDaFBmT2hrRnNEVHJhdzFWOVhjYmdnWExDTWhiUnJRRVYwYlZpb28ydVIySUx3SGZuT1Zv0gFUQVVfeXFMUG9zaldEQU5iZWV3cnJEUERTRDI4Y2FBazNpbG9uTFBJNlJsMXdXUDV1dzYya01tUktYczItVHFpTDNzY0xoc0NBT2JDUHRmXzJ5QTR3?oc=5",
-     "published": "2026-11-27"
-    },
-    {
-     "title": "반얀트리 서울, 객실 최저 60만원 \"창사 이래 첫 대규모 타임 세일\"",
-     "outlet": "남다른디테일",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE15UE9GWjNnd1JuckFkdnBzZ1V3X2lEWXhObVZnaUhtYjRQaG5tWmxwZkhJUWMyVExlR1oxdGhOWTFoUQ?oc=5",
-     "published": "2026-11-27"
-    }
-   ],
-   "status": "live"
-  },
-  {
-   "id": "h-other-b80f90a528",
-   "airline_id": "h-other",
-   "airline": "브랜드 미확인",
-   "airlines_mentioned": [
-    "브랜드 미확인"
-   ],
-   "kind": "other",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "Saatva’s Hotel-Quality Mattresses Are 20% Off With Our Exclusive Code Through December 3",
-   "sale_start": null,
-   "sale_end": "2026-12-03",
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "Saatva’s Hotel-Quality Mattresses Are 20% Off With Our Exclusive Code Through December 3",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVkw3Z1F1MlJJRnhVTXdLU0Vxdmp3d2xiTktGWW9lc2hEM1NxbHI1Zzd0NGhUUjB6QnV1UEZJSUppRVpJUUVvb2pQNFE4em1IU1Q1R3NSLTMtb21Ibld5UmlYNS1nRDdXdjZQUTRzUkJOTHRDZnlhTEhJTDJTSkNYZg?oc=5"
-    },
-    "discount": {
-     "title": "Saatva’s Hotel-Quality Mattresses Are 20% Off With Our Exclusive Code Through December 3",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVkw3Z1F1MlJJRnhVTXdLU0Vxdmp3d2xiTktGWW9lc2hEM1NxbHI1Zzd0NGhUUjB6QnV1UEZJSUppRVpJUUVvb2pQNFE4em1IU1Q1R3NSLTMtb21Ibld5UmlYNS1nRDdXdjZQUTRzUkJOTHRDZnlhTEhJTDJTSkNYZg?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "20% 할인",
-   "verification": "news",
-   "first_published": "2026-12-02",
-   "last_published": "2026-12-02",
-   "first_seen": "2026-12-03T13:18:15+09:00",
-   "last_seen": "2026-12-03T13:18:15+09:00",
-   "articles": [
-    {
-     "title": "Saatva’s Hotel-Quality Mattresses Are 20% Off With Our Exclusive Code Through December 3",
-     "outlet": "ELLE Decor",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVkw3Z1F1MlJJRnhVTXdLU0Vxdmp3d2xiTktGWW9lc2hEM1NxbHI1Zzd0NGhUUjB6QnV1UEZJSUppRVpJUUVvb2pQNFE4em1IU1Q1R3NSLTMtb21Ibld5UmlYNS1nRDdXdjZQUTRzUkJOTHRDZnlhTEhJTDJTSkNYZg?oc=5",
-     "published": "2026-12-02"
     }
    ],
    "status": "live"
@@ -2572,7 +2272,7 @@
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "트리니티항공, 12월 결제 할인 프로모션...국제선 항공권 최대 8만원 할인",
+   "headline": "트리니티항공, 12월 결제 프로모션…국제선 항공권 최대 8만원 할인",
    "sale_start": null,
    "sale_end": "2026-12-31",
    "travel_start": "2026-12-13",
@@ -2591,18 +2291,24 @@
      "url": "http://www.kdfnews.com/news/articleView.html?idxno=191791"
     },
     "discount": {
-     "title": "트리니티항공, 12월 결제 할인 프로모션...국제선 항공권 최대 8만원 할인",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pUDZKcVNtUnRucTFxYWlUcFotSm9CY3NtbXNwNnZ6QmV6cGdBcEI0V3BKMmtYMXFTWmVKZkFHX2VIMS1oWGJKN0twR01vaVpGN0dxekdUcWVpQ2hoQzBwY05ORkxsb0Q0T0o4cnJ3NTBhdw?oc=5"
+     "title": "트리니티항공, 12월 결제 프로모션…국제선 항공권 최대 8만원 할인",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQZDgzTVMySlV3Rk5IRWg3UmNlR2JvZ3F3cklUbDdRWUc4UHhpSDlpUnlIb2VRWGRZT1BVUGFxMFV6NnU4TlVheTRVS1R1VzFELThhcDlwak9Va0ZKWWc?oc=5"
     }
    },
    "from_icn": "unknown",
    "discount": "최대 8만원 할인",
    "verification": "news",
    "first_published": "2026-12-03",
-   "last_published": "2026-12-03",
+   "last_published": "2026-12-04",
    "first_seen": "2026-12-03T18:16:02+09:00",
-   "last_seen": "2026-12-03T22:17:33+09:00",
+   "last_seen": "2026-12-04T09:14:09+09:00",
    "articles": [
+    {
+     "title": "트리니티항공, 12월 결제 프로모션…국제선 항공권 최대 8만원 할인",
+     "outlet": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQZDgzTVMySlV3Rk5IRWg3UmNlR2JvZ3F3cklUbDdRWUc4UHhpSDlpUnlIb2VRWGRZT1BVUGFxMFV6NnU4TlVheTRVS1R1VzFELThhcDlwak9Va0ZKWWc?oc=5",
+     "published": "2026-12-04"
+    },
     {
      "title": "트리니티항공, 12월 결제 할인 프로모션...국제선 항공권 최대 8만원 할인",
      "outlet": "중앙이코노미뉴스",
@@ -3060,105 +2766,6 @@
     }
    ],
    "status": "live"
-  },
-  {
-   "id": "h-other-9567c4d8b6",
-   "airline_id": "h-other",
-   "airline": "브랜드 미확인",
-   "airlines_mentioned": [
-    "브랜드 미확인"
-   ],
-   "kind": "other",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "NEWS & OFFERS: Aer Lingus Reveals First-Ever Premium Economy and More, Avios Hotels 50% Devaluation & Radisson Black Friday Sale",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {},
-   "from_icn": null,
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-11-19",
-   "last_published": "2026-11-19",
-   "first_seen": "2026-11-19T09:14:04+09:00",
-   "last_seen": "2026-11-19T09:14:04+09:00",
-   "articles": [
-    {
-     "title": "NEWS & OFFERS: Aer Lingus Reveals First-Ever Premium Economy and More, Avios Hotels 50% Devaluation & Radisson Black Friday Sale",
-     "outlet": "Turning Left For Less -",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbHpYelllNUJHbWd1ak1Td3g4UWRrc1FTSEk4RVJCSWNJV3FQSnpjck1nczUwV3RfLTZKb2h0bFR3T0FKT2RjOWFYa0doVmpIWXdHa1VsMHRkLUhNLTFEZVZFSWZHN0RnMkZkQjNLd0JDb291MXVkczZzak9DVkVpM0k0dzJqSEJDS05BY0pxeGw0U3k4d2N3ZmRDZDExX290ci1UQ0RtUl9rbmVjcDBLTzhnQ05CWTN3MGtPM1BvX3U5LVowWWI3ekRoREwzbGJvTXVIR2FyTzhVcS1SeUcyYmg5MTNhYXFCdGpFY2J3?oc=5",
-     "published": "2026-11-19"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "h-other-06be4f880e",
-   "airline_id": "h-other",
-   "airline": "브랜드 미확인",
-   "airlines_mentioned": [
-    "브랜드 미확인"
-   ],
-   "kind": "other",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "The UK breaks with free breakfast, dinner AND spa treatments – and new 30% off room sale",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "The UK breaks with free breakfast, dinner AND spa treatments – and new 30% off room sale",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFFMTnZJZDExMDdORlVuZDZLT1NZX2ZiRENSVkROR3J4cG5vT0I4ZnFmdDIwbG9UcXZ5SDJ1cWV5aTZOQWxFZlhWSHdpWk1QSFkyY2poSmlIZmFrMkJoQm9SeXpYUXFjVm5JVVY4ZDdNWVVBenpaVGpFOEhWdk5KME5LVXRLa1ZYc3Zfb3lRUzl1Yzg?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "30% 할인",
-   "verification": "news",
-   "first_published": "2026-11-19",
-   "last_published": "2026-11-19",
-   "first_seen": "2026-11-19T18:16:03+09:00",
-   "last_seen": "2026-11-19T18:16:03+09:00",
-   "articles": [
-    {
-     "title": "The UK breaks with free breakfast, dinner AND spa treatments – and new 30% off room sale",
-     "outlet": "The Sun",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFFMTnZJZDExMDdORlVuZDZLT1NZX2ZiRENSVkROR3J4cG5vT0I4ZnFmdDIwbG9UcXZ5SDJ1cWV5aTZOQWxFZlhWSHdpWk1QSFkyY2poSmlIZmFrMkJoQm9SeXpYUXFjVm5JVVY4ZDdNWVVBenpaVGpFOEhWdk5KME5LVXRLa1ZYc3Zfb3lRUzl1Yzg?oc=5",
-     "published": "2026-11-19"
-    }
-   ],
-   "status": "undated"
   },
   {
    "id": "multi-e3b754bb09",
@@ -4215,6 +3822,60 @@
    "status": "undated"
   },
   {
+   "id": "h-accor-bd4e00ceff",
+   "airline_id": "h-accor",
+   "airline": "아코르",
+   "airlines_mentioned": [
+    "아코르"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "ALL Accor Black Friday: Up to 35% Off Hotels in Canada",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "캐나다"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "ALL Accor Black Friday: Up to 35% Off Hotels in Canada",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVHFyX0JwUW9JRHJ3MHl3ckdycjdyeUh4S1kwRHRrclI4QnhsbTBac29fRGpnOG42Rjg5Q3ZJYW1hMjRWR1NUOUZkRmw4V2dnR1E4RzQyNi1ZVkVVM2hsN0locE13ZjBUcXVDZHdtelAzeVQxTEFDckZ0NHJwUTcxeU13?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 35%",
+   "verification": "news",
+   "first_published": "2026-11-23",
+   "last_published": "2026-11-23",
+   "first_seen": "2026-11-24T09:14:07+09:00",
+   "last_seen": "2026-11-24T09:14:07+09:00",
+   "articles": [
+    {
+     "title": "ALL Accor Black Friday: Up to 35% Off Hotels in Canada",
+     "outlet": "Milesopedia",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVHFyX0JwUW9JRHJ3MHl3ckdycjdyeUh4S1kwRHRrclI4QnhsbTBac29fRGpnOG42Rjg5Q3ZJYW1hMjRWR1NUOUZkRmw4V2dnR1E4RzQyNi1ZVkVVM2hsN0locE13ZjBUcXVDZHdtelAzeVQxTEFDckZ0NHJwUTcxeU13?oc=5",
+     "published": "2026-11-23"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "pal-34184a27f3",
    "airline_id": "pal",
    "airline": "필리핀항공",
@@ -4270,60 +3931,6 @@
      "outlet": "Chosunbiz",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONDlaSS1OMjVtdzZIZ2VMRm1MNGtZN3Q5VjgyZmU4MWFXc1oyN2M0c1RHYXQ0cnJsWlN6Q05LSWdvb0cwTXo4aHZNN0JnenJiaktwUDZUMkhVSHNZRXRCUTd5ODZteHBEM0xqaVdabWJDNmEwek11WUFuYUo4V1NqOENyZHNoVVVhYk9GStIBoAFBVV95cUxQVEs1U2xYaHBIazFUNk14dHRFak9jdFJRNlRkS0tOcUVsajRDMUxDQ3hEQWgzU1lncmljZWRXd1dSUHFmWlJ4Ylg1eVBLc3RLVk9pOHBoTVQtNnBpNk1UMWpBa2M3MTdLVVlMTUtHTTU3d2N5cDJfb19RbG8xTVZyalNWMXBKS040YVdZM2xaaEtrTU1JOG1SR2RHSldLOHFP?oc=5",
      "published": "2026-11-22"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "h-accor-bd4e00ceff",
-   "airline_id": "h-accor",
-   "airline": "아코르",
-   "airlines_mentioned": [
-    "아코르"
-   ],
-   "kind": "hotel",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "ALL Accor Black Friday: Up to 35% Off Hotels in Canada",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "캐나다"
-   ],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "ALL Accor Black Friday: Up to 35% Off Hotels in Canada",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVHFyX0JwUW9JRHJ3MHl3ckdycjdyeUh4S1kwRHRrclI4QnhsbTBac29fRGpnOG42Rjg5Q3ZJYW1hMjRWR1NUOUZkRmw4V2dnR1E4RzQyNi1ZVkVVM2hsN0locE13ZjBUcXVDZHdtelAzeVQxTEFDckZ0NHJwUTcxeU13?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 35%",
-   "verification": "news",
-   "first_published": "2026-11-23",
-   "last_published": "2026-11-23",
-   "first_seen": "2026-11-24T09:14:07+09:00",
-   "last_seen": "2026-11-24T09:14:07+09:00",
-   "articles": [
-    {
-     "title": "ALL Accor Black Friday: Up to 35% Off Hotels in Canada",
-     "outlet": "Milesopedia",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVHFyX0JwUW9JRHJ3MHl3ckdycjdyeUh4S1kwRHRrclI4QnhsbTBac29fRGpnOG42Rjg5Q3ZJYW1hMjRWR1NUOUZkRmw4V2dnR1E4RzQyNi1ZVkVVM2hsN0locE13ZjBUcXVDZHdtelAzeVQxTEFDckZ0NHJwUTcxeU13?oc=5",
-     "published": "2026-11-23"
     }
    ],
    "status": "undated"
@@ -4848,147 +4455,6 @@
      "outlet": "싱글리스트",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44TjIyNUM3a29aeWJaTFFJbmdveS1BbUVZdFdVYXJ1djhhZTR0MENRdVpGMUFDWGM2R0czRTFoVEtOTzRQM05JMDhrVkhMZUZQWUtQNjQ5VU9YWG55NzgxS0dGUDZXQQ?oc=5",
      "published": "2026-11-25"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "h-yeogi-99b400c25e",
-   "airline_id": "h-yeogi",
-   "airline": "여기어때",
-   "airlines_mentioned": [
-    "여기어때"
-   ],
-   "kind": "platform",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "domestic",
-   "lang": "ko",
-   "trial": false,
-   "baseline": "hotel",
-   "official_url": "https://www.yeogi.com/",
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "광양시, 섬진강권 4개 시·군 숙박 할인 ‘섬진강여행 여기어때’ > 뉴스",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "경기"
-   ],
-   "conditions": [
-    "쿠폰",
-    "선착순"
-   ],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "여기어때, 경기 웰니스 숙박·레저 상품 최대 5만원 할인",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2pjZGhWcWRfcGNQcEhpZkNGakRqZVd0cXZsaEJEMi1JU2c3c25IN191RHF3emhmTThOMGp3Y0ZmWi1Hal9sckk2akQzUmR1YlpBVUZGekFIN0NCV2J2QWtSaktPYmlBM0NfSFMxYWpmNEpFbGR4cTEyOGlMYTc4VzFERzNBUFNzTGNR?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 5만원 할인",
-   "verification": "news",
-   "first_published": "2026-10-19",
-   "last_published": "2026-11-25",
-   "first_seen": "2026-10-19T13:48:24+09:00",
-   "last_seen": "2026-11-26T09:14:05+09:00",
-   "articles": [
-    {
-     "title": "광양시, 섬진강권 4개 시·군 숙박 할인 ‘섬진강여행 여기어때’ > 뉴스",
-     "outlet": "더코리아",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5wbGtIY0owX3Y5aDZKdnVxQmN3Vm5WUk1GUDE0VnIyMVlScmVIU2dhTFVBZ1ZnNnVSZWZSakJQZ2pLQTZM?oc=5",
-     "published": "2026-11-25"
-    },
-    {
-     "title": "광양·구례·곡성·하동 뭉쳤다, ‘섬진강여행 여기어때’ 숙박 2만 원 할인 혜택 제공",
-     "outlet": "이트레블뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5WUkNhSjh3cktJa2hCRExPaGtpV29WcVQzT2R4dWlkSDBTV2IyWnRFWldaYVEzM3l6TDAyc1dn?oc=5",
-     "published": "2026-11-25"
-    },
-    {
-     "title": "광양시, 섬진강권 4개 시·군 숙박 할인 ‘섬진강여행 여기어때’",
-     "outlet": "https://www.kmaeilsinbo.kr/",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XZGJib19YMno5RVhta0dLM1NQSl90dlV6Q29yU0gxUWRDMzliY2tSNmFsUFVJdnBORVFsUWNaWDZKT1NveW9LbU93NUpkb0NMOXNtSEQtb2k5ZXRFeU40cjhrdmpxaXdudjZxSFZ3?oc=5",
-     "published": "2026-11-24"
-    },
-    {
-     "title": "광양시, 섬진강권 4개 시·군 숙박 할인 ‘섬진강여행 여기어때’ 행사 운영",
-     "outlet": "호남타임즈",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aTGxwMFBoZUZweHJVMno1UXU4M08wMi1nQWRwM2lTbUk1amJzdHJaclNrX2RGb3FqX0Y4WjNSU09PbTNyMmkxaG91SFlTOVZxTTVwTjJ2dUZMMUFVNm5Ea2lYLVJtVWEybWw3OVBB?oc=5",
-     "published": "2026-11-24"
-    },
-    {
-     "title": "광양·구례·곡성·하동 숙박 2만 원 할인… ‘섬진강여행 여기어때’ 선착순 모집",
-     "outlet": "녹색경제신문",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yYVVvMTU3Y19LZFRKcEJWQWlhb180WnZEYWRoY1VpSERqVEdlSVJRR0xNUXg4NDFQQ05IUUpvb2R5anRQQy1Dd1c3M2Y4R3lKbGhmeFQxWktBb2ZwbkNCNGhfeDBzVHhk?oc=5",
-     "published": "2026-11-24"
-    },
-    {
-     "title": "'섬진강여행 여기어때'...광양시, 섬진강권 숙박시설 이용객 2만원 할인 혜택 제공",
-     "outlet": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hQWJVNFZuMVhZRWFUSkFFR3lQLXJUbEt6Q0hiN2d6YVBCUFJEbzQxRlA1U0FkaGpaUEcxdW1Fdy1RdXJGU1FudzRoNENtS0oyb1J2SHRxNzFrdw?oc=5",
-     "published": "2026-11-24"
-    },
-    {
-     "title": "광양시 '섬진강여행 여기어때' 숙박 할인",
-     "outlet": "브레이크뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBnX0M5ZVRISEpVVTltU1MzTXNJbEZ6b1BnVk4tbHFteldRd0ZONkFIaXV4S2dsN1ZPcGFNSTlUWmREQQ?oc=5",
-     "published": "2026-11-24"
-    },
-    {
-     "title": "광양시, 섬진강권 4개 시·군 숙박 할인 ‘섬진강여행 여기어때’ 실시",
-     "outlet": "KJB광주방송",
-     "url": "https://news.google.com/rss/articles/CBMiNEFVX3lxTE1tQ1hIVUx0SUg3SWlDczhfbDgtNllWQnI1NU82akZwUERfM19uUFdHbnc5S24?oc=5",
-     "published": "2026-11-24"
-    },
-    {
-     "title": "여기어때, 춘천시와 늦가을 숙박 할인 행사…최대 3만원 혜택",
-     "outlet": "한스경제",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02NG9JRUo3REJUbktfYTdQWkRGTk0xTXFYZWJYT1MxSXZ5eFJzbzVrTmw2SUU2dWdrZ3laX01lcFV5cHlIMTdlWC1HSHBCZzVlOXJ6V2FXLXBkbV9JUU00b3BsRlpHWXhWdlV3T9IBb0FVX3lxTFBpbjZzSHpqX0VHZWFCRjIzNGJ1bWFQSXJ6NktwRDJYRmNKSmd6Y0dJR2FfQVQzVnhOMGRvSDFhai1DaEhnc25kb1dRVnlqdUl4aFJWbi1pX3ZZMS1pTWp1QXNOSzhMQ3RyTjJzR29FRQ?oc=5",
-     "published": "2026-10-29"
-    },
-    {
-     "title": "여기어때·춘천시, 가을 숙박 할인전…최대 3만원 쿠폰",
-     "outlet": "핀포인트뉴스",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5UE5XUmE2ajczT2Z1MnNsRENCYXpaX2s5T1k5WllVUVFqNGVrMTUxM2dxNHh1THlhUHZCenR2amhlTE5VWUVCNHZMT0Q5Y1ViRnJWb05FZHVSUlN4ekVENUpONlFEeHQ5WkxrVjNMeDJ2QnPSAXdBVV95cUxQWWpLUm5wMXlERmU3TUFUTU0tLURfMGNraWN2OHNLWmo0MDRGMXdqTjJTOEQ0U0FvbzF2NFVKUHl6REJ0X1E0aG1EM3NhNUduRGh6TEpVOFdiQTMzMHVVTm1FeWNDWkQtMjhzTWlHSWFCOW9HV1gzVQ?oc=5",
-     "published": "2026-10-28"
-    },
-    {
-     "title": "여기어때, 춘천 가을 여행 지원…숙박 할인전 진행",
-     "outlet": "일간대한뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kdkx4aVMwcXAtWHZ1UFlsUmVtT2hZUjdnTi1ROVp5M1RTX1dUajg2TDZIYThHam5VbTVVQlhmSWtuZndGbTdfYzdKYUV1T3pTZnBza0d2cldsd0RINEE0YTlHWXBOTVE?oc=5",
-     "published": "2026-10-28"
-    },
-    {
-     "title": "여기어때, 경기 웰니스 숙박·레저 상품 최대 5만원 할인",
-     "outlet": "글로벌이코노믹",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2pjZGhWcWRfcGNQcEhpZkNGakRqZVd0cXZsaEJEMi1JU2c3c25IN191RHF3emhmTThOMGp3Y0ZmWi1Hal9sckk2akQzUmR1YlpBVUZGekFIN0NCV2J2QWtSaktPYmlBM0NfSFMxYWpmNEpFbGR4cTEyOGlMYTc4VzFERzNBUFNzTGNR?oc=5",
-     "published": "2026-10-19"
-    },
-    {
-     "title": "경기관광공사, 도내 웰니스 여행 '여기어때'서 최대 5만원 할인",
-     "outlet": "비욘드포스트",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wdm5NWHlBTkpPLXBTU0NwR3R1Qi1VVy1yb0laOWc3N2FIaW1Za21WaXFzSlQ0MkJrSzc3RmM2YTRBUmYzTEJSU1p4aE1ndWZjWnpud1lhY0RpOXpOWm4zeGJubGNheGFhR2x0UW9IY2gzN0puclp2bFVGNA?oc=5",
-     "published": "2026-10-19"
-    },
-    {
-     "title": "여기어때, 경기도 웰니스 여행 할인…숙박·레저 수요 공략",
-     "outlet": "메가경제",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TZ00wMFM5cW5HR2hGbmtnbGY2eGVxbzVwcjBoekxaS05kcUEyNzl6VmpDSno0V2hZNVIyWTJCcDNKbEVQMC0wenF5bF82UGJ4ZVN5YUlYU3ZILWdnV1lFVGxrRmV0M1NuVWJva3A1RVVnVkdz0gFyQVVfeXFMTmplSTJsR1VBSTlsdGJ5S0hTa3gzajdxeVBJT1Jfa0NDMThlVGFOYmYtLWVPcnlyaGgybzI3SGhPM1A1bDdJY01SMEZtRHRRQ05fVDJNUnRFX2xCVnhGYnZTTGhJRlM0YUx5MkpFYkh3a0NB?oc=5",
-     "published": "2026-10-19"
-    },
-    {
-     "title": "여기어때, 경기도 웰니스 여행 떠나면 ‘5만원’ 할인",
-     "outlet": "일간대한뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmaTY0M3hSazhVSUFWN2Z0UmI0MXEyUEJWUE4wdFh4TW44elFGdkRrV1VqakJ0Ry1XSldSVF9lT0RLOUdMdzNmZ2VzT3JCbjB0b3lubXRYY0VRaEtobzZzUWJaWjA1VjQ?oc=5",
-     "published": "2026-10-19"
     }
    ],
    "status": "undated"
@@ -8777,6 +8243,69 @@
    "status": "undated"
   },
   {
+   "id": "aircanada-bbdce881bb",
+   "airline_id": "aircanada",
+   "airline": "에어캐나다",
+   "airlines_mentioned": [
+    "에어캐나다"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.aircanada.com/kr/ko/aco/home.html",
+   "iata": [
+    "AC"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "신세계여행사🍀 오늘 하루만! 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [
+    {
+     "origin": null,
+     "destination": "한국"
+    }
+   ],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "신세계여행사🍀 오늘 하루만! 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKZTFOczN1dV9NVjdkeUxleDBfcWNuRjVaWmtXM2Voc0xYVDk3YVZWZlpaekxsekp6ODhWUjFiTnZZMWMzcmdaSFdrMkgwc1paOTNCdkdXSEZhU0Y0d1E?oc=5"
+    },
+    "route": {
+     "title": "신세계여행사🍀 오늘 하루만! 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKZTFOczN1dV9NVjdkeUxleDBfcWNuRjVaWmtXM2Voc0xYVDk3YVZWZlpaekxsekp6ODhWUjFiTnZZMWMzcmdaSFdrMkgwc1paOTNCdkdXSEZhU0Y0d1E?oc=5"
+    }
+   },
+   "from_icn": "no",
+   "discount": "최대 20%",
+   "verification": "news",
+   "first_published": "2026-12-03",
+   "last_published": "2026-12-03",
+   "first_seen": "2026-12-04T09:14:09+09:00",
+   "last_seen": "2026-12-04T09:14:09+09:00",
+   "articles": [
+    {
+     "title": "신세계여행사🍀 오늘 하루만! 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
+     "outlet": "캐나다 한국일보",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKZTFOczN1dV9NVjdkeUxleDBfcWNuRjVaWmtXM2Voc0xYVDk3YVZWZlpaekxsekp6ODhWUjFiTnZZMWMzcmdaSFdrMkgwc1paOTNCdkdXSEZhU0Y0d1E?oc=5",
+     "published": "2026-12-03"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-tripbtoz-c5fc184ada",
    "airline_id": "h-tripbtoz",
    "airline": "트립비토즈",
@@ -9230,125 +8759,6 @@
      "outlet": "브레이크뉴스",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9xMGtMYlVvOVQ3NXh3VE5IdTRfTnI3dUNMVjU1THZycVUxQnJkQWJ0MjJlLXVZWnVXdHpnMFZhZDlmZw?oc=5",
      "published": "2026-11-06"
-    }
-   ],
-   "status": "stale"
-  },
-  {
-   "id": "airbusan-b8c86413b9",
-   "airline_id": "airbusan",
-   "airline": "에어부산",
-   "airlines_mentioned": [
-    "에어부산"
-   ],
-   "kind": "domestic",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.airbusan.com/",
-   "iata": [
-    "BX"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "에어부산 연차 딱 하루 내고, 3박5일 중국 광저우 여행! 부산 출발 편도 총액 149,900원부터🎈",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [
-    {
-     "origin": "부산(PUS)",
-     "destination": null
-    }
-   ],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "에어부산 연차 딱 하루 내고, 3박5일 중국 광저우 여행! 부산 출발 편도 총액 149,900원부터🎈",
-     "url": "https://www.airbusan.com/#mail-149658625d65af90"
-    },
-    "route": {
-     "title": "에어부산 연차 딱 하루 내고, 3박5일 중국 광저우 여행! 부산 출발 편도 총액 149,900원부터🎈",
-     "url": "https://www.airbusan.com/#mail-149658625d65af90"
-    }
-   },
-   "from_icn": "no",
-   "discount": "149,900원부터",
-   "verification": "official",
-   "first_published": "2026-11-03",
-   "last_published": "2026-11-03",
-   "first_seen": "2026-11-03T16:15:01+09:00",
-   "last_seen": "2026-11-03T16:15:01+09:00",
-   "articles": [
-    {
-     "title": "에어부산 연차 딱 하루 내고, 3박5일 중국 광저우 여행! 부산 출발 편도 총액 149,900원부터🎈",
-     "outlet": "에어부산 메일",
-     "url": "https://www.airbusan.com/#mail-149658625d65af90",
-     "published": "2026-11-03"
-    }
-   ],
-   "status": "stale"
-  },
-  {
-   "id": "h-clubmed-561b8f7f14",
-   "airline_id": "h-clubmed",
-   "airline": "클럽메드",
-   "airlines_mentioned": [
-    "클럽메드"
-   ],
-   "kind": "hotel",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "Club Med Launches Up to 30% Off Resorts in Maldives, Thailand and Asia",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "몰디브",
-    "태국",
-    "아시아"
-   ],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "Club Med Launches Up to 30% Off Resorts in Maldives, Thailand and Asia",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbEtadDZzaC1xaG5NekVJZjI5eURWQUNZbDB0R2V0dlhIbExzR2N3bFhWSV9hZGVuM3YwRXcyNlNidUg1SFlBTjBjc2QzVU53U25TOTlDV3laM1BtYmVidW9jRDkzaHp4SWZvaVlaRUxEWDJJNk01NUxWYTZ0UzZKSmZ6OGhlYjNZbXhqSmxxSDJQOGZhUUp6eERQUHFUb0twXy1kaGNVVWF2M2g3dzlhWg?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 30%",
-   "verification": "news",
-   "first_published": "2026-11-03",
-   "last_published": "2026-11-03",
-   "first_seen": "2026-11-03T22:17:33+09:00",
-   "last_seen": "2026-11-03T22:17:33+09:00",
-   "articles": [
-    {
-     "title": "Club Med Launches Up to 30% Off Resorts in Maldives, Thailand and Asia",
-     "outlet": "Rus Tourism News",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbEtadDZzaC1xaG5NekVJZjI5eURWQUNZbDB0R2V0dlhIbExzR2N3bFhWSV9hZGVuM3YwRXcyNlNidUg1SFlBTjBjc2QzVU53U25TOTlDV3laM1BtYmVidW9jRDkzaHp4SWZvaVlaRUxEWDJJNk01NUxWYTZ0UzZKSmZ6OGhlYjNZbXhqSmxxSDJQOGZhUUp6eERQUHFUb0twXy1kaGNVVWF2M2g3dzlhWg?oc=5",
-     "published": "2026-11-03"
     }
    ],
    "status": "stale"
@@ -14129,6 +13539,58 @@
    "status": "stale"
   },
   {
+   "id": "h-other-06be4f880e",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "The UK breaks with free breakfast, dinner AND spa treatments – and new 30% off room sale",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "The UK breaks with free breakfast, dinner AND spa treatments – and new 30% off room sale",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFFMTnZJZDExMDdORlVuZDZLT1NZX2ZiRENSVkROR3J4cG5vT0I4ZnFmdDIwbG9UcXZ5SDJ1cWV5aTZOQWxFZlhWSHdpWk1QSFkyY2poSmlIZmFrMkJoQm9SeXpYUXFjVm5JVVY4ZDdNWVVBenpaVGpFOEhWdk5KME5LVXRLa1ZYc3Zfb3lRUzl1Yzg?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "30% 할인",
+   "verification": "news",
+   "first_published": "2026-11-19",
+   "last_published": "2026-11-19",
+   "first_seen": "2026-11-19T18:16:03+09:00",
+   "last_seen": "2026-11-19T18:16:03+09:00",
+   "articles": [
+    {
+     "title": "The UK breaks with free breakfast, dinner AND spa treatments – and new 30% off room sale",
+     "outlet": "The Sun",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFFMTnZJZDExMDdORlVuZDZLT1NZX2ZiRENSVkROR3J4cG5vT0I4ZnFmdDIwbG9UcXZ5SDJ1cWV5aTZOQWxFZlhWSHdpWk1QSFkyY2poSmlIZmFrMkJoQm9SeXpYUXFjVm5JVVY4ZDdNWVVBenpaVGpFOEhWdk5KME5LVXRLa1ZYc3Zfb3lRUzl1Yzg?oc=5",
+     "published": "2026-11-19"
+    }
+   ],
+   "status": "stale"
+  },
+  {
    "id": "h-marriott-a06b6b2c0a",
    "airline_id": "h-marriott",
    "airline": "메리어트",
@@ -14441,6 +13903,104 @@
      "title": "트리니티항공, 30일까지 국제선 특가 항공권 판매",
      "outlet": "브레이크뉴스",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5xa3JzRU9CU2lzODJIUWtxM3hjTng3aElVV1JwX2ZiRU8tUmNCajFXQ3cwVFNXcGVOSVR3QUl4eVg1QQ?oc=5",
+     "published": "2026-11-16"
+    }
+   ],
+   "status": "ended"
+  },
+  {
+   "id": "h-hotelscom-d44500b120",
+   "airline_id": "h-hotelscom",
+   "airline": "호텔스닷컴",
+   "airlines_mentioned": [
+    "호텔스닷컴"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://kr.hotels.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": "블랙프라이 데이",
+   "headline": "호텔스닷컴 블랙프라이데이, 숙소 최대 50% 할인…27일·12월 1일엔 최대 75%",
+   "sale_start": "2026-11-18",
+   "sale_end": "2026-12-03",
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "TTL뉴스 요약문: …기간은 2026년 11월 18일부터 12월 3일까지이며, 숙박 기간은 2026년 11월 18일부터 2027년…",
+     "url": "http://www.ttlnews.com/news/articleView.html?idxno=3162661"
+    },
+    "discount": {
+     "title": "호텔스닷컴 블랙프라이데이, 숙소 최대 50% 할인…27일·12월 1일엔 최대 75%",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2hrbUNtYjZxY0g5WktZRllmWGd3UDNOZVMzbjNpNXQ3MjJZMlRSbzNpSXFNam9CT0Z1VGpKNE9sTDcwSzhVa0RmSjZQOXpjeW9jaEdTN0JuWDdFN09feTBhSXJvUUdfR2NCYjkxa0VWUHdMU0FRQk9XbWh0cGo3c2dvVQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 50%",
+   "verification": "news",
+   "first_published": "2026-11-16",
+   "last_published": "2026-11-17",
+   "first_seen": "2026-11-16T13:18:21+09:00",
+   "last_seen": "2026-11-20T03:40:04+09:00",
+   "articles": [
+    {
+     "title": "호텔스닷컴 블랙프라이데이, 숙소 최대 50% 할인…27일·12월 1일엔 최대 75%",
+     "outlet": "여행레저신문",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2hrbUNtYjZxY0g5WktZRllmWGd3UDNOZVMzbjNpNXQ3MjJZMlRSbzNpSXFNam9CT0Z1VGpKNE9sTDcwSzhVa0RmSjZQOXpjeW9jaEdTN0JuWDdFN09feTBhSXJvUUdfR2NCYjkxa0VWUHdMU0FRQk9XbWh0cGo3c2dvVQ?oc=5",
+     "published": "2026-11-17"
+    },
+    {
+     "title": "호텔스닷컴, 블랙 프라이데이 세일…수천 개 숙소 최대 50% 할인",
+     "outlet": "숙박매거진",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RaV91ZVhyc0VacnpUTU9NZTc3ZTNCeV8tMGtXUkplb3poTXVEU3g1QmVBbHFTbm5LRDZ6dU9JWUtfVG10dzNXeFRfZi05NXdPZzJNQ1dGOS1yR3R2cVJFOXNMMkNrQi1YLVRyMmxsdVRRUQ?oc=5",
+     "published": "2026-11-16"
+    },
+    {
+     "title": "[여행] 호텔스닷컴, 블랙 프라이데이 세일 진행…숙소 최대 50% 할인",
+     "outlet": "리뷰타임스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vV3BDLVFqWC15d0hZUXgwVFVTT29NeEJWZUFCa0k3UVZzcVFNOTl4VHYtd0NlUURuZ1VzdFJNY28xbElBcFdqNDVuN004VkRlWWlGY2dNZHhBWHpVVmhPSHJFYzJ4T0JvMTdiOE5NZ0E?oc=5",
+     "published": "2026-11-16"
+    },
+    {
+     "title": "호텔스닷컴, 블프 맞이 숙소 세일",
+     "outlet": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RU2tyTXMwTDRFTEpTbFFJaFVnb0czMWJHQTBYS3Z2cVcyTU9RQWNISGVGal9FNzZvcWowQkFvUnpEUVBKVHRvRXVzdC1BNGxQQWVZcUI1NGVMdGhZRFpqblk0alNtOWpfZ0R6S0c5VdIBb0FVX3lxTE9RU2tyTXMwTDRFTEpTbFFJaFVnb0czMWJHQTBYS3Z2cVcyTU9RQWNISGVGal9FNzZvcWowQkFvUnpEUVBKVHRvRXVzdC1BNGxQQWVZcUI1NGVMdGhZRFpqblk0alNtOWpfZ0R6S0c5VQ?oc=5",
+     "published": "2026-11-16"
+    },
+    {
+     "title": "호텔스닷컴, 블랙 프라이데이 세일…국내외 숙소 최대 50% 할인",
+     "outlet": "더퍼블릭",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QWDNyRUxMT1JEaXZqSndsb2VVS2RQLXZhc2EwQ3JKVGIyZS1naUhwb3g3OWp4b2prTWMwUUJULTZMY1QwTFdhUk45bm9MTUFqRVhkY1FiOTVuWktEYnZsVnRaV0dSdzV1Q1hlY1BBTdIBb0FVX3lxTE9QWDNyRUxMT1JEaXZqSndsb2VVS2RQLXZhc2EwQ3JKVGIyZS1naUhwb3g3OWp4b2prTWMwUUJULTZMY1QwTFdhUk45bm9MTUFqRVhkY1FiOTVuWktEYnZsVnRaV0dSdzV1Q1hlY1BBTQ?oc=5",
+     "published": "2026-11-16"
+    },
+    {
+     "title": "내년 연휴 숙소 미리 잡는다…호텔스닷컴, '블랙프라이 데이' 할인 돌입",
+     "outlet": "열린뉴스통신",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oc2I1TWVZRmltcENxVUZCX01PbE5qZTMzVWx4VXNHdmhnTmZKUUZPak9STlZCT19CR05kRU5OejA5Q1ctRllIWVVlOGY0WTUtUzk1MmRydUNpVi1STUV1Ym5CS1BFdw?oc=5",
+     "published": "2026-11-16"
+    },
+    {
+     "title": "호텔스닷컴, 블프 맞아 수천개 숙소 최대 50% 할인",
+     "outlet": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aNkY2NzRYQkRjbDRnMkN6ZFRNWUQ2alhGSW1mU1dnTldXSkdQOWtfVzBZV0g3SU9FR0drRmZXenR5ZXJyenhPTklWMW01aWc5dmFrTTRzZGxDa1VRYXhVd0hfZTRiQQ?oc=5",
+     "published": "2026-11-16"
+    },
+    {
+     "title": "호텔스닷컴, 블랙 프라이데이 세일 진행… 수천 개 숙소 최대 50% 할인",
+     "outlet": "TTL뉴스",
+     "url": "http://www.ttlnews.com/news/articleView.html?idxno=3162661",
      "published": "2026-11-16"
     }
    ],
@@ -15768,7 +15328,7 @@
    "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "여기어때, 연말 섬진강 여행객에 숙박 할인쿠폰 지급",
+   "headline": "광양시, 섬진강권 4개 시·군 숙박 할인 ‘섬진강여행 여기어때’ > 뉴스",
    "sale_start": null,
    "sale_end": "2026-12-02",
    "travel_start": "2026-12-31",
@@ -15776,7 +15336,8 @@
    "routes": [],
    "regions": [],
    "conditions": [
-    "쿠폰"
+    "쿠폰",
+    "선착순"
    ],
    "conflicts": [],
    "evidence": {
@@ -15797,10 +15358,58 @@
    "discount": "최대 2만원 할인",
    "verification": "news",
    "first_published": "2026-11-23",
-   "last_published": "2026-11-23",
+   "last_published": "2026-11-25",
    "first_seen": "2026-11-23T09:14:03+09:00",
-   "last_seen": "2026-11-23T22:17:32+09:00",
+   "last_seen": "2026-11-26T09:14:05+09:00",
    "articles": [
+    {
+     "title": "광양시, 섬진강권 4개 시·군 숙박 할인 ‘섬진강여행 여기어때’ > 뉴스",
+     "outlet": "더코리아",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5wbGtIY0owX3Y5aDZKdnVxQmN3Vm5WUk1GUDE0VnIyMVlScmVIU2dhTFVBZ1ZnNnVSZWZSakJQZ2pLQTZM?oc=5",
+     "published": "2026-11-25"
+    },
+    {
+     "title": "광양·구례·곡성·하동 뭉쳤다, ‘섬진강여행 여기어때’ 숙박 2만 원 할인 혜택 제공",
+     "outlet": "이트레블뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5WUkNhSjh3cktJa2hCRExPaGtpV29WcVQzT2R4dWlkSDBTV2IyWnRFWldaYVEzM3l6TDAyc1dn?oc=5",
+     "published": "2026-11-25"
+    },
+    {
+     "title": "광양시, 섬진강권 4개 시·군 숙박 할인 ‘섬진강여행 여기어때’",
+     "outlet": "https://www.kmaeilsinbo.kr/",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XZGJib19YMno5RVhta0dLM1NQSl90dlV6Q29yU0gxUWRDMzliY2tSNmFsUFVJdnBORVFsUWNaWDZKT1NveW9LbU93NUpkb0NMOXNtSEQtb2k5ZXRFeU40cjhrdmpxaXdudjZxSFZ3?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "광양시, 섬진강권 4개 시·군 숙박 할인 ‘섬진강여행 여기어때’ 행사 운영",
+     "outlet": "호남타임즈",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aTGxwMFBoZUZweHJVMno1UXU4M08wMi1nQWRwM2lTbUk1amJzdHJaclNrX2RGb3FqX0Y4WjNSU09PbTNyMmkxaG91SFlTOVZxTTVwTjJ2dUZMMUFVNm5Ea2lYLVJtVWEybWw3OVBB?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "광양·구례·곡성·하동 숙박 2만 원 할인… ‘섬진강여행 여기어때’ 선착순 모집",
+     "outlet": "녹색경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yYVVvMTU3Y19LZFRKcEJWQWlhb180WnZEYWRoY1VpSERqVEdlSVJRR0xNUXg4NDFQQ05IUUpvb2R5anRQQy1Dd1c3M2Y4R3lKbGhmeFQxWktBb2ZwbkNCNGhfeDBzVHhk?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "'섬진강여행 여기어때'...광양시, 섬진강권 숙박시설 이용객 2만원 할인 혜택 제공",
+     "outlet": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hQWJVNFZuMVhZRWFUSkFFR3lQLXJUbEt6Q0hiN2d6YVBCUFJEbzQxRlA1U0FkaGpaUEcxdW1Fdy1RdXJGU1FudzRoNENtS0oyb1J2SHRxNzFrdw?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "광양시 '섬진강여행 여기어때' 숙박 할인",
+     "outlet": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBnX0M5ZVRISEpVVTltU1MzTXNJbEZ6b1BnVk4tbHFteldRd0ZONkFIaXV4S2dsN1ZPcGFNSTlUWmREQQ?oc=5",
+     "published": "2026-11-24"
+    },
+    {
+     "title": "광양시, 섬진강권 4개 시·군 숙박 할인 ‘섬진강여행 여기어때’ 실시",
+     "outlet": "KJB광주방송",
+     "url": "https://news.google.com/rss/articles/CBMiNEFVX3lxTE1tQ1hIVUx0SUg3SWlDczhfbDgtNllWQnI1NU82akZwUERfM19uUFdHbnc5S24?oc=5",
+     "published": "2026-11-24"
+    },
     {
      "title": "여기어때, 연말 섬진강 여행객에 숙박 할인쿠폰 지급",
      "outlet": "데일리안",
@@ -15848,6 +15457,190 @@
      "outlet": "브레이크뉴스",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1JTC05SXNYVXN2RmxYWnNEM1NOamhtZjgzVUlRMFFJNzZVZk1wSmRiMEljbnZ1M0I3ak04dGs4NWhCUQ?oc=5",
      "published": "2026-11-23"
+    }
+   ],
+   "status": "ended"
+  },
+  {
+   "id": "h-other-e8f2e26a93",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Boston Harbor Hotel Offers Up to 40% Off Through Dec. 3",
+   "sale_start": null,
+   "sale_end": "2026-12-03",
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "Boston Harbor Hotel Offers Up to 40% Off Through Dec. 3",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUNEdTJZZTJuSjNzSWZrUXNYYUxfM1o0aVFPajZVczNaLW1HOTAwNFFraVZPc3E1RFhRYkJreE9KdjVyMWo1T2MzM0VFWGQzRGNwLTJXeUNVMExkLWtuZ1ZKM1FWWUUtZk9pdHdCQXJrNkZTVzg4SWs3d0U3NGNEYUdIYWlFS0xid3Rqck00TFk?oc=5"
+    },
+    "discount": {
+     "title": "Boston Harbor Hotel Offers Up to 40% Off Through Dec. 3",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUNEdTJZZTJuSjNzSWZrUXNYYUxfM1o0aVFPajZVczNaLW1HOTAwNFFraVZPc3E1RFhRYkJreE9KdjVyMWo1T2MzM0VFWGQzRGNwLTJXeUNVMExkLWtuZ1ZKM1FWWUUtZk9pdHdCQXJrNkZTVzg4SWs3d0U3NGNEYUdIYWlFS0xid3Rqck00TFk?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 40%",
+   "verification": "news",
+   "first_published": "2026-11-24",
+   "last_published": "2026-11-24",
+   "first_seen": "2026-11-24T11:05:16+09:00",
+   "last_seen": "2026-11-24T11:05:16+09:00",
+   "articles": [
+    {
+     "title": "Boston Harbor Hotel Offers Up to 40% Off Through Dec. 3",
+     "outlet": "deeparrival.com",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUNEdTJZZTJuSjNzSWZrUXNYYUxfM1o0aVFPajZVczNaLW1HOTAwNFFraVZPc3E1RFhRYkJreE9KdjVyMWo1T2MzM0VFWGQzRGNwLTJXeUNVMExkLWtuZ1ZKM1FWWUUtZk9pdHdCQXJrNkZTVzg4SWs3d0U3NGNEYUdIYWlFS0xid3Rqck00TFk?oc=5",
+     "published": "2026-11-24"
+    }
+   ],
+   "status": "ended"
+  },
+  {
+   "id": "h-banyantree-8d23e84e4b",
+   "airline_id": "h-banyantree",
+   "airline": "반얀트리",
+   "airlines_mentioned": [
+    "반얀트리"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "domestic",
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": "창사 이래 첫 대규모 타임 세일",
+   "headline": "반얀트리, 호텔 자원 총출동 첫 '대규모 타임 세일' 3일까지 진행",
+   "sale_start": null,
+   "sale_end": "2026-12-03",
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "서울"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "반얀트리, 호텔 자원 총출동 첫 '대규모 타임 세일' 3일까지 진행",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NZ3pyRDdyMl9PZ2lfSnJrazNVWmtjZVpIak96enYzbV93VXE5LW52bVZJUENjQWw3bkMtMEVlTTdLSE5xWDk0OHdFUGNMZkFTNVJrYnRhZlRPeFJqT1VPTmw1TmFzbjhlWlBDOA?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-11-27",
+   "last_published": "2026-11-28",
+   "first_seen": "2026-11-27T09:14:08+09:00",
+   "last_seen": "2026-11-29T02:49:01+09:00",
+   "articles": [
+    {
+     "title": "반얀트리, 호텔 자원 총출동 첫 '대규모 타임 세일' 3일까지 진행",
+     "outlet": "뉴스브라이트",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NZ3pyRDdyMl9PZ2lfSnJrazNVWmtjZVpIak96enYzbV93VXE5LW52bVZJUENjQWw3bkMtMEVlTTdLSE5xWDk0OHdFUGNMZkFTNVJrYnRhZlRPeFJqT1VPTmw1TmFzbjhlWlBDOA?oc=5",
+     "published": "2026-11-28"
+    },
+    {
+     "title": "[공간혁신] 도도했던 5성급 호텔이 블프 세일?…반얀트리 서울의 첫 할인이 던진 '셀프 어워딩'",
+     "outlet": "뉴스스페이스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DTjhMN0tsUTVkTzhUTWFLWlhzdWs5RzZBbTlreElwTm9wVDRLREVCQnpUZ1BrMDdGZUk4WlY4NzYwYjNtbWV6MWNOdk1Eb1hLSzdNUWRBYXczMGs2QnRxWQ?oc=5",
+     "published": "2026-11-27"
+    },
+    {
+     "title": "반얀트리 서울, 첫 전 부문 통합 할인…객실·다이닝·스파 등 통합 프로모션",
+     "outlet": "세계일보",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93eEtVSk91TUZCY1N0NnJDaTIyY2VDaFBmT2hrRnNEVHJhdzFWOVhjYmdnWExDTWhiUnJRRVYwYlZpb28ydVIySUx3SGZuT1Zv0gFUQVVfeXFMUG9zaldEQU5iZWV3cnJEUERTRDI4Y2FBazNpbG9uTFBJNlJsMXdXUDV1dzYya01tUktYczItVHFpTDNzY0xoc0NBT2JDUHRmXzJ5QTR3?oc=5",
+     "published": "2026-11-27"
+    },
+    {
+     "title": "반얀트리 서울, 객실 최저 60만원 \"창사 이래 첫 대규모 타임 세일\"",
+     "outlet": "남다른디테일",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE15UE9GWjNnd1JuckFkdnBzZ1V3X2lEWXhObVZnaUhtYjRQaG5tWmxwZkhJUWMyVExlR1oxdGhOWTFoUQ?oc=5",
+     "published": "2026-11-27"
+    }
+   ],
+   "status": "ended"
+  },
+  {
+   "id": "h-other-b80f90a528",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Saatva’s Hotel-Quality Mattresses Are 20% Off With Our Exclusive Code Through December 3",
+   "sale_start": null,
+   "sale_end": "2026-12-03",
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "Saatva’s Hotel-Quality Mattresses Are 20% Off With Our Exclusive Code Through December 3",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVkw3Z1F1MlJJRnhVTXdLU0Vxdmp3d2xiTktGWW9lc2hEM1NxbHI1Zzd0NGhUUjB6QnV1UEZJSUppRVpJUUVvb2pQNFE4em1IU1Q1R3NSLTMtb21Ibld5UmlYNS1nRDdXdjZQUTRzUkJOTHRDZnlhTEhJTDJTSkNYZg?oc=5"
+    },
+    "discount": {
+     "title": "Saatva’s Hotel-Quality Mattresses Are 20% Off With Our Exclusive Code Through December 3",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVkw3Z1F1MlJJRnhVTXdLU0Vxdmp3d2xiTktGWW9lc2hEM1NxbHI1Zzd0NGhUUjB6QnV1UEZJSUppRVpJUUVvb2pQNFE4em1IU1Q1R3NSLTMtb21Ibld5UmlYNS1nRDdXdjZQUTRzUkJOTHRDZnlhTEhJTDJTSkNYZg?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "20% 할인",
+   "verification": "news",
+   "first_published": "2026-12-02",
+   "last_published": "2026-12-02",
+   "first_seen": "2026-12-03T13:18:15+09:00",
+   "last_seen": "2026-12-03T13:18:15+09:00",
+   "articles": [
+    {
+     "title": "Saatva’s Hotel-Quality Mattresses Are 20% Off With Our Exclusive Code Through December 3",
+     "outlet": "ELLE Decor",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVkw3Z1F1MlJJRnhVTXdLU0Vxdmp3d2xiTktGWW9lc2hEM1NxbHI1Zzd0NGhUUjB6QnV1UEZJSUppRVpJUUVvb2pQNFE4em1IU1Q1R3NSLTMtb21Ibld5UmlYNS1nRDdXdjZQUTRzUkJOTHRDZnlhTEhJTDJTSkNYZg?oc=5",
+     "published": "2026-12-02"
     }
    ],
    "status": "ended"
