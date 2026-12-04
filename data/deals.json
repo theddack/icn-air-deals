@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:28:58+09:00",
+ "generated_at": "2026-12-04T13:17:32+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,17 +10,17 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2393,
+  "rss_items": 2586,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2158,
+  "outlet_items": 2207,
   "outlet_new_articles": 0,
-  "outlet_enriched": 0,
+  "outlet_enriched": 1,
   "mail_articles": 14,
   "mail_new_articles": 0,
-  "articles_with_summary": 100,
-  "articles": 1088,
+  "articles_with_summary": 101,
+  "articles": 1093,
   "new_articles": 5,
   "deals": 233
  },
@@ -49,7 +49,7 @@
    "event_name": null,
    "headline": "에어부산, 광저우발 입국객 환영→에어프레미아, 전 노선 크리스마스 할인",
    "sale_start": "2026-12-07",
-   "sale_end": null,
+   "sale_end": "2026-12-20",
    "travel_start": null,
    "travel_end": null,
    "routes": [],
@@ -72,7 +72,7 @@
    "first_published": "2026-12-04",
    "last_published": "2026-12-04",
    "first_seen": "2026-12-04T09:19:30+09:00",
-   "last_seen": "2026-12-04T10:28:58+09:00",
+   "last_seen": "2026-12-04T13:17:32+09:00",
    "articles": [
     {
      "title": "에어부산, 광저우발 입국객 환영→에어프레미아, 전 노선 크리스마스 할인",
@@ -90,6 +90,18 @@
      "title": "에어프레미아, 전 노선 크리스마스 할인…이코노미 최대 25%",
      "outlet": "포인트데일리",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aYlZhbzlJbE90NGpNbUJNVktRMjlDaWRtM0RQSjhlN2VjRXJBOVB1UGMxaGNMcjlKejFJbk5CVUxHM0xIM25zekxaQ2J2SzN3eUMtdG9XQ0JWckJMbnFCVm1tVlNNWDdNSnpPVHZ6RWrSAXRBVV95cUxPRzkwRTltUlFWOUgzVlQtQTU3TTA5YTczOXlwb0xoeS1sSmdlZmt0ajQ3T2ZWaXluWmNGdTRMUGtJVFNDVVZOWlFaS1hTWUhPeDlXejdaYTc3US00T3hHOUZBTXZLUlY3UTl1ajNPc0oxRGowQw?oc=5",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "에어프레미아, 크리스마스 맞이 미주·아시아 전 노선 할인 … 최대 25% 혜택",
+     "outlet": "워크투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zbzNTRklOMHVmb0JRdDdDbWNBM1U4ekc2S0JIdmJQSkcwWnZNaGNnX0MwMmpxZ0pXQTY5Y1lwSmF2emh2ekM5REZFQndmc2dRWmtGYUNpWk1NSzlFVlg5S2k4NFRVTVdNMUphQg?oc=5",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "에어프레미아, 미주·아시아 전 노선 할인코드 운영… 이코노미 25%·와이드 프리미엄 20%",
+     "outlet": "한국면세뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pVEtiNjkzRGkzRm5PNE95VVYxZ3hjekhvZWNpM1FGOHIxRGZGakVaVXdXWHJiTE1tQ3FCZExiNEVGWXBpSElaR0owOUstWWlPRnR2NGdpbE05Q3RuMTI1TWF6a054bmtwaGc?oc=5",
      "published": "2026-12-04"
     },
     {
@@ -2383,7 +2395,7 @@
    "first_published": "2026-12-03",
    "last_published": "2026-12-04",
    "first_seen": "2026-12-03T18:16:02+09:00",
-   "last_seen": "2026-12-04T09:14:09+09:00",
+   "last_seen": "2026-12-04T13:17:32+09:00",
    "articles": [
     {
      "title": "트리니티항공, 12월 결제 프로모션…국제선 항공권 최대 8만원 할인",
@@ -2407,6 +2419,12 @@
      "title": "트리니티항공, 이달의 결제 할인 프로모션…'최대 8만원'",
      "outlet": "뉴시스",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rdkN2SnBuQWlZTndIV1ZnWXNPeEJQVzBVNXBNMWV6cnpjT0N6VnkzTmxxN3FjU3ZXTWo0UVVaUXF0TFUzbURqUU8wblFVZVI4cE9fZllOZk5sV3ZWVmpMZ9IBeEFVX3lxTE02SGxkYVd5NGJlbUQ5U0dKVmpRVDAtdUJzSWI1V2FzQzhyZ0xySVJTMC16OUVNVUgyVEJHY3otMF9qZ2liQTRvV2NVLWhsNnBYTzc3LS1wa1Z2amMxTGp0aC1JTlJTYng5LXduOVJuNVlFcXVNVkQtSQ?oc=5",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "트리니티항공, 12월 KB국민카드 국제선 결제 할인 프로모션 전개",
+     "outlet": "경상매일신문",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XU1VQWVRzaWtBc1IxZWxmYTN4elpVdEJoNWgtNnZwem9sbzhyaTMwMUpCb2c4NVc4d2NQRmEzZ3hRVU91Wlo3VS1NTld0VWozYmNGZVlrZ3R5TmVySlVF?oc=5",
      "published": "2026-12-03"
     },
     {
@@ -8558,7 +8576,7 @@
    "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "버스 번호로 호텔 특가 알렸다…트립닷컴, 대한민국광고대상 옥외광고 대상",
+   "headline": "트립닷컴, 버스 번호 활용 호텔 특가 캠페인…대한민국광고대상 대상",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -8574,8 +8592,14 @@
    "first_published": "2026-12-04",
    "last_published": "2026-12-04",
    "first_seen": "2026-12-04T10:28:58+09:00",
-   "last_seen": "2026-12-04T10:28:58+09:00",
+   "last_seen": "2026-12-04T13:17:32+09:00",
    "articles": [
+    {
+     "title": "트립닷컴, 버스 번호 활용 호텔 특가 캠페인…대한민국광고대상 대상",
+     "outlet": "스마트경제",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93dnpScmpJcXZsdl9rMFludjJvQ05XeG1sMHhsaTBwVWtBNW1JRFFuUjFyU1hIRGhEWU9QRU5XLU16c29GeUF6V1YxbzIwR0lTQVlpdUZJOHlXcHZfMXdkY2k0QW1Lb0h3c3k5WDFuRQ?oc=5",
+     "published": "2026-12-04"
+    },
     {
      "title": "버스 번호로 호텔 특가 알렸다…트립닷컴, 대한민국광고대상 옥외광고 대상",
      "outlet": "아주경제",
