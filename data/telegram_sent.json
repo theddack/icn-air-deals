@@ -6610,22 +6610,6 @@
     "new": "2026-12-03"
    }
   },
-  "h-yeogi-0f45b151ff": {
-   "info": {
-    "airline": "h-yeogi",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-12-03",
-    "urls": [
-     "0f45b151ff"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-03"
-   }
-  },
   "sunphuquoc-9122c213ad": {
    "info": {
     "airline": "sunphuquoc",
@@ -6678,6 +6662,40 @@
    "kinds": {
     "new": "2026-12-04"
    }
+  },
+  "h-yeogi-5a732d0b37": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-03",
+    "urls": [
+     "0f45b151ff",
+     "5a732d0b37"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-03"
+   }
+  },
+  "h-tripcom-09578db42c": {
+   "info": {
+    "airline": "h-tripcom",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-04",
+    "urls": [
+     "09578db42c",
+     "be3cd81908"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-04"
+   }
   }
  },
  "slots": {
@@ -6710,10 +6728,11 @@
    "evening": "sent"
   },
   "2026-12-04": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-04T10:35:13+09:00",
+ "saved_at": "2026-12-04T18:16:22+09:00",
  "drops_day": "2026-12-04",
  "drops": {
   "RMQ": {
