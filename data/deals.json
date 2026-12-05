@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:25:49+09:00",
+ "generated_at": "2026-12-05T17:27:01+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2942,
+  "rss_items": 2875,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1861,
+  "outlet_items": 1744,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 98,
-  "articles": 1081,
+  "articles": 1083,
   "new_articles": 2,
-  "deals": 223
+  "deals": 224
  },
  "deals": [
   {
@@ -7371,6 +7371,60 @@
    "status": "undated"
   },
   {
+   "id": "h-other-008863986b",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "라쿠텐 트래블, 2026 일본 조식 숙소 랭킹 발표…슈퍼세일 최대 50% 특가",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "일본"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "라쿠텐 트래블, 2026 일본 조식 숙소 랭킹 발표…슈퍼세일 최대 50% 특가",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rLVd5bHFGOTFDa2YxdGxxRE83RTRFd050R2s1cVRwcDRfWHZJT0tiNjNiUmdUZDZVLUxQdnljU1g3VjFiTTgxanpBTVRRUFNtZU1YQmpxOW9iWXZOMFdwZXU5ME1oNkc1blkyWUY3a3BRdw?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 50%",
+   "verification": "news",
+   "first_published": "2026-12-02",
+   "last_published": "2026-12-02",
+   "first_seen": "2026-12-05T17:27:01+09:00",
+   "last_seen": "2026-12-05T17:27:01+09:00",
+   "articles": [
+    {
+     "title": "라쿠텐 트래블, 2026 일본 조식 숙소 랭킹 발표…슈퍼세일 최대 50% 특가",
+     "outlet": "숙박매거진",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rLVd5bHFGOTFDa2YxdGxxRE83RTRFd050R2s1cVRwcDRfWHZJT0tiNjNiUmdUZDZVLUxQdnljU1g3VjFiTTgxanpBTVRRUFNtZU1YQmpxOW9iWXZOMFdwZXU5ME1oNkc1blkyWUY3a3BRdw?oc=5",
+     "published": "2026-12-02"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "trinity-99e3752e03",
    "airline_id": "trinity",
    "airline": "트리니티항공",
@@ -7662,7 +7716,7 @@
    "first_published": "2026-12-03",
    "last_published": "2026-12-03",
    "first_seen": "2026-12-03T13:18:15+09:00",
-   "last_seen": "2026-12-03T13:18:15+09:00",
+   "last_seen": "2026-12-05T17:27:01+09:00",
    "articles": [
     {
      "title": "여기어때, 마카오 여행 최대 19만원 할인…항공·숙소·투어·패키지 혜택",
@@ -7680,6 +7734,12 @@
      "title": "여기어때, 마카오 여행 부담 낮춘다…최대 19만원 할인",
      "outlet": "한스경제",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42QjMwdUtNNW9DSjdFR1pTQWpGVlo1VzNQVkdMMG1VN2hEMGJUUjliS0x0UTlnZm04b3NHVHVBbjdUOEVtVTJBaDlaYUNacFFZWjhIMDUxRFVpRDlJRVZ4YnJiLUZOdHEtVlY40gFvQVVfeXFMTjlEdXZzQlpJSTNVMEJEaVNrV3RORlhLblFIZ0ozcDhkVGwtQXI4SnNzNFEyRHZNOElrVEV1eGlxNDBXcmFkWlFsS01hWmN2M0dDZW9qb1A0amNUcHV1TkRJbTNKUm55ZEFVSDIyckt3?oc=5",
+     "published": "2026-12-03"
+    },
+    {
+     "title": "“눈과 입이 모두 즐거운 마카오 여행 어때?” 여기어때, 총 19만원 할인 혜택",
+     "outlet": "일간대한뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJOHBzYTFmTi15MVBvbkNYaW85UVBFelZEWk5CTTV3ZnR0OHFnalQ3YkM2MzVHYTI5aXd4RUZoZTIzY2VZX1FEUkF1RmhLeDlDazRnaGFGTEh3ajg1ZjJaTzZGS0FiTDg?oc=5",
      "published": "2026-12-03"
     },
     {
