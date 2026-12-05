@@ -5061,22 +5061,6 @@
     "closing_today": "2026-11-27"
    }
   },
-  "h-accor-db61177ccc": {
-   "info": {
-    "airline": "h-accor",
-    "name": "",
-    "sale_start": "2026-12-08",
-    "sale_end": "2027-03-28",
-    "dests": [],
-    "last": "2026-11-26",
-    "urls": [
-     "db61177ccc"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-27"
-   }
-  },
   "h-other-bf95d74c24": {
    "info": {
     "airline": "h-other",
@@ -6699,13 +6683,42 @@
    "kinds": {
     "new": "2026-12-04"
    }
+  },
+  "h-accor-db61177ccc": {
+   "info": {
+    "airline": "h-accor",
+    "name": "",
+    "sale_start": "2026-12-08",
+    "sale_end": "2027-03-28",
+    "dests": [],
+    "last": "2026-11-26",
+    "urls": [
+     "db61177ccc"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-27",
+    "upcoming_d3": "2026-12-05"
+   }
+  },
+  "h-banyantree-83988d4499": {
+   "info": {
+    "airline": "h-banyantree",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-04",
+    "urls": [
+     "83988d4499"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-05"
+   }
   }
  },
  "slots": {
-  "2026-11-27": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-11-28": {
    "morning": "sent",
    "evening": "sent"
@@ -6733,10 +6746,13 @@
   "2026-12-04": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-05": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-04T22:30:46+09:00",
- "drops_day": "2026-12-04",
+ "saved_at": "2026-12-05T09:25:28+09:00",
+ "drops_day": "2026-12-05",
  "drops": {
   "RMQ": {
    "price": 365100,
@@ -6771,16 +6787,16 @@
    "date": "2026-12-01"
   },
   "HKG": {
-   "price": 339300,
-   "date": "2026-12-01"
+   "price": 339000,
+   "date": "2026-12-05"
   },
   "CNX": {
    "price": 355500,
    "date": "2026-12-03"
   },
   "HKG:oneway": {
-   "price": 139000,
-   "date": "2026-12-04"
+   "price": 129000,
+   "date": "2026-12-05"
   }
  },
  "weekly": "2026-11-29",
