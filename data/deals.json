@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:27:01+09:00",
+ "generated_at": "2026-12-05T18:11:39+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,23 +10,23 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2875,
+  "rss_items": 2867,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1744,
+  "outlet_items": 1724,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 98,
-  "articles": 1083,
-  "new_articles": 2,
+  "articles": 1084,
+  "new_articles": 1,
   "deals": 224
  },
  "deals": [
   {
-   "id": "airpremia-c91ee1a96c",
+   "id": "airpremia-fe81e9c6b9",
    "airline_id": "airpremia",
    "airline": "에어프레미아",
    "airlines_mentioned": [
@@ -46,7 +46,7 @@
     "YP"
    ],
    "agencies": [],
-   "event_name": null,
+   "event_name": "크리스마스 맞이 미주발 한국행 항공권 할인",
    "headline": "[하늘길] 12월 2주, 크리스마스·연말 여행 특가…에어프레미아 외 3가지 항공",
    "sale_start": "2026-12-07",
    "sale_end": "2026-12-20",
@@ -81,7 +81,7 @@
    "first_published": "2026-12-04",
    "last_published": "2026-12-05",
    "first_seen": "2026-12-04T09:19:30+09:00",
-   "last_seen": "2026-12-05T09:14:04+09:00",
+   "last_seen": "2026-12-05T18:11:39+09:00",
    "articles": [
     {
      "title": "[하늘길] 12월 2주, 크리스마스·연말 여행 특가…에어프레미아 외 3가지 항공",
@@ -135,6 +135,12 @@
      "title": "하와이 왕복 83만원대…에어프레미아 크리스마스 특가",
      "outlet": "뉴스투데이",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EYlcwUmkwaVg1cUZGV3JzbExDTzd1TjRMUV82RWhBN0dYUDk0RTduekFDWWIwSnN0SjNLRnZ1WHRrTVRBSHkzbG1GWUptSEhCY0V1U25oU3daRWRWSnc?oc=5",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "에어프레미아, ‘크리스마스 맞이 미주발 한국행 항공권 할인’",
+     "outlet": "미주한국일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pT0xObU50cDl0MVoyTFpxRTJFV0ZSakl6X0MxLWg1eHpkdlRvNlBtekFIbVBoRWhqYThUaGRRZEF6MTRlbGN0U3diby04STExbTJpOFdB?oc=5",
      "published": "2026-12-04"
     }
    ],
