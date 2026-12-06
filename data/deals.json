@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:14:06+09:00",
+ "generated_at": "2026-12-06T09:22:10+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,7 +10,7 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2834,
+  "rss_items": 2830,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
@@ -20,8 +20,8 @@
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 93,
-  "articles": 1050,
-  "new_articles": 0,
+  "articles": 1051,
+  "new_articles": 1,
   "deals": 217
  },
  "deals": [
@@ -11808,7 +11808,7 @@
    "status": "stale"
   },
   {
-   "id": "h-hilton-49e236e04f",
+   "id": "h-hilton-61acbfec32",
    "airline_id": "h-hilton",
    "airline": "힐튼",
    "airlines_mentioned": [
@@ -11848,7 +11848,7 @@
    "first_published": "2026-11-18",
    "last_published": "2026-11-18",
    "first_seen": "2026-11-18T16:56:35+09:00",
-   "last_seen": "2026-11-18T22:17:48+09:00",
+   "last_seen": "2026-12-06T09:22:10+09:00",
    "articles": [
     {
      "title": "Hilton’s hotel sale is the Black Friday alternative savvy travellers need to know about",
@@ -11866,6 +11866,12 @@
      "title": "Save up to 20% on HUNDREDS of hotels in the Hilton Sale with gorgeous UK stays",
      "outlet": "The Sun",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTFEtYmlxOXI0ZXQ3NThmWlRZRFdqTlNwX3R5eFFBTU9nS3I4U2tBSG9ialNDNXN1bFZINW15ZnYyVVZmbVVkUTA1Sy05T0NkdXAtMXJIeEtRODEtMHluRHBuQTMyMGNNRkVfM25HQkZJZTI5ZXdYUzJNT0YydGNLV0N3?oc=5",
+     "published": "2026-11-18"
+    },
+    {
+     "title": "Save up to 20%* on HUNDREDS of hotels in the Hilton Sale with gorgeous UK stays",
+     "outlet": "The Irish Sun",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DbXQ2OTl5TnN0SjV2a3NOeWdtem9KTFEzVG5TMHNpZHRaWVdZcE1ya0dLTGQ5WFdLYTRGMTJoc0YwcXZIQ29UcVBfYWhhY3VWWEdUc2JMQldNSWZINXM3RGxneVNkMDhBZHJ6a2ctZWpQT2pOZ1pXM3hQYUpTMDQ?oc=5",
      "published": "2026-11-18"
     }
    ],
