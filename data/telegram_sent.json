@@ -3827,29 +3827,6 @@
     "new": "2026-11-18"
    }
   },
-  "trinity-99e3752e03": {
-   "info": {
-    "airline": "trinity",
-    "name": "항공권할인제공",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-18",
-    "urls": [
-     "04e9c782cd",
-     "0e2dd8ff4f",
-     "218807e326",
-     "3cddd0fddf",
-     "4166c7e6d7",
-     "99e3752e03",
-     "c88e8abf55",
-     "f99182963c"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-18"
-   }
-  },
   "trinity-08e0c7415f": {
    "info": {
     "airline": "trinity",
@@ -6755,6 +6732,53 @@
    "kinds": {
     "new": "2026-11-18"
    }
+  },
+  "trinity-3cddd0fddf": {
+   "info": {
+    "airline": "trinity",
+    "name": "항공권할인제공",
+    "sale_start": null,
+    "sale_end": "2026-12-13",
+    "dests": [
+     "나고야"
+    ],
+    "last": "2026-12-06",
+    "urls": [
+     "02c17d6a59",
+     "0b64a7e743",
+     "0d8e08417b",
+     "17b66ef804",
+     "1ec17d156e",
+     "2a8b18aecd",
+     "305354b3d9",
+     "31b9a67240",
+     "364e92f03f",
+     "369548a2b0",
+     "3cddd0fddf",
+     "3e7103588d",
+     "437afbf648",
+     "44da0fed79",
+     "4769b3f944",
+     "4799a156ae",
+     "5901eb05ca",
+     "5be800683f",
+     "5dcad160b7",
+     "734c5d242c",
+     "88e7d5f05c",
+     "89dc751d69",
+     "8ea9a11c1e",
+     "8fc6269b3a",
+     "97cf966dd0",
+     "9c69cf2d26",
+     "b8d133f174",
+     "cce1089fd2",
+     "e281dceefc",
+     "e60c2af910"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-18"
+   }
   }
  },
  "slots": {
@@ -6790,7 +6814,7 @@
    "morning": "sent"
   }
  },
- "saved_at": "2026-12-06T09:30:21+09:00",
+ "saved_at": "2026-12-06T17:18:44+09:00",
  "drops_day": "2026-12-06",
  "drops": {
   "RMQ": {
