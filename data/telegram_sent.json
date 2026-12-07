@@ -4105,23 +4105,6 @@
     "new": "2026-11-21"
    }
   },
-  "h-hyatt-a4d3a7d91d": {
-   "info": {
-    "airline": "h-hyatt",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-08",
-    "dests": [],
-    "last": "2026-10-31",
-    "urls": [
-     "51c07de753",
-     "a4d3a7d91d"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-31"
-   }
-  },
   "jejuair-5d776c1e1e": {
    "info": {
     "airline": "jejuair",
@@ -5893,22 +5876,6 @@
     "closing_today": "2026-12-01"
    }
   },
-  "h-other-fda6c4231a": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-08",
-    "dests": [],
-    "last": "2026-12-01",
-    "urls": [
-     "fda6c4231a"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-01"
-   }
-  },
   "h-other-518a54cdfa": {
    "info": {
     "airline": "h-other",
@@ -6546,23 +6513,6 @@
     "new": "2026-12-04"
    }
   },
-  "h-accor-db61177ccc": {
-   "info": {
-    "airline": "h-accor",
-    "name": "",
-    "sale_start": "2026-12-08",
-    "sale_end": "2027-03-28",
-    "dests": [],
-    "last": "2026-11-26",
-    "urls": [
-     "db61177ccc"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-27",
-    "upcoming_d3": "2026-12-05"
-   }
-  },
   "h-banyantree-83988d4499": {
    "info": {
     "airline": "h-banyantree",
@@ -6779,6 +6729,59 @@
    "kinds": {
     "new": "2026-11-18"
    }
+  },
+  "h-hyatt-a4d3a7d91d": {
+   "info": {
+    "airline": "h-hyatt",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-08",
+    "dests": [],
+    "last": "2026-10-31",
+    "urls": [
+     "51c07de753",
+     "a4d3a7d91d"
+    ]
+   },
+   "kinds": {
+    "new": "2026-10-31",
+    "closing_tomorrow": "2026-12-07"
+   }
+  },
+  "h-other-fda6c4231a": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-08",
+    "dests": [],
+    "last": "2026-12-01",
+    "urls": [
+     "fda6c4231a"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-01",
+    "closing_tomorrow": "2026-12-07"
+   }
+  },
+  "h-accor-db61177ccc": {
+   "info": {
+    "airline": "h-accor",
+    "name": "",
+    "sale_start": "2026-12-08",
+    "sale_end": "2027-03-28",
+    "dests": [],
+    "last": "2026-11-26",
+    "urls": [
+     "db61177ccc"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-27",
+    "upcoming_d3": "2026-12-05",
+    "upcoming_d1": "2026-12-07"
+   }
   }
  },
  "slots": {
@@ -6811,10 +6814,11 @@
    "evening": "empty"
   },
   "2026-12-07": {
-   "morning": "empty"
+   "morning": "empty",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-07T09:23:24+09:00",
+ "saved_at": "2026-12-07T18:02:39+09:00",
  "drops_day": "2026-12-07",
  "drops": {
   "RMQ": {
