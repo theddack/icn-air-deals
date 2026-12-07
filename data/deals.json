@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T09:23:30+09:00",
+ "generated_at": "2026-12-07T13:17:31+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2729,
+  "rss_items": 2777,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1746,
+  "outlet_items": 1968,
   "outlet_new_articles": 0,
-  "outlet_enriched": 0,
+  "outlet_enriched": 1,
   "mail_articles": 14,
   "mail_new_articles": 0,
-  "articles_with_summary": 91,
-  "articles": 1041,
-  "new_articles": 0,
-  "deals": 203
+  "articles_with_summary": 92,
+  "articles": 1044,
+  "new_articles": 3,
+  "deals": 204
  },
  "deals": [
   {
@@ -2355,6 +2355,85 @@
      "outlet": "https://deeparrival.com/",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcDFrVF9oV3YyWGlGZzh2alJuUjVMWnVtRkRPYTJGTlZRaHpESjBydUZHcVdmRnhmTTA1TDhaZEJ3QkZETHlrVGZuZ1E0aEdCdlZCR3N6b0JJdHR0dzZiR25pZnAxelIxdlFwRzh4MUJCU3lFcFpiTlRFY3BZb1BDbWc2ZVRkbUFLSFJkTE1uOFFibmxBN2hPbw?oc=5",
      "published": "2026-11-25"
+    }
+   ],
+   "status": "live"
+  },
+  {
+   "id": "parataair-02fdba5c91",
+   "airline_id": "parataair",
+   "airline": "파라타항공",
+   "airlines_mentioned": [
+    "파라타항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.parataair.com/",
+   "iata": [
+    "WE"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "파라타항공, 양양~상하이 신규 취항 기념 5만원 할인 프로모션 실시",
+   "sale_start": null,
+   "sale_end": "2026-12-18",
+   "travel_start": "2026-12-21",
+   "travel_end": "2027-02-08",
+   "routes": [
+    {
+     "origin": "양양(YNY)",
+     "destination": "상하이"
+    }
+   ],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "핀포인트뉴스 요약문: 파라타항공은 오는 8일 오전 10시부터 18일까지 11일간 공식 홈페이지와 모바일 웹에서 할인 코드 입력 시…",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511575"
+    },
+    "travel": {
+     "title": "핀포인트뉴스 요약문: 탑승 기간은 신규 취항일인 21일부터 2027년 2월 8일까지다.",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511575"
+    },
+    "route": {
+     "title": "파라타항공, 양양~상하이 신규 취항 기념 5만원 할인 프로모션 실시",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10MzdTYTRJaE4yMTZuOWtQLVZua2JDVEtyN00xVFFNVGVYTHJwRi1oNlVVNXBSYnA0WlpVTmg1T3NieGVOMXo3SkoxWlJCMndUVTFnRm5kU0hsTFNYWHVkc3JwVUc2a2t3RFRUZEo5VmFaaU3SAXdBVV95cUxNc3pQbEVaT3VheE1wWGI2eDhaUnJGTmwyU2NTV1lndmJZVGFrdVhIZ3lYT3NyeHUwLXdHeW9iajlsS0dKTGZSMXpNMmZzUDdqdW5CVWgxQXNLZlE2TGFNaGZwQ3M3Z2ZkOVMwMFV2cWVPQzdXWklsMA?oc=5"
+    }
+   },
+   "from_icn": "no",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-07",
+   "last_published": "2026-12-07",
+   "first_seen": "2026-12-07T13:17:31+09:00",
+   "last_seen": "2026-12-07T13:17:31+09:00",
+   "articles": [
+    {
+     "title": "파라타항공, 양양~상하이 신규 취항 기념 5만원 할인 프로모션 실시",
+     "outlet": "핀포인트뉴스",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10MzdTYTRJaE4yMTZuOWtQLVZua2JDVEtyN00xVFFNVGVYTHJwRi1oNlVVNXBSYnA0WlpVTmg1T3NieGVOMXo3SkoxWlJCMndUVTFnRm5kU0hsTFNYWHVkc3JwVUc2a2t3RFRUZEo5VmFaaU3SAXdBVV95cUxNc3pQbEVaT3VheE1wWGI2eDhaUnJGTmwyU2NTV1lndmJZVGFrdVhIZ3lYT3NyeHUwLXdHeW9iajlsS0dKTGZSMXpNMmZzUDdqdW5CVWgxQXNLZlE2TGFNaGZwQ3M3Z2ZkOVMwMFV2cWVPQzdXWklsMA?oc=5",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "파라타항공, ‘양양~상하이’ 신규 취항 기념 5만원 할인",
+     "outlet": "한스경제",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVc0MxQnR4bml5Rkc5VmpZalJLSWpaeURSNmtPYTljN0E0VXg4RXZxc2FvZ2dSajJ4SHk0a1g2aHhVblNsaFVwU3ZvNnA1eF9PSTh1QlBubHZWeHhOZk9kWWltT2kyYllOdzZaZA?oc=5",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "파라타항공, 양양~상하이 신규 취항 기념…항공권 5만원 할인",
+     "outlet": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81TF9Ud1ZqdXhiMG9nZXM3bkU1TzlKMVRMUWtmMW1lX1dDOVlncWtjRE5mcXZZVEhhT0FUWGoyMk8tOXBfU3BkNHdPeVZBYlFnak9VN2JxSjdhMXcySGZwY012bHQ?oc=5",
+     "published": "2026-12-07"
     }
    ],
    "status": "live"
