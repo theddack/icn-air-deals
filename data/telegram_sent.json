@@ -4558,30 +4558,6 @@
     "new": "2026-11-24"
    }
   },
-  "h-nol-e1f452b0b4": {
-   "info": {
-    "airline": "h-nol",
-    "name": "항공숙박액티비티할인",
-    "sale_start": null,
-    "sale_end": "2026-12-09",
-    "dests": [],
-    "last": "2026-11-21",
-    "urls": [
-     "10d54d1af5",
-     "633179abfa",
-     "9c3d8ccc34",
-     "b10b511cfa",
-     "cb6a3893ee",
-     "d3ee24981d",
-     "e1f452b0b4",
-     "e68434edf0",
-     "f2585efd6f"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-20"
-   }
-  },
   "h-other-44d5589cc8": {
    "info": {
     "airline": "h-other",
@@ -6628,26 +6604,6 @@
     "closing_today": "2026-12-06"
    }
   },
-  "h-accor-e2cd00233b": {
-   "info": {
-    "airline": "h-accor",
-    "name": "",
-    "sale_start": "2026-12-09",
-    "sale_end": "2027-03-28",
-    "dests": [],
-    "last": "2026-11-25",
-    "urls": [
-     "6bd2b26932",
-     "71718b8aad",
-     "c0f9723306",
-     "e2cd00233b"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-21",
-    "upcoming_d3": "2026-12-06"
-   }
-  },
   "h-hilton-61acbfec32": {
    "info": {
     "airline": "h-hilton",
@@ -6850,6 +6806,100 @@
    "kinds": {
     "new": "2026-11-25"
    }
+  },
+  "h-nol-e1f452b0b4": {
+   "info": {
+    "airline": "h-nol",
+    "name": "항공숙박액티비티할인",
+    "sale_start": null,
+    "sale_end": "2026-12-09",
+    "dests": [],
+    "last": "2026-11-21",
+    "urls": [
+     "10d54d1af5",
+     "633179abfa",
+     "9c3d8ccc34",
+     "b10b511cfa",
+     "cb6a3893ee",
+     "d3ee24981d",
+     "e1f452b0b4",
+     "e68434edf0",
+     "f2585efd6f"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-20",
+    "closing_tomorrow": "2026-12-08"
+   }
+  },
+  "h-accor-e2cd00233b": {
+   "info": {
+    "airline": "h-accor",
+    "name": "",
+    "sale_start": "2026-12-09",
+    "sale_end": "2027-03-28",
+    "dests": [],
+    "last": "2026-11-25",
+    "urls": [
+     "6bd2b26932",
+     "71718b8aad",
+     "c0f9723306",
+     "e2cd00233b"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-21",
+    "upcoming_d3": "2026-12-06",
+    "upcoming_d1": "2026-12-08"
+   }
+  },
+  "scoot-b8d577d7cf": {
+   "info": {
+    "airline": "scoot",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-08",
+    "urls": [
+     "b8d577d7cf"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-08"
+   }
+  },
+  "h-other-6288f5753c": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-02",
+    "urls": [
+     "6288f5753c"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-08"
+   }
+  },
+  "airasia-8d6e9157b8": {
+   "info": {
+    "airline": "airasia",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-08",
+    "urls": [
+     "8d6e9157b8"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-08"
+   }
   }
  },
  "slots": {
@@ -6882,10 +6932,11 @@
    "evening": "sent"
   },
   "2026-12-08": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-08T13:23:57+09:00",
+ "saved_at": "2026-12-08T18:19:48+09:00",
  "drops_day": "2026-12-08",
  "drops": {
   "MDC": {
