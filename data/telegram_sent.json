@@ -6730,6 +6730,25 @@
     "new": "2026-11-18"
    }
   },
+  "h-accor-db61177ccc": {
+   "info": {
+    "airline": "h-accor",
+    "name": "",
+    "sale_start": "2026-12-08",
+    "sale_end": "2027-03-28",
+    "dests": [],
+    "last": "2026-11-26",
+    "urls": [
+     "db61177ccc"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-27",
+    "upcoming_d3": "2026-12-05",
+    "upcoming_d1": "2026-12-07",
+    "start_today": "2026-12-08"
+   }
+  },
   "h-hyatt-a4d3a7d91d": {
    "info": {
     "airline": "h-hyatt",
@@ -6745,7 +6764,8 @@
    },
    "kinds": {
     "new": "2026-10-31",
-    "closing_tomorrow": "2026-12-07"
+    "closing_tomorrow": "2026-12-07",
+    "closing_today": "2026-12-08"
    }
   },
   "h-other-fda6c4231a": {
@@ -6762,33 +6782,76 @@
    },
    "kinds": {
     "new": "2026-12-01",
-    "closing_tomorrow": "2026-12-07"
+    "closing_tomorrow": "2026-12-07",
+    "closing_today": "2026-12-08"
    }
   },
-  "h-accor-db61177ccc": {
+  "h-tripcom-889a84178e": {
    "info": {
-    "airline": "h-accor",
+    "airline": "h-tripcom",
     "name": "",
-    "sale_start": "2026-12-08",
-    "sale_end": "2027-03-28",
+    "sale_start": null,
+    "sale_end": null,
     "dests": [],
-    "last": "2026-11-26",
+    "last": "2026-12-08",
     "urls": [
-     "db61177ccc"
+     "889a84178e"
     ]
    },
    "kinds": {
-    "new": "2026-11-27",
-    "upcoming_d3": "2026-12-05",
-    "upcoming_d1": "2026-12-07"
+    "new": "2026-12-08"
+   }
+  },
+  "h-agoda-001c30c653": {
+   "info": {
+    "airline": "h-agoda",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-08",
+    "urls": [
+     "001c30c653"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-08"
+   }
+  },
+  "h-hotelscom-b9bef75e14": {
+   "info": {
+    "airline": "h-hotelscom",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-08",
+    "urls": [
+     "b9bef75e14"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-08"
+   }
+  },
+  "h-other-d9efa57e3e": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-08",
+    "urls": [
+     "d9efa57e3e"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-08"
    }
   }
  },
  "slots": {
-  "2026-11-30": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-01": {
    "morning": "sent",
    "evening": "sent"
@@ -6816,15 +6879,14 @@
   "2026-12-07": {
    "morning": "empty",
    "evening": "sent"
+  },
+  "2026-12-08": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-08T08:13:05+09:00",
- "drops_day": "2026-12-07",
+ "saved_at": "2026-12-08T09:21:47+09:00",
+ "drops_day": "2026-12-08",
  "drops": {
-  "RMQ": {
-   "price": 365100,
-   "date": "2026-11-07"
-  },
   "MDC": {
    "price": 245000,
    "date": "2026-11-14"
@@ -6834,8 +6896,8 @@
    "date": "2026-12-03"
   },
   "VTE": {
-   "price": 468480,
-   "date": "2026-11-27"
+   "price": 388480,
+   "date": "2026-12-08"
   },
   "CEB": {
    "price": 299900,
@@ -6846,8 +6908,8 @@
    "date": "2026-12-01"
   },
   "TPE": {
-   "price": 298000,
-   "date": "2026-12-01"
+   "price": 289000,
+   "date": "2026-12-08"
   },
   "CRK": {
    "price": 443480,
