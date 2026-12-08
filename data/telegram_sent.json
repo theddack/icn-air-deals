@@ -4728,22 +4728,6 @@
     "new": "2026-11-25"
    }
   },
-  "h-marriott-dea109af50": {
-   "info": {
-    "airline": "h-marriott",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-20",
-    "urls": [
-     "dea109af50"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-25"
-   }
-  },
   "h-other-eb70b2bba6": {
    "info": {
     "airline": "h-other",
@@ -6849,6 +6833,23 @@
    "kinds": {
     "new": "2026-12-08"
    }
+  },
+  "h-marriott-0e4038936d": {
+   "info": {
+    "airline": "h-marriott",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-11-20",
+    "urls": [
+     "0e4038936d",
+     "dea109af50"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-25"
+   }
   }
  },
  "slots": {
@@ -6884,7 +6885,7 @@
    "morning": "sent"
   }
  },
- "saved_at": "2026-12-08T09:21:47+09:00",
+ "saved_at": "2026-12-08T13:23:57+09:00",
  "drops_day": "2026-12-08",
  "drops": {
   "MDC": {
