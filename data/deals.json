@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T09:21:32+09:00",
+ "generated_at": "2026-12-08T13:17:29+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,18 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2844,
+  "rss_items": 2834,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1961,
+  "outlet_items": 2138,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 93,
-  "articles": 1055,
-  "new_articles": 0,
+  "articles": 1056,
+  "new_articles": 1,
   "deals": 199
  },
  "deals": [
@@ -11915,7 +11915,7 @@
    "status": "stale"
   },
   {
-   "id": "h-marriott-dea109af50",
+   "id": "h-marriott-0e4038936d",
    "airline_id": "h-marriott",
    "airline": "메리어트",
    "airlines_mentioned": [
@@ -11927,7 +11927,7 @@
    "route": null,
    "route_text": null,
    "scope": "overseas",
-   "lang": "en",
+   "lang": "ko",
    "trial": true,
    "baseline": "hotel_trial",
    "official_url": null,
@@ -11955,12 +11955,18 @@
    "first_published": "2026-11-20",
    "last_published": "2026-11-20",
    "first_seen": "2026-11-25T13:18:15+09:00",
-   "last_seen": "2026-11-25T13:18:15+09:00",
+   "last_seen": "2026-12-08T13:17:29+09:00",
    "articles": [
     {
      "title": "Marriott Bonvoy Cyber ​​Week 2026: Up to 25% off hotels until May 2027",
      "outlet": "infostourisme.com",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMG9OdXBqUlZrWmhNQ0tLcmhYcnlVaTNZQ29KWFNqM011eDNXa1VHX3hXNEtlT1U0aWhNVG1YRmFwNmcycEE5S2dWMlJGQnJsVTBZYThEZk5xajMyUU9rbHpnVERybXV4WFQ1bEZqeXlHOG5CLXNIZGlXTHNyT3JHRW5GUngzcEtYTmZTTjFVMG5mSnVFT2o0SjY1cjlSbVFvUk0yX2dLRllqWFk?oc=5",
+     "published": "2026-11-20"
+    },
+    {
+     "title": "메리어트 본보이 사이버 위크 2026: 2027년 5월까지 호텔 최대 25% 할인",
+     "outlet": "infostourisme.com",
+     "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxNTlVsOHRXNTdMRDd1eE1DUkt1enctTjNHdHVReGNXcmdvM1lDTGlpbXkySTJMeTdwN0VseTdkZzR2VVNEeU9fOHlTaXJFanE0VE1QMDdlNHRvZGhQZTJmZkx2eGVscVNSRVdfUGpPcVBYN1NLQzduV0YzSUM5NFNXQ2pCVWY1ZTZ4MVlVNXExQlFDclJqLWN6OWNDcTNmal9qV0RxdVVzYnl5aXp3ckV2alB4d3ZVMVNXckM1MlZJZGFDN0txV1JwbUZKVm40LWhPY0tCSVExTUVHeTFTM3JpZERoblg2dVl3eVJNTy04VGNCY1l4bkQ3aWd3cmlYV2VoSHUxUk5rcWlnWTVVd2VsYVZJMlZoU2hLajVzOWwwQWxQUlFWZXJzRFRaQUxFbFlGbVdTS19YOG11ZWp5Y0Y2Q1hHMllLTFo3clg4SENxU2E3TkgxcmJRTVZuMHBkc0k4amhfbHB0YXBKYnU4a3pQTnp3?oc=5",
      "published": "2026-11-20"
     }
    ],
