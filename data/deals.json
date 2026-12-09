@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:19:58+09:00",
+ "generated_at": "2026-12-09T20:59:24+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2726,
+  "rss_items": 2731,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2190,
+  "outlet_items": 2123,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 16,
   "mail_new_articles": 0,
   "articles_with_summary": 95,
-  "articles": 1065,
-  "new_articles": 0,
-  "deals": 202
+  "articles": 1067,
+  "new_articles": 2,
+  "deals": 203
  },
  "deals": [
   {
@@ -7268,6 +7268,58 @@
    "status": "undated"
   },
   {
+   "id": "h-other-db661a0c5d",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Save up to 40% on Disney World Hotels With Priceline",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Save up to 40% on Disney World Hotels With Priceline",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hRnBZLXJTZzRaRE1FekRmbjI5bnpaX3dfX1lUeXhxUkhPXzk5ZjZVbGxLdVdWbDBWWTEwV2FwbGZTNkVwQnFXOTYwYWpPejdWTzZaeElDY2FKWmpsYk0xZURkS0VETnJPdmdMdUF0NkxNSFk?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 40%",
+   "verification": "news",
+   "first_published": "2026-12-08",
+   "last_published": "2026-12-08",
+   "first_seen": "2026-12-09T20:59:24+09:00",
+   "last_seen": "2026-12-09T20:59:24+09:00",
+   "articles": [
+    {
+     "title": "Save up to 40% on Disney World Hotels With Priceline",
+     "outlet": "Upgraded Points",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hRnBZLXJTZzRaRE1FekRmbjI5bnpaX3dfX1lUeXhxUkhPXzk5ZjZVbGxLdVdWbDBWWTEwV2FwbGZTNkVwQnFXOTYwYWpPejdWTzZaeElDY2FKWmpsYk0xZURkS0VETnJPdmdMdUF0NkxNSFk?oc=5",
+     "published": "2026-12-08"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-yeogi-0625e2b7e3",
    "airline_id": "h-yeogi",
    "airline": "여기어때",
@@ -7309,60 +7361,6 @@
      "title": "여기어때 패키지 첫 구매 할인, 국내 숙소 먼저 결제했다면 못 쓴다",
      "outlet": "여행픽",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14NEJGM3FDSkJCa0N5ODRzdUtnUS01WFNiNEwyNGNlcGNpRUpIUVhTUEEwYnpHSXVzOFpLZEdhZDVRck1fdDFtQmtZM1pNSWswcEpiZmdfMHc0QkRIMk1fbW5jLVRxdnpRYk43bQ?oc=5",
-     "published": "2026-12-09"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "airseoul-236a7dbfd1",
-   "airline_id": "airseoul",
-   "airline": "에어서울",
-   "airlines_mentioned": [
-    "에어서울"
-   ],
-   "kind": "domestic",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://flyairseoul.com/",
-   "iata": [
-    "RS"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YSmEwOWlyRXZyQ3FmSTYwOGJMTVd6OVBXczZKU3phMWc4UGtYVk90bWJKRWc5WHJ3c29aTEV5azdRNm52dzRqYmZDTF96N0Vmd2VGdXpObG1jVXBvLU9tMWtwQXk?oc=5"
-    }
-   },
-   "from_icn": "unknown",
-   "discount": "8만9200원부터",
-   "verification": "news",
-   "first_published": "2026-12-09",
-   "last_published": "2026-12-09",
-   "first_seen": "2026-12-09T18:11:42+09:00",
-   "last_seen": "2026-12-09T18:11:42+09:00",
-   "articles": [
-    {
-     "title": "에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
-     "outlet": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YSmEwOWlyRXZyQ3FmSTYwOGJMTVd6OVBXczZKU3phMWc4UGtYVk90bWJKRWc5WHJ3c29aTEV5azdRNm52dzRqYmZDTF96N0Vmd2VGdXpObG1jVXBvLU9tMWtwQXk?oc=5",
      "published": "2026-12-09"
     }
    ],
@@ -7417,6 +7415,66 @@
      "title": "에어서울 다카마쓰 편도 8만9,200원부터…특가에도 위탁수하물 15kg",
      "outlet": "여행픽",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80REE5WmJjT1BJX1VEcDFqNmJ1RWR5RzJPV3V0bGdHaHMyX19OVUZZVi14YldBQ1dLV1Nsa2JVOWYtUEhLYl85NzRSWU1FS1dJYlFJSmdZdmNvR3ZoSzQxcTBHMzBGS1NCaGlIZw?oc=5",
+     "published": "2026-12-09"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "airseoul-236a7dbfd1",
+   "airline_id": "airseoul",
+   "airline": "에어서울",
+   "airlines_mentioned": [
+    "에어서울"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": "international",
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://flyairseoul.com/",
+   "iata": [
+    "RS"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "진에어, A321neo 첫 운항 개시...에어서울, ‘인천~다카마쓰’ 프로모션",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YSmEwOWlyRXZyQ3FmSTYwOGJMTVd6OVBXczZKU3phMWc4UGtYVk90bWJKRWc5WHJ3c29aTEV5azdRNm52dzRqYmZDTF96N0Vmd2VGdXpObG1jVXBvLU9tMWtwQXk?oc=5"
+    }
+   },
+   "from_icn": "yes",
+   "discount": "8만9200원부터",
+   "verification": "news",
+   "first_published": "2026-12-09",
+   "last_published": "2026-12-09",
+   "first_seen": "2026-12-09T18:11:42+09:00",
+   "last_seen": "2026-12-09T20:59:24+09:00",
+   "articles": [
+    {
+     "title": "진에어, A321neo 첫 운항 개시...에어서울, ‘인천~다카마쓰’ 프로모션",
+     "outlet": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xcUdwRUh5SmxSMGI2U2dmeC1hLVRBM0xhZW5KSEI2bUpsdDdzQ0ZKWURCT2VxRlRzdGlTN2lBcm1UY3ZyM3pySGo1VC1VaFdIVll0SklIMFdpY3RzSV9qOWJsamZ3Zw?oc=5",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YSmEwOWlyRXZyQ3FmSTYwOGJMTVd6OVBXczZKU3phMWc4UGtYVk90bWJKRWc5WHJ3c29aTEV5azdRNm52dzRqYmZDTF96N0Vmd2VGdXpObG1jVXBvLU9tMWtwQXk?oc=5",
      "published": "2026-12-09"
     }
    ],
