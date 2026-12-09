@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:23:24+09:00",
+ "generated_at": "2026-12-09T18:11:42+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2809,
+  "rss_items": 2727,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2221,
+  "outlet_items": 2185,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 16,
   "mail_new_articles": 0,
   "articles_with_summary": 95,
-  "articles": 1062,
-  "new_articles": 0,
-  "deals": 200
+  "articles": 1065,
+  "new_articles": 3,
+  "deals": 202
  },
  "deals": [
   {
@@ -1492,20 +1492,20 @@
    ],
    "kind": "domestic",
    "category": "flight",
-   "section": "flight",
-   "route": null,
+   "section": "domestic",
+   "route": "domestic",
    "route_text": null,
    "scope": null,
    "lang": "ko",
    "trial": false,
-   "baseline": "flight",
+   "baseline": "domestic",
    "official_url": "https://www.jejuair.net/",
    "iata": [
     "7C"
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "제주항공 부산~마닐라 할인 9일 마감…50%는 세금 뺀 운임 기준",
+   "headline": "제주항공 1~2월 특가 오늘 마감…국내선 3만2,800원·일본 8만7,000원부터",
    "sale_start": null,
    "sale_end": "2026-12-09",
    "travel_start": null,
@@ -1521,8 +1521,12 @@
    "conflicts": [],
    "evidence": {
     "sale": {
-     "title": "제주항공 부산~마닐라 할인 9일 마감…50%는 세금 뺀 운임 기준",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92dkowenJOb2NPYk9ydEZJS1hOUmZ6dE5iSUp0MlNkc1RIQzFrNHFNRUxMSVRTYURiOGdiLS04WlRaOWxGaHZkVU9rSjZpZWM0dVJBeGtEWXBvU2IzUkJxQld2NXpubzFEQVVPWg?oc=5"
+     "title": "제주항공 1~2월 특가 오늘 마감…국내선 3만2,800원·일본 8만7,000원부터",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EbExKeGFJYVlZeFhvNzk0bEZzSEoyUVR2T0hkZmMtdEVxeGdNb0toTEw3Rm95ZVgtTlNCOG1haEdzczRrVm82ZXVjcEdvX01zTktDSFRhYjd0bnBITDFxZHlzX3I2X21Kdno1Wg?oc=5"
+    },
+    "discount": {
+     "title": "제주항공 1~2월 특가 오늘 마감…국내선 3만2,800원·일본 8만7,000원부터",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EbExKeGFJYVlZeFhvNzk0bEZzSEoyUVR2T0hkZmMtdEVxeGdNb0toTEw3Rm95ZVgtTlNCOG1haEdzczRrVm82ZXVjcEdvX01zTktDSFRhYjd0bnBITDFxZHlzX3I2X21Kdno1Wg?oc=5"
     },
     "route": {
      "title": "제주항공 부산~마닐라 할인 9일 마감…50%는 세금 뺀 운임 기준",
@@ -1530,13 +1534,19 @@
     }
    },
    "from_icn": "no",
-   "discount": null,
+   "discount": "8만7,000원부터",
    "verification": "news",
    "first_published": "2026-12-09",
    "last_published": "2026-12-09",
    "first_seen": "2026-12-09T09:14:08+09:00",
-   "last_seen": "2026-12-09T09:14:08+09:00",
+   "last_seen": "2026-12-09T18:11:42+09:00",
    "articles": [
+    {
+     "title": "제주항공 1~2월 특가 오늘 마감…국내선 3만2,800원·일본 8만7,000원부터",
+     "outlet": "여행픽",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EbExKeGFJYVlZeFhvNzk0bEZzSEoyUVR2T0hkZmMtdEVxeGdNb0toTEw3Rm95ZVgtTlNCOG1haEdzczRrVm82ZXVjcEdvX01zTktDSFRhYjd0bnBITDFxZHlzX3I2X21Kdno1Wg?oc=5",
+     "published": "2026-12-09"
+    },
     {
      "title": "제주항공 부산~마닐라 할인 9일 마감…50%는 세금 뺀 운임 기준",
      "outlet": "여행픽",
@@ -7299,6 +7309,114 @@
      "title": "여기어때 패키지 첫 구매 할인, 국내 숙소 먼저 결제했다면 못 쓴다",
      "outlet": "여행픽",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14NEJGM3FDSkJCa0N5ODRzdUtnUS01WFNiNEwyNGNlcGNpRUpIUVhTUEEwYnpHSXVzOFpLZEdhZDVRck1fdDFtQmtZM1pNSWswcEpiZmdfMHc0QkRIMk1fbW5jLVRxdnpRYk43bQ?oc=5",
+     "published": "2026-12-09"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "airseoul-236a7dbfd1",
+   "airline_id": "airseoul",
+   "airline": "에어서울",
+   "airlines_mentioned": [
+    "에어서울"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://flyairseoul.com/",
+   "iata": [
+    "RS"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YSmEwOWlyRXZyQ3FmSTYwOGJMTVd6OVBXczZKU3phMWc4UGtYVk90bWJKRWc5WHJ3c29aTEV5azdRNm52dzRqYmZDTF96N0Vmd2VGdXpObG1jVXBvLU9tMWtwQXk?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "8만9200원부터",
+   "verification": "news",
+   "first_published": "2026-12-09",
+   "last_published": "2026-12-09",
+   "first_seen": "2026-12-09T18:11:42+09:00",
+   "last_seen": "2026-12-09T18:11:42+09:00",
+   "articles": [
+    {
+     "title": "에어서울, 日 다카마쓰 항공권 8만9200원부터…연말 프로모션",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YSmEwOWlyRXZyQ3FmSTYwOGJMTVd6OVBXczZKU3phMWc4UGtYVk90bWJKRWc5WHJ3c29aTEV5azdRNm52dzRqYmZDTF96N0Vmd2VGdXpObG1jVXBvLU9tMWtwQXk?oc=5",
+     "published": "2026-12-09"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "airseoul-4dc457817a",
+   "airline_id": "airseoul",
+   "airline": "에어서울",
+   "airlines_mentioned": [
+    "에어서울"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://flyairseoul.com/",
+   "iata": [
+    "RS"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "에어서울 다카마쓰 편도 8만9,200원부터…특가에도 위탁수하물 15kg",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "에어서울 다카마쓰 편도 8만9,200원부터…특가에도 위탁수하물 15kg",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80REE5WmJjT1BJX1VEcDFqNmJ1RWR5RzJPV3V0bGdHaHMyX19OVUZZVi14YldBQ1dLV1Nsa2JVOWYtUEhLYl85NzRSWU1FS1dJYlFJSmdZdmNvR3ZoSzQxcTBHMzBGS1NCaGlIZw?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "8만9,200원부터",
+   "verification": "news",
+   "first_published": "2026-12-09",
+   "last_published": "2026-12-09",
+   "first_seen": "2026-12-09T18:11:42+09:00",
+   "last_seen": "2026-12-09T18:11:42+09:00",
+   "articles": [
+    {
+     "title": "에어서울 다카마쓰 편도 8만9,200원부터…특가에도 위탁수하물 15kg",
+     "outlet": "여행픽",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80REE5WmJjT1BJX1VEcDFqNmJ1RWR5RzJPV3V0bGdHaHMyX19OVUZZVi14YldBQ1dLV1Nsa2JVOWYtUEhLYl85NzRSWU1FS1dJYlFJSmdZdmNvR3ZoSzQxcTBHMzBGS1NCaGlIZw?oc=5",
      "published": "2026-12-09"
     }
    ],
