@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T09:21:13+09:00",
+ "generated_at": "2026-12-09T13:17:39+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2788,
+  "rss_items": 2815,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2073,
+  "outlet_items": 2220,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
-  "mail_articles": 15,
-  "mail_new_articles": 0,
-  "articles_with_summary": 94,
-  "articles": 1060,
-  "new_articles": 0,
-  "deals": 198
+  "mail_articles": 16,
+  "mail_new_articles": 1,
+  "articles_with_summary": 95,
+  "articles": 1062,
+  "new_articles": 2,
+  "deals": 200
  },
  "deals": [
   {
@@ -7253,6 +7253,109 @@
      "outlet": "여행픽",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CVUZ4Vi1OMGhCMUR5dnNMVXdnRi1VN1pzMDVGZy1hdWEzT3Vfd0hrUnZTaERKeVBWSkRldmE2SXRtYzM5YXBVTjZrWUUyWW1tR1JBS1BpWVJ4eWRfZmFvVjZ0YUtnZlBWNWJfNg?oc=5",
      "published": "2026-12-08"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-yeogi-0625e2b7e3",
+   "airline_id": "h-yeogi",
+   "airline": "여기어때",
+   "airlines_mentioned": [
+    "여기어때"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://www.yeogi.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "여기어때 패키지 첫 구매 할인, 국내 숙소 먼저 결제했다면 못 쓴다",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-09",
+   "last_published": "2026-12-09",
+   "first_seen": "2026-12-09T13:17:39+09:00",
+   "last_seen": "2026-12-09T13:17:39+09:00",
+   "articles": [
+    {
+     "title": "여기어때 패키지 첫 구매 할인, 국내 숙소 먼저 결제했다면 못 쓴다",
+     "outlet": "여행픽",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14NEJGM3FDSkJCa0N5ODRzdUtnUS01WFNiNEwyNGNlcGNpRUpIUVhTUEEwYnpHSXVzOFpLZEdhZDVRck1fdDFtQmtZM1pNSWswcEpiZmdfMHc0QkRIMk1fbW5jLVRxdnpRYk43bQ?oc=5",
+     "published": "2026-12-09"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "jetstar-0c4a53e0d2",
+   "airline_id": "jetstar",
+   "airline": "젯스타",
+   "airlines_mentioned": [
+    "젯스타"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.jetstar.com/kr/ko/home",
+   "iata": [
+    "JQ",
+    "3K",
+    "GK"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "【SALE】12/9 (수) 14:00 스타트! 편도 299,000원부터! 시드니, 브리즈번행 젯스타 항공편 특가 이벤트!!",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "【SALE】12/9 (수) 14:00 스타트! 편도 299,000원부터! 시드니, 브리즈번행 젯스타 항공편 특가 이벤트!!",
+     "url": "https://www.jetstar.com/kr/ko/home#mail-259726f1d2092881"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "299,000원부터",
+   "verification": "official",
+   "first_published": "2026-12-09",
+   "last_published": "2026-12-09",
+   "first_seen": "2026-12-09T13:17:37+09:00",
+   "last_seen": "2026-12-09T13:17:37+09:00",
+   "articles": [
+    {
+     "title": "【SALE】12/9 (수) 14:00 스타트! 편도 299,000원부터! 시드니, 브리즈번행 젯스타 항공편 특가 이벤트!!",
+     "outlet": "젯스타 메일",
+     "url": "https://www.jetstar.com/kr/ko/home#mail-259726f1d2092881",
+     "published": "2026-12-09"
     }
    ],
    "status": "undated"
