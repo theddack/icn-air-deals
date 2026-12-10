@@ -7019,6 +7019,107 @@
    "kinds": {
     "new": "2026-11-24"
    }
+  },
+  "pal-d6c4457c11": {
+   "info": {
+    "airline": "pal",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2027-01-10",
+    "dests": [],
+    "last": "2026-12-10",
+    "urls": [
+     "b29d8f623c",
+     "d6c4457c11",
+     "d737b6aa6c"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-10"
+   }
+  },
+  "h-sono-11f2d8ad32": {
+   "info": {
+    "airline": "h-sono",
+    "name": "",
+    "sale_start": "2026-12-14",
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-10",
+    "urls": [
+     "11f2d8ad32"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-10"
+   }
+  },
+  "h-agoda-34a5442586": {
+   "info": {
+    "airline": "h-agoda",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-11-26",
+    "urls": [
+     "34a5442586"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-10"
+   }
+  },
+  "h-other-3f1d7d6873": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-04",
+    "urls": [
+     "3f1d7d6873"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-10"
+   }
+  },
+  "h-hilton-9bb49faa15": {
+   "info": {
+    "airline": "h-hilton",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-10",
+    "urls": [
+     "9bb49faa15"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-10"
+   }
+  },
+  "h-yeogi-c1baa60ebd": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-10",
+    "urls": [
+     "1816a3cf1f",
+     "7530eabceb",
+     "93e9d5356c",
+     "c1baa60ebd"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-10"
+   }
   }
  },
  "slots": {
@@ -7051,10 +7152,11 @@
    "evening": "sent"
   },
   "2026-12-10": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-10T09:20:25+09:00",
+ "saved_at": "2026-12-10T18:19:00+09:00",
  "drops_day": "2026-12-10",
  "drops": {
   "MDC": {
