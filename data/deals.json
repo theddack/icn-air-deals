@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:36:47+09:00",
+ "generated_at": "2026-12-10T18:11:59+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,21 +10,77 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2755,
+  "rss_items": 2708,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2233,
+  "outlet_items": 2199,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 93,
-  "articles": 1077,
-  "new_articles": 1,
-  "deals": 197
+  "articles": 1082,
+  "new_articles": 5,
+  "deals": 199
  },
  "deals": [
+  {
+   "id": "h-sono-11f2d8ad32",
+   "airline_id": "h-sono",
+   "airline": "소노",
+   "airlines_mentioned": [
+    "소노"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "소노시즌 연말 행사…네이버 호텔 베딩 66% 할인, 공식몰 14일부터",
+   "sale_start": "2026-12-14",
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "소노시즌 연말 행사…네이버 호텔 베딩 66% 할인, 공식몰 14일부터",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uenR0aWxYRHVwUkk0YUhNZTVjS2hCbnYzcWppVE5FT2VBQXJMUmRCMTZMVEoxTFNsdElpalQ1MndCQ09jYVhZeThIYVB5dmJPNWhKSk00cUxUeFVKTHdIc01Yd29Ec010OUQ1Rg?oc=5"
+    },
+    "discount": {
+     "title": "소노시즌 연말 행사…네이버 호텔 베딩 66% 할인, 공식몰 14일부터",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uenR0aWxYRHVwUkk0YUhNZTVjS2hCbnYzcWppVE5FT2VBQXJMUmRCMTZMVEoxTFNsdElpalQ1MndCQ09jYVhZeThIYVB5dmJPNWhKSk00cUxUeFVKTHdIc01Yd29Ec010OUQ1Rg?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "66% 할인",
+   "verification": "news",
+   "first_published": "2026-12-10",
+   "last_published": "2026-12-10",
+   "first_seen": "2026-12-10T18:11:59+09:00",
+   "last_seen": "2026-12-10T18:11:59+09:00",
+   "articles": [
+    {
+     "title": "소노시즌 연말 행사…네이버 호텔 베딩 66% 할인, 공식몰 14일부터",
+     "outlet": "뉴스탭",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uenR0aWxYRHVwUkk0YUhNZTVjS2hCbnYzcWppVE5FT2VBQXJMUmRCMTZMVEoxTFNsdElpalQ1MndCQ09jYVhZeThIYVB5dmJPNWhKSk00cUxUeFVKTHdIc01Yd29Ec010OUQ1Rg?oc=5",
+     "published": "2026-12-10"
+    }
+   ],
+   "status": "upcoming"
+  },
   {
    "id": "h-other-9b89484379",
    "airline_id": "h-other",
@@ -1663,7 +1719,7 @@
    ],
    "agencies": [],
    "event_name": "항공권 할인 제공",
-   "headline": "트리니티항공, ‘친한친구’ 고객 300명에 항공권 할인쿠폰 제공",
+   "headline": "트리니티항공, 인스타그램 ‘친한친구’ 300명 모집…항공권 할인 혜택 제공",
    "sale_start": null,
    "sale_end": "2026-12-13",
    "travel_start": null,
@@ -1701,8 +1757,14 @@
    "first_published": "2026-11-18",
    "last_published": "2026-12-09",
    "first_seen": "2026-11-18T13:18:19+09:00",
-   "last_seen": "2026-12-09T09:14:08+09:00",
+   "last_seen": "2026-12-10T18:11:59+09:00",
    "articles": [
+    {
+     "title": "트리니티항공, 인스타그램 ‘친한친구’ 300명 모집…항공권 할인 혜택 제공",
+     "outlet": "로이슈",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhbUh5dWw3ZEZ6SFRnazJYWEFIQXEtMC0xRGczejdQZ0VfUzFwZmxOVDBCUGtsSEpKdGtNbUVZWTFheVFRRjdQSnctMGJzd1pYSFVLQVkyRHkyNHlRczVhWWhnSjBzX1BjMU1lLXZpQmUyUjFLZFY4bU9B?oc=5",
+     "published": "2026-12-09"
+    },
     {
      "title": "트리니티항공, ‘친한친구’ 고객 300명에 항공권 할인쿠폰 제공",
      "outlet": "이투데이",
@@ -2453,6 +2515,72 @@
      "outlet": "재경일보",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFByTTJyTDJHdkRkaUZCZ0VxZzZPQ01oNllXUkNNSnkwYU1LTDdnbjlSNFVxTUtxaDdMUmRjblF4Zkk1OUk3UjFvMkQxSQ?oc=5",
      "published": "2026-11-16"
+    }
+   ],
+   "status": "live"
+  },
+  {
+   "id": "pal-d6c4457c11",
+   "airline_id": "pal",
+   "airline": "필리핀항공",
+   "airlines_mentioned": [
+    "필리핀항공"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.philippineairlines.com/",
+   "iata": [
+    "PR"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이벤트",
+   "sale_start": null,
+   "sale_end": "2027-01-10",
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이벤트",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzFpUTdpWWF6NGZVZktDRnBuQ0hzcHIyWTB0bFY2a0h0WVVrcURTTXhvV3FjSllnQ0JzYzlLUHhFSk8tN1lKZTJjY0gwTDRuVWp6eU5fU0VQNTRyUzgydXA1Z2tOVlFmTDAydUk5cU50ZGJGUzJucEJCdjl4TzI5ZURabnkyQQ?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-10",
+   "last_published": "2026-12-10",
+   "first_seen": "2026-12-10T09:14:04+09:00",
+   "last_seen": "2026-12-10T18:11:59+09:00",
+   "articles": [
+    {
+     "title": "필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이벤트",
+     "outlet": "여행레저신문",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzFpUTdpWWF6NGZVZktDRnBuQ0hzcHIyWTB0bFY2a0h0WVVrcURTTXhvV3FjSllnQ0JzYzlLUHhFSk8tN1lKZTJjY0gwTDRuVWp6eU5fU0VQNTRyUzgydXA1Z2tOVlFmTDAydUk5cU50ZGJGUzJucEJCdjl4TzI5ZURabnkyQQ?oc=5",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행",
+     "outlet": "디스커버리뉴스(DISCOVERYNEWS)",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xMDhkZVJlM3FTSjV0bmlQcGU4SmdDcF82cHN4SmdsOGlSSWU1MXBQU2ZJSWZwc0dfQTBOazF5RkVtZjFydGZLUTVRSDR2Ym1wQVcwNWVPUGludmhKZGRLaWhzVXNBWXlGT3dfc3cyQUx0dw?oc=5",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트",
+     "outlet": "뉴스와이어",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zckx1M1JyazRjU0UzMkN3Wi03cm1sN0pzYjRiTnhRai03U01tU0NPMzhtYWFuenRyZDRiQ01pN21RRi12TXRTZTVLZGY4aGl0Q2ZyRDdHdFNVMnlQLW40?oc=5",
+     "published": "2026-12-10"
     }
    ],
    "status": "live"
@@ -6329,6 +6457,58 @@
    "status": "undated"
   },
   {
+   "id": "h-other-3f1d7d6873",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Massive UK holiday sale ends TODAY - with 30% off country hotels, cheap spa breaks & 'unlimited golf' break deal",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Massive UK holiday sale ends TODAY - with 30% off country hotels, cheap spa breaks & 'unlimited golf' break deal",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRWhtQ3lNeXFHNjl5a2tVOUh1YlV6TEpvYmhUNTJROUFKMHhPVFNLWGpwbTIzaUR0VU05NmxvOV9jV2tUNmwwS2E3UjMtRGFlS25tcERVb1dkUXZ6N1FZR3BBTnFzVEhWcllBSmV5ZTc5TlVoTWU5Y1lOOENjLXNWTGdiSmx4UGNEMkE?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "30% 할인",
+   "verification": "news",
+   "first_published": "2026-12-04",
+   "last_published": "2026-12-04",
+   "first_seen": "2026-12-10T18:11:59+09:00",
+   "last_seen": "2026-12-10T18:11:59+09:00",
+   "articles": [
+    {
+     "title": "Massive UK holiday sale ends TODAY - with 30% off country hotels, cheap spa breaks & 'unlimited golf' break deal",
+     "outlet": "The Sun",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRWhtQ3lNeXFHNjl5a2tVOUh1YlV6TEpvYmhUNTJROUFKMHhPVFNLWGpwbTIzaUR0VU05NmxvOV9jV2tUNmwwS2E3UjMtRGFlS25tcERVb1dkUXZ6N1FZR3BBTnFzVEhWcllBSmV5ZTc5TlVoTWU5Y1lOOENjLXNWTGdiSmx4UGNEMkE?oc=5",
+     "published": "2026-12-04"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-agoda-001c30c653",
    "airline_id": "h-agoda",
    "airline": "아고다",
@@ -6913,7 +7093,7 @@
    "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "여기어때, 베이징 숙소 최대 13만원 쿠폰…설 연휴 체크인 가능",
+   "headline": "여기어때, 베이징 겨울여행 숙소 최대 13만원 쿠폰팩…설 연휴까지 적용",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -6938,8 +7118,14 @@
    "first_published": "2026-12-09",
    "last_published": "2026-12-10",
    "first_seen": "2026-12-10T09:14:04+09:00",
-   "last_seen": "2026-12-10T13:17:41+09:00",
+   "last_seen": "2026-12-10T18:11:59+09:00",
    "articles": [
+    {
+     "title": "여기어때, 베이징 겨울여행 숙소 최대 13만원 쿠폰팩…설 연휴까지 적용",
+     "outlet": "여행레저신문",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcE1XQWJrbTNFNjFhbTNfVWMyQ3lvNkIycVMyTHpacGpDUnVDb04xUENPWWpQSm9qLUlZU0dMbkxzbkhlb3FYTWhqY1NoZEpWczFTU2I2MGxzQUxmM0J2MWRJYU9kb2xzSlFUalBPQ09NZzEzaDlSSXNHUnlRbGc5WXVqSDQ5ZjBLRktncW03U0NmNEk?oc=5",
+     "published": "2026-12-10"
+    },
     {
      "title": "여기어때, 베이징 숙소 최대 13만원 쿠폰…설 연휴 체크인 가능",
      "outlet": "숙박매거진",
@@ -6957,61 +7143,6 @@
      "outlet": "헤럴드경제 미주판",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjbWxjNXFCeUZ6YWZqMWxqOXRlS184bTlTN0FYTl8zaDdacUVZbHhramNfRXlUeldHSFRvZG0wTzh3YWJOV3VlcHNaeGxCY1FIX0pfR0tuOHFJVnV3UUJfVA?oc=5",
      "published": "2026-12-09"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "pal-d6c4457c11",
-   "airline_id": "pal",
-   "airline": "필리핀항공",
-   "airlines_mentioned": [
-    "필리핀항공"
-   ],
-   "kind": "foreign",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.philippineairlines.com/",
-   "iata": [
-    "PR"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {},
-   "from_icn": "unknown",
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-12-10",
-   "last_published": "2026-12-10",
-   "first_seen": "2026-12-10T09:14:04+09:00",
-   "last_seen": "2026-12-10T13:17:41+09:00",
-   "articles": [
-    {
-     "title": "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행",
-     "outlet": "디스커버리뉴스(DISCOVERYNEWS)",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xMDhkZVJlM3FTSjV0bmlQcGU4SmdDcF82cHN4SmdsOGlSSWU1MXBQU2ZJSWZwc0dfQTBOazF5RkVtZjFydGZLUTVRSDR2Ym1wQVcwNWVPUGludmhKZGRLaWhzVXNBWXlGT3dfc3cyQUx0dw?oc=5",
-     "published": "2026-12-10"
-    },
-    {
-     "title": "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트",
-     "outlet": "뉴스와이어",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zckx1M1JyazRjU0UzMkN3Wi03cm1sN0pzYjRiTnhRai03U01tU0NPMzhtYWFuenRyZDRiQ01pN21RRi12TXRTZTVLZGY4aGl0Q2ZyRDdHdFNVMnlQLW40?oc=5",
-     "published": "2026-12-10"
     }
    ],
    "status": "undated"
