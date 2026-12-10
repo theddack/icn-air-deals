@@ -6982,13 +6982,41 @@
    "kinds": {
     "new": "2026-12-09"
    }
+  },
+  "h-agoda-8ad8df9136": {
+   "info": {
+    "airline": "h-agoda",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-14",
+    "dests": [],
+    "last": "2026-12-09",
+    "urls": [
+     "8ad8df9136"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-10"
+   }
+  },
+  "h-other-db661a0c5d": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-08",
+    "urls": [
+     "db661a0c5d"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-10"
+   }
   }
  },
  "slots": {
-  "2026-12-02": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-03": {
    "morning": "sent",
    "evening": "sent"
@@ -7016,9 +7044,12 @@
   "2026-12-09": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-10": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-09T18:19:55+09:00",
+ "saved_at": "2026-12-10T09:19:09+09:00",
  "drops_day": "2026-12-09",
  "drops": {
   "MDC": {
