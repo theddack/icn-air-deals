@@ -5170,23 +5170,6 @@
     "new": "2026-11-28"
    }
   },
-  "h-booking-86b86b129f": {
-   "info": {
-    "airline": "h-booking",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-24",
-    "urls": [
-     "5d9e92c01d",
-     "86b86b129f"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-24"
-   }
-  },
   "h-other-182e42148d": {
    "info": {
     "airline": "h-other",
@@ -6951,22 +6934,6 @@
     "new": "2026-12-09"
    }
   },
-  "airseoul-4dc457817a": {
-   "info": {
-    "airline": "airseoul",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-12-09",
-    "urls": [
-     "4dc457817a"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-09"
-   }
-  },
   "h-other-b06a412704": {
    "info": {
     "airline": "h-other",
@@ -7014,6 +6981,44 @@
    "kinds": {
     "new": "2026-12-10"
    }
+  },
+  "airseoul-3df6fa6a00": {
+   "info": {
+    "airline": "airseoul",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [
+     "일본"
+    ],
+    "last": "2026-12-10",
+    "urls": [
+     "035d6d4d95",
+     "3df6fa6a00",
+     "4dc457817a"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-09"
+   }
+  },
+  "h-booking-d6ee9977e2": {
+   "info": {
+    "airline": "h-booking",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-11-24",
+    "urls": [
+     "5d9e92c01d",
+     "86b86b129f",
+     "d6ee9977e2"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-24"
+   }
   }
  },
  "slots": {
@@ -7049,8 +7054,8 @@
    "morning": "sent"
   }
  },
- "saved_at": "2026-12-10T09:19:09+09:00",
- "drops_day": "2026-12-09",
+ "saved_at": "2026-12-10T09:20:25+09:00",
+ "drops_day": "2026-12-10",
  "drops": {
   "MDC": {
    "price": 245000,
