@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:18:57+09:00",
+ "generated_at": "2026-12-10T22:17:35+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,18 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2715,
+  "rss_items": 2712,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2197,
+  "outlet_items": 2057,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 93,
-  "articles": 1082,
-  "new_articles": 0,
+  "articles": 1084,
+  "new_articles": 2,
   "deals": 199
  },
  "deals": [
@@ -7108,8 +7108,8 @@
    "conflicts": [],
    "evidence": {
     "discount": {
-     "title": "베이징 숙소 최대 13만원 할인…여기어때, 겨울 여행 프로모션",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjbWxjNXFCeUZ6YWZqMWxqOXRlS184bTlTN0FYTl8zaDdacUVZbHhramNfRXlUeldHSFRvZG0wTzh3YWJOV3VlcHNaeGxCY1FIX0pfR0tuOHFJVnV3UUJfVA?oc=5"
+     "title": "여기어때 \"베이징 여행, 최대 13만원 할인 쿠폰팩 드려요\"",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9NVHlYWlRSa3d5V3l0WWVtY0NuaWY4UU94amIxRjJhbVBVTUpQd0V4aGR0NHVCbDRtUXN4bkhkS2tCdw?oc=5"
     }
    },
    "from_icn": null,
@@ -7118,7 +7118,7 @@
    "first_published": "2026-12-09",
    "last_published": "2026-12-10",
    "first_seen": "2026-12-10T09:14:04+09:00",
-   "last_seen": "2026-12-10T18:11:59+09:00",
+   "last_seen": "2026-12-10T22:17:35+09:00",
    "articles": [
     {
      "title": "여기어때, 베이징 겨울여행 숙소 최대 13만원 쿠폰팩…설 연휴까지 적용",
@@ -7136,6 +7136,12 @@
      "title": "여기어때, 베이징 겨울 여행 할인 프로모션 진행",
      "outlet": "파이낸셜투데이",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1ZHcwdXI1VktVeGlyQ3dBWEd6X19DbFNoeVBmcVRUakJfdno2VFRtSTF0emRJdTM4QWZGcEp5NUo4Wl81bm84V2g0OF9qbXdOTy1ScWw5SEluaTcwLUZnSUtBa3V4bEFWVXfSAW5BVV95cUxQVGNDZFFFRHdTc3d2UmlzN1hJdTZlQkVkQV9SMXI1VUQ4VVZGY3Y2VkpkemxHZGljV2VLNFlXWlRYZi1xQUZzMHUzd0JyWXdxVlpydThpal9RRVM0Ni1YVk5XaXNVNkk2eF9aQUpGZw?oc=5",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "여기어때 \"베이징 여행, 최대 13만원 할인 쿠폰팩 드려요\"",
+     "outlet": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9NVHlYWlRSa3d5V3l0WWVtY0NuaWY4UU94amIxRjJhbVBVTUpQd0V4aGR0NHVCbDRtUXN4bkhkS2tCdw?oc=5",
      "published": "2026-12-10"
     },
     {
@@ -7174,7 +7180,12 @@
    "sale_end": null,
    "travel_start": null,
    "travel_end": null,
-   "routes": [],
+   "routes": [
+    {
+     "origin": null,
+     "destination": "일본"
+    }
+   ],
    "regions": [],
    "conditions": [],
    "conflicts": [],
@@ -7182,6 +7193,10 @@
     "discount": {
      "title": "에어서울, 다카마쓰 편도 8만9200원부터…특가에도 수하물 15kg 무료",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXR6QTNjNnNBc2xhdjMzUlpVOTFKdVJWdjVocFRRWDZDcFRsZ1c2VDJfNkJISGt6UW55VUFkU1BjZUhaYmlreUlYbGF5Rld3Q0FvbTdYQkdZdkE4dVhhU1Y0aHZyMnpEYlR0bGphU3hKSWdSWnU5NlpwcUV3QTAtX183T0tELXlB?oc=5"
+    },
+    "route": {
+     "title": "일본행 8만원대에 수하물까지 무료…에어서울 연말 특가",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmRW14cFRCSzVVS1V6ODQzZzVIMV9TVUpSR0RKTk9rNGk2dXRTRG1hTm1KbVMxWXc2N0M2akNiU09GNi1SRUpMUVM5YTVjR2NjdXB5dGQweFdpOEdySUE?oc=5"
     }
    },
    "from_icn": "unknown",
@@ -7196,6 +7211,12 @@
      "title": "에어서울, 다카마쓰 편도 8만9200원부터…특가에도 수하물 15kg 무료",
      "outlet": "여행레저신문",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXR6QTNjNnNBc2xhdjMzUlpVOTFKdVJWdjVocFRRWDZDcFRsZ1c2VDJfNkJISGt6UW55VUFkU1BjZUhaYmlreUlYbGF5Rld3Q0FvbTdYQkdZdkE4dVhhU1Y0aHZyMnpEYlR0bGphU3hKSWdSWnU5NlpwcUV3QTAtX183T0tELXlB?oc=5",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "일본행 8만원대에 수하물까지 무료…에어서울 연말 특가",
+     "outlet": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmRW14cFRCSzVVS1V6ODQzZzVIMV9TVUpSR0RKTk9rNGk2dXRTRG1hTm1KbVMxWXc2N0M2akNiU09GNi1SRUpMUVM5YTVjR2NjdXB5dGQweFdpOEdySUE?oc=5",
      "published": "2026-12-10"
     },
     {
@@ -7229,17 +7250,12 @@
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "일본행 8만원대에 수하물까지 무료…에어서울 연말 특가",
+   "headline": "에어서울, 인천~다카마쓰 연말연시 특가 프로모션 진행",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
    "travel_end": null,
-   "routes": [
-    {
-     "origin": null,
-     "destination": "일본"
-    }
-   ],
+   "routes": [],
    "regions": [],
    "conditions": [],
    "conflicts": [],
@@ -7247,10 +7263,6 @@
     "discount": {
      "title": "에어서울 다카마쓰 편도 8만9,200원부터…특가에도 위탁수하물 15kg",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80REE5WmJjT1BJX1VEcDFqNmJ1RWR5RzJPV3V0bGdHaHMyX19OVUZZVi14YldBQ1dLV1Nsa2JVOWYtUEhLYl85NzRSWU1FS1dJYlFJSmdZdmNvR3ZoSzQxcTBHMzBGS1NCaGlIZw?oc=5"
-    },
-    "route": {
-     "title": "일본행 8만원대에 수하물까지 무료…에어서울 연말 특가",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmRW14cFRCSzVVS1V6ODQzZzVIMV9TVUpSR0RKTk9rNGk2dXRTRG1hTm1KbVMxWXc2N0M2akNiU09GNi1SRUpMUVM5YTVjR2NjdXB5dGQweFdpOEdySUE?oc=5"
     }
    },
    "from_icn": "yes",
@@ -7259,12 +7271,12 @@
    "first_published": "2026-12-09",
    "last_published": "2026-12-10",
    "first_seen": "2026-12-09T18:11:42+09:00",
-   "last_seen": "2026-12-10T09:14:04+09:00",
+   "last_seen": "2026-12-10T22:17:35+09:00",
    "articles": [
     {
-     "title": "일본행 8만원대에 수하물까지 무료…에어서울 연말 특가",
-     "outlet": "뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmRW14cFRCSzVVS1V6ODQzZzVIMV9TVUpSR0RKTk9rNGk2dXRTRG1hTm1KbVMxWXc2N0M2akNiU09GNi1SRUpMUVM5YTVjR2NjdXB5dGQweFdpOEdySUE?oc=5",
+     "title": "에어서울, 인천~다카마쓰 연말연시 특가 프로모션 진행",
+     "outlet": "이트레블뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBmb3dfM1gxekZEZ3cySGdpa19LMkVTR1g5VGUzbGNmcjhBZlVVeG5EdENiMEotbjByVVRGX0RGTkJ3ZHFl?oc=5",
      "published": "2026-12-10"
     },
     {
