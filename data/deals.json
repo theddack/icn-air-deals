@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:22:39+09:00",
+ "generated_at": "2026-12-10T13:36:47+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -14,15 +14,15 @@
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2229,
+  "outlet_items": 2233,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 93,
-  "articles": 1076,
-  "new_articles": 0,
-  "deals": 196
+  "articles": 1077,
+  "new_articles": 1,
+  "deals": 197
  },
  "deals": [
   {
@@ -2803,6 +2803,53 @@
      "title": "[항공 레이더] 에어부산·트리니티항공, 고객 혜택 확대…겨울 국제선 특가·인스타 쿠폰",
      "outlet": "더밸류뉴스",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WNmhIR3VtNEpqbzRSTnZ5YWg2Ni1lU1BFRGxYY2ZqU3U4MXVVVGpqZkNlWUVfalQwNkhIN1ZiaXNpRU91TkdJZVhaMjZrR0RZcVoxZw?oc=5",
+     "published": "2026-11-26"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-agoda-34a5442586",
+   "airline_id": "h-agoda",
+   "airline": "아고다",
+   "airlines_mentioned": [
+    "아고다"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://www.agoda.com/ko-kr/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "호텔 자체 가격보다도 비싼 아고다...낯부끄러운 최저가",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-11-26",
+   "last_published": "2026-11-26",
+   "first_seen": "2026-12-10T13:36:47+09:00",
+   "last_seen": "2026-12-10T13:36:47+09:00",
+   "articles": [
+    {
+     "title": "호텔 자체 가격보다도 비싼 아고다...낯부끄러운 최저가",
+     "outlet": "소비자가 만드는 신문",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsLU9ZOGF3SjdqVGoxWVJ2Tl9kcXo0M2toMW5nR0xGTnVpdy1Xc04zRG41NGtzM0lTTmVyMGNPczNodmFDTHpzeVBaTlRrUmRHWGJYbzk0ZmtVVWtFcEEwRXIzRmVQR1FENWwxS0VjekFZQ1k?oc=5",
      "published": "2026-11-26"
     }
    ],
