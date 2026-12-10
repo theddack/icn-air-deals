@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:20:25+09:00",
+ "generated_at": "2026-12-10T13:17:41+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,18 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2729,
+  "rss_items": 2762,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2088,
+  "outlet_items": 2229,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 93,
-  "articles": 1072,
-  "new_articles": 0,
+  "articles": 1076,
+  "new_articles": 4,
   "deals": 196
  },
  "deals": [
@@ -6687,60 +6687,6 @@
    "status": "undated"
   },
   {
-   "id": "h-yeogi-c1baa60ebd",
-   "airline_id": "h-yeogi",
-   "airline": "여기어때",
-   "airlines_mentioned": [
-    "여기어때"
-   ],
-   "kind": "platform",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "ko",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": "https://www.yeogi.com/",
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "베이징 숙소 최대 13만원 할인…여기어때, 겨울 여행 프로모션",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "베이징"
-   ],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "베이징 숙소 최대 13만원 할인…여기어때, 겨울 여행 프로모션",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjbWxjNXFCeUZ6YWZqMWxqOXRlS184bTlTN0FYTl8zaDdacUVZbHhramNfRXlUeldHSFRvZG0wTzh3YWJOV3VlcHNaeGxCY1FIX0pfR0tuOHFJVnV3UUJfVA?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 13만원 할인",
-   "verification": "news",
-   "first_published": "2026-12-09",
-   "last_published": "2026-12-09",
-   "first_seen": "2026-12-10T09:14:04+09:00",
-   "last_seen": "2026-12-10T09:14:04+09:00",
-   "articles": [
-    {
-     "title": "베이징 숙소 최대 13만원 할인…여기어때, 겨울 여행 프로모션",
-     "outlet": "헤럴드경제 미주판",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjbWxjNXFCeUZ6YWZqMWxqOXRlS184bTlTN0FYTl8zaDdacUVZbHhramNfRXlUeldHSFRvZG0wTzh3YWJOV3VlcHNaeGxCY1FIX0pfR0tuOHFJVnV3UUJfVA?oc=5",
-     "published": "2026-12-09"
-    }
-   ],
-   "status": "undated"
-  },
-  {
    "id": "jetstar-0c4a53e0d2",
    "airline_id": "jetstar",
    "airline": "젯스타",
@@ -6901,6 +6847,74 @@
    "status": "undated"
   },
   {
+   "id": "h-yeogi-c1baa60ebd",
+   "airline_id": "h-yeogi",
+   "airline": "여기어때",
+   "airlines_mentioned": [
+    "여기어때"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": "https://www.yeogi.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "여기어때, 베이징 숙소 최대 13만원 쿠폰…설 연휴 체크인 가능",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "베이징"
+   ],
+   "conditions": [
+    "쿠폰"
+   ],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "베이징 숙소 최대 13만원 할인…여기어때, 겨울 여행 프로모션",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjbWxjNXFCeUZ6YWZqMWxqOXRlS184bTlTN0FYTl8zaDdacUVZbHhramNfRXlUeldHSFRvZG0wTzh3YWJOV3VlcHNaeGxCY1FIX0pfR0tuOHFJVnV3UUJfVA?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 13만원 할인",
+   "verification": "news",
+   "first_published": "2026-12-09",
+   "last_published": "2026-12-10",
+   "first_seen": "2026-12-10T09:14:04+09:00",
+   "last_seen": "2026-12-10T13:17:41+09:00",
+   "articles": [
+    {
+     "title": "여기어때, 베이징 숙소 최대 13만원 쿠폰…설 연휴 체크인 가능",
+     "outlet": "숙박매거진",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mcFFsbzZURU1uLXU1MDh0Qm45cFQ0aWtNMEZoNmlFZS1jTnlxTTFub2s2V0lCcDluZE5jdjJMSEpKVlVsSVZTTkw0aXQ2NjdCMW9oQmExTTdlcy00ekNBa1c0cUZNSE5GY3BZM2pEclk?oc=5",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "여기어때, 베이징 겨울 여행 할인 프로모션 진행",
+     "outlet": "파이낸셜투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1ZHcwdXI1VktVeGlyQ3dBWEd6X19DbFNoeVBmcVRUakJfdno2VFRtSTF0emRJdTM4QWZGcEp5NUo4Wl81bm84V2g0OF9qbXdOTy1ScWw5SEluaTcwLUZnSUtBa3V4bEFWVXfSAW5BVV95cUxQVGNDZFFFRHdTc3d2UmlzN1hJdTZlQkVkQV9SMXI1VUQ4VVZGY3Y2VkpkemxHZGljV2VLNFlXWlRYZi1xQUZzMHUzd0JyWXdxVlpydThpal9RRVM0Ni1YVk5XaXNVNkk2eF9aQUpGZw?oc=5",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "베이징 숙소 최대 13만원 할인…여기어때, 겨울 여행 프로모션",
+     "outlet": "헤럴드경제 미주판",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjbWxjNXFCeUZ6YWZqMWxqOXRlS184bTlTN0FYTl8zaDdacUVZbHhramNfRXlUeldHSFRvZG0wTzh3YWJOV3VlcHNaeGxCY1FIX0pfR0tuOHFJVnV3UUJfVA?oc=5",
+     "published": "2026-12-09"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "pal-d6c4457c11",
    "airline_id": "pal",
    "airline": "필리핀항공",
@@ -6922,7 +6936,7 @@
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트",
+   "headline": "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -6938,8 +6952,14 @@
    "first_published": "2026-12-10",
    "last_published": "2026-12-10",
    "first_seen": "2026-12-10T09:14:04+09:00",
-   "last_seen": "2026-12-10T09:14:04+09:00",
+   "last_seen": "2026-12-10T13:17:41+09:00",
    "articles": [
+    {
+     "title": "필리핀항공, 신년 맞아 SNS 참여형 ‘Tag & Go’ 항공권 프로모션 진행",
+     "outlet": "디스커버리뉴스(DISCOVERYNEWS)",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xMDhkZVJlM3FTSjV0bmlQcGU4SmdDcF82cHN4SmdsOGlSSWU1MXBQU2ZJSWZwc0dfQTBOazF5RkVtZjFydGZLUTVRSDR2Ym1wQVcwNWVPUGludmhKZGRLaWhzVXNBWXlGT3dfc3cyQUx0dw?oc=5",
+     "published": "2026-12-10"
+    },
     {
      "title": "필리핀항공, 친구와 함께 떠나는 새해 여행… 무료 항공권 증정 이벤트",
      "outlet": "뉴스와이어",
