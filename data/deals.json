@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:14:05+09:00",
+ "generated_at": "2026-12-11T09:18:58+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,18 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2714,
+  "rss_items": 2720,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2065,
+  "outlet_items": 2070,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 92,
-  "articles": 1078,
-  "new_articles": 0,
+  "articles": 1079,
+  "new_articles": 1,
   "deals": 187
  },
  "deals": [
@@ -2541,7 +2541,7 @@
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이벤트",
+   "headline": "필리핀항공, 새해맞이 ‘Tag & Go’ 이벤트… 인천·부산~마닐라 무료 항공권 증정 ㅣ Philippine Airlines Launches New Year ‘Tag & Go’ Giveaway Offering Free Round-Trip Tickets from Incheon and Busan",
    "sale_start": null,
    "sale_end": "2027-01-10",
    "travel_start": null,
@@ -2550,6 +2550,10 @@
     {
      "origin": "부산(PUS)",
      "destination": null
+    },
+    {
+     "origin": "부산(PUS)",
+     "destination": "마닐라(MNL)"
     }
    ],
    "regions": [],
@@ -2561,18 +2565,24 @@
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMzFpUTdpWWF6NGZVZktDRnBuQ0hzcHIyWTB0bFY2a0h0WVVrcURTTXhvV3FjSllnQ0JzYzlLUHhFSk8tN1lKZTJjY0gwTDRuVWp6eU5fU0VQNTRyUzgydXA1Z2tOVlFmTDAydUk5cU50ZGJGUzJucEJCdjl4TzI5ZURabnkyQQ?oc=5"
     },
     "route": {
-     "title": "필리핀항공, 인천·부산 출발 무료 왕복 항공권 2매 추첨 이벤트 2027년 새해",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wNEVDX3AwUGszQ0tuemxMR2x2aEJVTHF4VFJ0cnpBWHJpWDlOWFpWNXlUUi1jMUJhVGdIN2RuSEMtV0JraDBCN1NsUzV6OXE2ajZSbjJsOG9TLWZpU0tRb28tS1hOYVVnbTNUWGcwUTl4UQ?oc=5"
+     "title": "필리핀항공, 새해맞이 ‘Tag & Go’ 이벤트… 인천·부산~마닐라 무료 항공권 증정 ㅣ Philippine Airlines Launches New Year ‘Tag & Go’ Giveaway Offering Free Round-Trip Tickets from Incheon and Busan",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqWmhiQUlUR3FZMFRXNnVfOGZHZ19VR0hsWDVtVEZxbXJVQ1FQZzFWWHVqVE5GMnhxWXhqbW5zRnBzY1V5UGRRa2tuYzRtdEpaQkYwZFU4Z1hzWXFhWDVhVmN3Q3FGVXd2WE1BdEI5Zl9Bdw?oc=5"
     }
    },
    "from_icn": "no",
    "discount": null,
    "verification": "news",
    "first_published": "2026-12-10",
-   "last_published": "2026-12-10",
+   "last_published": "2026-12-11",
    "first_seen": "2026-12-10T09:14:04+09:00",
-   "last_seen": "2026-12-11T05:14:48+09:00",
+   "last_seen": "2026-12-11T09:18:58+09:00",
    "articles": [
+    {
+     "title": "필리핀항공, 새해맞이 ‘Tag & Go’ 이벤트… 인천·부산~마닐라 무료 항공권 증정 ㅣ Philippine Airlines Launches New Year ‘Tag & Go’ Giveaway Offering Free Round-Trip Tickets from Incheon and Busan",
+     "outlet": "글로벌휴먼타임즈",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqWmhiQUlUR3FZMFRXNnVfOGZHZ19VR0hsWDVtVEZxbXJVQ1FQZzFWWHVqVE5GMnhxWXhqbW5zRnBzY1V5UGRRa2tuYzRtdEpaQkYwZFU4Z1hzWXFhWDVhVmN3Q3FGVXd2WE1BdEI5Zl9Bdw?oc=5",
+     "published": "2026-12-11"
+    },
     {
      "title": "필리핀항공, 마닐라 왕복 항공권 4매 증정…1월 10일까지 친구 태그 이벤트",
      "outlet": "여행레저신문",
