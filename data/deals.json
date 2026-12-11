@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:17:32+09:00",
+ "generated_at": "2026-12-11T13:23:57+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2763,
+  "rss_items": 2764,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2126,
+  "outlet_items": 2124,
   "outlet_new_articles": 0,
-  "outlet_enriched": 1,
+  "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 93,
-  "articles": 1081,
-  "new_articles": 2,
-  "deals": 189
+  "articles": 1082,
+  "new_articles": 1,
+  "deals": 190
  },
  "deals": [
   {
@@ -7233,6 +7233,56 @@
      "title": "레뷰, 트립닷컴과 회원 전용 할인 이벤트… 여행 상품 최대 12% 할인",
      "outlet": "www.dt.co.kr",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fT05PZWU5WHVValZvY3k4YVpPbzF0VnRSbTd5VGliSjNfZldfM1dWcEZydm4yYlI5ZmRfZEJfSWlMRm9Ba1lhd3Q3S0dvZw?oc=5",
+     "published": "2026-12-11"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-elandpark-f012e2c5ac",
+   "airline_id": "h-elandpark",
+   "airline": "이랜드파크",
+   "airlines_mentioned": [
+    "이랜드파크"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "이랜드파크 사이판 호텔·리조트, 부산 전세기 취항 맞춤 특가",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "사이판",
+    "부산"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-11",
+   "last_published": "2026-12-11",
+   "first_seen": "2026-12-11T13:23:57+09:00",
+   "last_seen": "2026-12-11T13:23:57+09:00",
+   "articles": [
+    {
+     "title": "이랜드파크 사이판 호텔·리조트, 부산 전세기 취항 맞춤 특가",
+     "outlet": "넥스트데일리",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yMVU5ZmJoNmwwRnhBOU9HNjlpRF9Md21fQVVEV3dHeERhZ0M0aTUwbXZJcUxoRzFud3lmSEtTWF9uTk5aeUtoeTlpWHhTMDlyeHVJSEdUTmo4TGlSU2JLM3ZMMEVOZDR1VDBCWE1TMFprRlHSAXNBVV95cUxNMjFVOWZiaDZsMEZ4QTlPRzY5aURfTHdtX0FVRFd3R3hEYWdDNGk1MG12SXFMaEcxbnd5ZkhLU1hfbk5OWnlLaHk5aVh4UzA5cnh1SUhHVE5qOExpUlNiSzN2TDBFTmQ0dVQwQlhNUzBaa0ZR?oc=5",
      "published": "2026-12-11"
     }
    ],
