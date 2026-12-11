@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:23:57+09:00",
+ "generated_at": "2026-12-11T18:11:40+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2764,
+  "rss_items": 2713,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2124,
+  "outlet_items": 1996,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 93,
-  "articles": 1082,
-  "new_articles": 1,
-  "deals": 190
+  "articles": 1085,
+  "new_articles": 3,
+  "deals": 191
  },
  "deals": [
   {
@@ -7117,7 +7117,123 @@
    "status": "undated"
   },
   {
-   "id": "vietjet-90e5cdf15e",
+   "id": "vietjet-e2a95f25e8",
+   "airline_id": "vietjet",
+   "airline": "비엣젯항공",
+   "airlines_mentioned": [
+    "비엣젯항공"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.vietjetair.com/ko",
+   "iata": [
+    "VJ",
+    "VZ"
+   ],
+   "agencies": [],
+   "event_name": "더블데이",
+   "headline": "비엣젯항공, ‘더블데이’ 특가 프로모션 진행",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": "2026-12-01",
+   "travel_end": "2027-05-31",
+   "routes": [
+    {
+     "origin": "한국",
+     "destination": "베트남"
+    }
+   ],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "travel": {
+     "title": "싱글리스트 요약문: 한국과 베트남을 잇는 전 노선에 적용되며 탑승 기간은 12월 1일부터 2027년 5월 31일까지다.",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=780847"
+    },
+    "discount": {
+     "title": "비엣젯항공, 11월 11일 더블데이 항공권 특가 판매...최대 25% 할인",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Zb2pqMUNJWW03QTVpWjlMN2E1VFNXSTI4TlRFOXdZekZUdGNxTVlOa1F4WmtJVnUxOGJnY0NxX2JGa1NxeWpNNE91V2pnNEtBbjB4MnhaeVNWVnFQdDl3RjNR?oc=5"
+    },
+    "route": {
+     "title": "비엣젯항공, 11월 11일 더블데이 특가 프로모션...한국-베트남 전 노선 적용",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdUw1Uk5odkl1ZklkRVpJLVZTekVQV3RGdjk1WEdXYWRGamdDS0VLUEU2d3JKWldySGZJN1RDa2JPaEJ6dHFYdHQyM3hwVUhIcmlHWXBYSGN6a2U3bmJaV2tXZDlWWmh4UGd6eHBR0gFyQVVfeXFMT0tVUkNUSU1RLWRqN2I5ZlRNZnNVRVVtdGNYWTJHUHp0c0RvZWdNaTlKNmNpRG5RaURPTENEYjlsUU5tM0tpZV9QZEFFeWJ2UVZCeENLeWZPbE9FSnpXRExRdkpDQzVXYThhSGQzaEc2Uk5R?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "최대 25%",
+   "verification": "news",
+   "first_published": "2026-11-10",
+   "last_published": "2026-12-11",
+   "first_seen": "2026-11-10T16:44:38+09:00",
+   "last_seen": "2026-12-11T18:11:40+09:00",
+   "articles": [
+    {
+     "title": "비엣젯항공, ‘더블데이’ 특가 프로모션 진행",
+     "outlet": "경상일보",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11a0owNVhNQmlLbDdEaTN5d2ZFSUMtajJGZEFMVlhoMkowSUF4bzM5Z1FrVWI2WVlXWlhya25wYTdxd3ZfMVl0ZGw0cXgtVHpTcG80WEVNcDRuTEZ5WGZnZkRlcG8wZUo1OHIyMA?oc=5",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "비엣젯항공, 11월 11일 더블데이 특가 프로모션...한국-베트남 전 노선 적용",
+     "outlet": "시선뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdUw1Uk5odkl1ZklkRVpJLVZTekVQV3RGdjk1WEdXYWRGamdDS0VLUEU2d3JKWldySGZJN1RDa2JPaEJ6dHFYdHQyM3hwVUhIcmlHWXBYSGN6a2U3bmJaV2tXZDlWWmh4UGd6eHBR0gFyQVVfeXFMT0tVUkNUSU1RLWRqN2I5ZlRNZnNVRVVtdGNYWTJHUHp0c0RvZWdNaTlKNmNpRG5RaURPTENEYjlsUU5tM0tpZV9QZEFFeWJ2UVZCeENLeWZPbE9FSnpXRExRdkpDQzVXYThhSGQzaEc2Uk5R?oc=5",
+     "published": "2026-11-12"
+    },
+    {
+     "title": "비엣젯항공, 11월 11일 더블데이 맞아 항공권 특가 판매",
+     "outlet": "경상일보",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NTkZPNGxJM1owR1Y3TTR6WVVJOGZBQ1RaUGE4VWtiVFdta0cwZWFPVGRubUlTRWZQc0MxcGdLVlNxc0d5Z2dwZWZ5c1JfZWQwdFFjbUthR25UODdCQ3BCNUMydUNtbl9Vay1idA?oc=5",
+     "published": "2026-11-12"
+    },
+    {
+     "title": "홍콩익스프레스, 성수동 팝업 개최→비엣젯항공, '더블데이' 맞아 항공권 특가 판매",
+     "outlet": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fWE9XVEN3TWE4bllNSEQ4R19KOWlFcXdwNWdBVWxreWd1YzVPMEFBSGgxQWR2TUN5OUdqT25IcFVtWlJTVXJYcjZOdWk5UHdjY3k4UE5LVUFFTkJZMnd3SFlBUFZlQQ?oc=5",
+     "published": "2026-11-12"
+    },
+    {
+     "title": "비엣젯항공, 한국-베트남 전 노선 더블데이 특가 진행",
+     "outlet": "비건뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xNWlHSm1XRHRZQzlad0otZFdnNjd5LTFlemxjdm9qTHpnVTRJdmh3akNpZWxGZUpCZDZuQlVITGlMaU1NY3JmaElyZ0RWUzkxYUtYSG5vblZNejM5ci1sR1J5YkZKdw?oc=5",
+     "published": "2026-11-12"
+    },
+    {
+     "title": "비엣젯항공, 11월 11일 더블데이 항공권 특가 판매...최대 25% 할인",
+     "outlet": "livesnews.com",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Zb2pqMUNJWW03QTVpWjlMN2E1VFNXSTI4TlRFOXdZekZUdGNxTVlOa1F4WmtJVnUxOGJnY0NxX2JGa1NxeWpNNE91V2pnNEtBbjB4MnhaeVNWVnFQdDl3RjNR?oc=5",
+     "published": "2026-11-12"
+    },
+    {
+     "title": "비엣젯항공, 더블데이 맞아 항공권 특가 프로모션 돌입",
+     "outlet": "스페셜타임스",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mWmQ3WjlPTE5lam4xOW5zcjNLdkhrMHRscG9GLThhOGRFSVNUQkxuVVRLQ2F6MmE0cGN4UHBJcE9BT3dHdFU5SnhIUXlZRzBsYkpxSENoeEU2NGhWQVJHSHdCbmJXTFQ5X2NUTWw1TXJPa00?oc=5",
+     "published": "2026-11-11"
+    },
+    {
+     "title": "비엣젯항공, 11.11 '더블데이' 맞아 항공권 특가판매",
+     "outlet": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPWDZDeng5dm9SNE5nWjQ4SVV3WGlocnZNTTVHQ1dGdmJyUjBqbExIb3JSMjJpa1oybnk1UWFleWhncXlWcnJzS2JMaXl2ZTltcS1tcHY1cGVwOHZLVVc1dnhxdWE0UQ?oc=5",
+     "published": "2026-11-11"
+    },
+    {
+     "title": "비엣젯항공, ‘11월 11일’ 국내외 특가항공권 프로모션…최대 무료",
+     "outlet": "인사이드비나",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12bVNfVFdXeFVEOGU0TlFsLWVfNlp6SnliUmFmU1lyVzN4Njk4VkpFMDB1Ukt1ZDBlbjJSUVJubmZSNU4yeFJESEJIdS1XVzdza3c1UFNqbHllR2ZOUlZCWk4zTWFjWjE1ZTJKQg?oc=5",
+     "published": "2026-11-10"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "vietjet-2efb4cd2f9",
    "airline_id": "vietjet",
    "airline": "비엣젯항공",
    "airlines_mentioned": [
@@ -7173,12 +7289,18 @@
    "first_published": "2026-12-11",
    "last_published": "2026-12-11",
    "first_seen": "2026-12-11T13:17:32+09:00",
-   "last_seen": "2026-12-11T13:17:32+09:00",
+   "last_seen": "2026-12-11T18:11:40+09:00",
    "articles": [
     {
      "title": "비엣젯항공, '더블데이' 항공권 할인…디럭스 25%",
      "outlet": "싱글리스트",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hSXFVdzJfbEo0dmF3SWZTME5mYVloenRfOG5SaTdNOFpXUTlwSTZkVU5WbjNySW1TeVQtQ05QNURGX1hXSEpESUtBMThoNUVhYTEzdHJKcllNSGM2akFNNHRldWdyZw?oc=5",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "비엣젯항공, ’12.12 더블데이’ 특가 프로모션 전개",
+     "outlet": "livesnews.com",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jcXk1bGZQMHpyOWM5NGZ0SGlqNXBZQUVlSTZVQVNZQzJMSll3bWQyTGxHT2RPOUh3eHhPMFA1OXZlTTExSXZWMkJUZVlhZjNFYS1SZlp1cTc4S0VMNFR4RFpB?oc=5",
      "published": "2026-12-11"
     }
    ],
@@ -7283,6 +7405,58 @@
      "title": "이랜드파크 사이판 호텔·리조트, 부산 전세기 취항 맞춤 특가",
      "outlet": "넥스트데일리",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yMVU5ZmJoNmwwRnhBOU9HNjlpRF9Md21fQVVEV3dHeERhZ0M0aTUwbXZJcUxoRzFud3lmSEtTWF9uTk5aeUtoeTlpWHhTMDlyeHVJSEdUTmo4TGlSU2JLM3ZMMEVOZDR1VDBCWE1TMFprRlHSAXNBVV95cUxNMjFVOWZiaDZsMEZ4QTlPRzY5aURfTHdtX0FVRFd3R3hEYWdDNGk1MG12SXFMaEcxbnd5ZkhLU1hfbk5OWnlLaHk5aVh4UzA5cnh1SUhHVE5qOExpUlNiSzN2TDBFTmQ0dVQwQlhNUzBaa0ZR?oc=5",
+     "published": "2026-12-11"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-c27721107a",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Ruggable Labor Day sale 2026: Take up to 40% off rugs for all rooms",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Ruggable Labor Day sale 2026: Take up to 40% off rugs for all rooms",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ta0xOb0E5OG5tQjNkQVBEZ1Q3OTZBRVdMZTJSYldJR1ZuamtmN1E4eURoZzBLTmRzMmQteTRuWFhwNFEyeDcxWVVjNk03UGRZMFFtbkZsQ0p3SEU0MHhTV0lndmQ5cjRScWZydTh3Z3lSaEU?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 40%",
+   "verification": "news",
+   "first_published": "2026-12-11",
+   "last_published": "2026-12-11",
+   "first_seen": "2026-12-11T18:11:40+09:00",
+   "last_seen": "2026-12-11T18:11:40+09:00",
+   "articles": [
+    {
+     "title": "Ruggable Labor Day sale 2026: Take up to 40% off rugs for all rooms",
+     "outlet": "Mashable",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ta0xOb0E5OG5tQjNkQVBEZ1Q3OTZBRVdMZTJSYldJR1ZuamtmN1E4eURoZzBLTmRzMmQteTRuWFhwNFEyeDcxWVVjNk03UGRZMFFtbkZsQ0p3SEU0MHhTV0lndmQ5cjRScWZydTh3Z3lSaEU?oc=5",
      "published": "2026-12-11"
     }
    ],
@@ -7724,116 +7898,6 @@
      "outlet": "deeparrival.com",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRkdtRVRFZV8xMFZXcnNfRTV5NEJFTVJkakdKQnF4ZkhpMXU5eFZsaWZNX2Eyb1h1TUZndDJWSVhhcGpYbTJFRWp1SlliZnVMUDVZZ2QtTUxUQWVIRGVGNTE4VVk1RWhUTkhYRlU4Y2NBOHZrZEx4Qnc2VXNSWDJLWXpyYVhRREJmM3Q4dmY0Qnc?oc=5",
      "published": "2026-11-11"
-    }
-   ],
-   "status": "stale"
-  },
-  {
-   "id": "vietjet-e2a95f25e8",
-   "airline_id": "vietjet",
-   "airline": "비엣젯항공",
-   "airlines_mentioned": [
-    "비엣젯항공"
-   ],
-   "kind": "foreign",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.vietjetair.com/ko",
-   "iata": [
-    "VJ",
-    "VZ"
-   ],
-   "agencies": [],
-   "event_name": "더블데이",
-   "headline": "비엣젯항공, 11월 11일 더블데이 특가 프로모션...한국-베트남 전 노선 적용",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": "2026-12-01",
-   "travel_end": "2027-05-31",
-   "routes": [
-    {
-     "origin": "한국",
-     "destination": "베트남"
-    }
-   ],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "travel": {
-     "title": "싱글리스트 요약문: 한국과 베트남을 잇는 전 노선에 적용되며 탑승 기간은 12월 1일부터 2027년 5월 31일까지다.",
-     "url": "https://www.slist.kr/news/articleView.html?idxno=780847"
-    },
-    "discount": {
-     "title": "비엣젯항공, 11월 11일 더블데이 항공권 특가 판매...최대 25% 할인",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Zb2pqMUNJWW03QTVpWjlMN2E1VFNXSTI4TlRFOXdZekZUdGNxTVlOa1F4WmtJVnUxOGJnY0NxX2JGa1NxeWpNNE91V2pnNEtBbjB4MnhaeVNWVnFQdDl3RjNR?oc=5"
-    },
-    "route": {
-     "title": "비엣젯항공, 11월 11일 더블데이 특가 프로모션...한국-베트남 전 노선 적용",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdUw1Uk5odkl1ZklkRVpJLVZTekVQV3RGdjk1WEdXYWRGamdDS0VLUEU2d3JKWldySGZJN1RDa2JPaEJ6dHFYdHQyM3hwVUhIcmlHWXBYSGN6a2U3bmJaV2tXZDlWWmh4UGd6eHBR0gFyQVVfeXFMT0tVUkNUSU1RLWRqN2I5ZlRNZnNVRVVtdGNYWTJHUHp0c0RvZWdNaTlKNmNpRG5RaURPTENEYjlsUU5tM0tpZV9QZEFFeWJ2UVZCeENLeWZPbE9FSnpXRExRdkpDQzVXYThhSGQzaEc2Uk5R?oc=5"
-    }
-   },
-   "from_icn": "unknown",
-   "discount": "최대 25%",
-   "verification": "news",
-   "first_published": "2026-11-10",
-   "last_published": "2026-11-12",
-   "first_seen": "2026-11-10T16:44:38+09:00",
-   "last_seen": "2026-11-16T09:14:16+09:00",
-   "articles": [
-    {
-     "title": "비엣젯항공, 11월 11일 더블데이 특가 프로모션...한국-베트남 전 노선 적용",
-     "outlet": "시선뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXdUw1Uk5odkl1ZklkRVpJLVZTekVQV3RGdjk1WEdXYWRGamdDS0VLUEU2d3JKWldySGZJN1RDa2JPaEJ6dHFYdHQyM3hwVUhIcmlHWXBYSGN6a2U3bmJaV2tXZDlWWmh4UGd6eHBR0gFyQVVfeXFMT0tVUkNUSU1RLWRqN2I5ZlRNZnNVRVVtdGNYWTJHUHp0c0RvZWdNaTlKNmNpRG5RaURPTENEYjlsUU5tM0tpZV9QZEFFeWJ2UVZCeENLeWZPbE9FSnpXRExRdkpDQzVXYThhSGQzaEc2Uk5R?oc=5",
-     "published": "2026-11-12"
-    },
-    {
-     "title": "비엣젯항공, 11월 11일 더블데이 맞아 항공권 특가 판매",
-     "outlet": "경상일보",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NTkZPNGxJM1owR1Y3TTR6WVVJOGZBQ1RaUGE4VWtiVFdta0cwZWFPVGRubUlTRWZQc0MxcGdLVlNxc0d5Z2dwZWZ5c1JfZWQwdFFjbUthR25UODdCQ3BCNUMydUNtbl9Vay1idA?oc=5",
-     "published": "2026-11-12"
-    },
-    {
-     "title": "홍콩익스프레스, 성수동 팝업 개최→비엣젯항공, '더블데이' 맞아 항공권 특가 판매",
-     "outlet": "싱글리스트",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fWE9XVEN3TWE4bllNSEQ4R19KOWlFcXdwNWdBVWxreWd1YzVPMEFBSGgxQWR2TUN5OUdqT25IcFVtWlJTVXJYcjZOdWk5UHdjY3k4UE5LVUFFTkJZMnd3SFlBUFZlQQ?oc=5",
-     "published": "2026-11-12"
-    },
-    {
-     "title": "비엣젯항공, 한국-베트남 전 노선 더블데이 특가 진행",
-     "outlet": "비건뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xNWlHSm1XRHRZQzlad0otZFdnNjd5LTFlemxjdm9qTHpnVTRJdmh3akNpZWxGZUpCZDZuQlVITGlMaU1NY3JmaElyZ0RWUzkxYUtYSG5vblZNejM5ci1sR1J5YkZKdw?oc=5",
-     "published": "2026-11-12"
-    },
-    {
-     "title": "비엣젯항공, 11월 11일 더블데이 항공권 특가 판매...최대 25% 할인",
-     "outlet": "livesnews.com",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Zb2pqMUNJWW03QTVpWjlMN2E1VFNXSTI4TlRFOXdZekZUdGNxTVlOa1F4WmtJVnUxOGJnY0NxX2JGa1NxeWpNNE91V2pnNEtBbjB4MnhaeVNWVnFQdDl3RjNR?oc=5",
-     "published": "2026-11-12"
-    },
-    {
-     "title": "비엣젯항공, 더블데이 맞아 항공권 특가 프로모션 돌입",
-     "outlet": "스페셜타임스",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mWmQ3WjlPTE5lam4xOW5zcjNLdkhrMHRscG9GLThhOGRFSVNUQkxuVVRLQ2F6MmE0cGN4UHBJcE9BT3dHdFU5SnhIUXlZRzBsYkpxSENoeEU2NGhWQVJHSHdCbmJXTFQ5X2NUTWw1TXJPa00?oc=5",
-     "published": "2026-11-11"
-    },
-    {
-     "title": "비엣젯항공, 11.11 '더블데이' 맞아 항공권 특가판매",
-     "outlet": "싱글리스트",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPWDZDeng5dm9SNE5nWjQ4SVV3WGlocnZNTTVHQ1dGdmJyUjBqbExIb3JSMjJpa1oybnk1UWFleWhncXlWcnJzS2JMaXl2ZTltcS1tcHY1cGVwOHZLVVc1dnhxdWE0UQ?oc=5",
-     "published": "2026-11-11"
-    },
-    {
-     "title": "비엣젯항공, ‘11월 11일’ 국내외 특가항공권 프로모션…최대 무료",
-     "outlet": "인사이드비나",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12bVNfVFdXeFVEOGU0TlFsLWVfNlp6SnliUmFmU1lyVzN4Njk4VkpFMDB1Ukt1ZDBlbjJSUVJubmZSNU4yeFJESEJIdS1XVzdza3c1UFNqbHllR2ZOUlZCWk4zTWFjWjE1ZTJKQg?oc=5",
-     "published": "2026-11-10"
     }
    ],
    "status": "stale"
