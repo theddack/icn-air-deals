@@ -7121,6 +7121,73 @@
     "new": "2026-12-10",
     "upcoming_d3": "2026-12-11"
    }
+  },
+  "vietjet-2efb4cd2f9": {
+   "info": {
+    "airline": "vietjet",
+    "name": "더블데이",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [
+     "하노이"
+    ],
+    "last": "2026-12-11",
+    "urls": [
+     "2efb4cd2f9",
+     "90e5cdf15e"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-11"
+   }
+  },
+  "h-tripcom-96a40039e2": {
+   "info": {
+    "airline": "h-tripcom",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-11",
+    "urls": [
+     "96a40039e2"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-11"
+   }
+  },
+  "h-elandpark-f012e2c5ac": {
+   "info": {
+    "airline": "h-elandpark",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-11",
+    "urls": [
+     "f012e2c5ac"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-11"
+   }
+  },
+  "h-other-c27721107a": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-11",
+    "urls": [
+     "c27721107a"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-11"
+   }
   }
  },
  "slots": {
@@ -7153,10 +7220,11 @@
    "evening": "sent"
   },
   "2026-12-11": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-11T09:18:54+09:00",
+ "saved_at": "2026-12-11T18:20:38+09:00",
  "drops_day": "2026-12-11",
  "drops": {
   "MDC": {
