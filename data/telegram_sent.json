@@ -7038,22 +7038,6 @@
     "new": "2026-12-10"
    }
   },
-  "h-sono-11f2d8ad32": {
-   "info": {
-    "airline": "h-sono",
-    "name": "",
-    "sale_start": "2026-12-14",
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-12-10",
-    "urls": [
-     "11f2d8ad32"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-10"
-   }
-  },
   "h-agoda-34a5442586": {
    "info": {
     "airline": "h-agoda",
@@ -7120,13 +7104,26 @@
    "kinds": {
     "new": "2026-12-10"
    }
+  },
+  "h-sono-11f2d8ad32": {
+   "info": {
+    "airline": "h-sono",
+    "name": "",
+    "sale_start": "2026-12-14",
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-10",
+    "urls": [
+     "11f2d8ad32"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-10",
+    "upcoming_d3": "2026-12-11"
+   }
   }
  },
  "slots": {
-  "2026-12-03": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-04": {
    "morning": "sent",
    "evening": "sent"
@@ -7154,10 +7151,13 @@
   "2026-12-10": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-11": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-10T18:19:00+09:00",
- "drops_day": "2026-12-10",
+ "saved_at": "2026-12-11T09:18:54+09:00",
+ "drops_day": "2026-12-11",
  "drops": {
   "MDC": {
    "price": 245000,
