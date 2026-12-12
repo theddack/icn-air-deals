@@ -7189,22 +7189,6 @@
     "new": "2026-12-11"
    }
   },
-  "trinity-f845c89cf9": {
-   "info": {
-    "airline": "trinity",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-20",
-    "dests": [],
-    "last": "2026-12-12",
-    "urls": [
-     "f845c89cf9"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-12"
-   }
-  },
   "vietjet-89bb96610c": {
    "info": {
     "airline": "vietjet",
@@ -7268,6 +7252,25 @@
    "kinds": {
     "new": "2026-12-12"
    }
+  },
+  "trinity-3e40054e99": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-20",
+    "dests": [],
+    "last": "2026-12-12",
+    "urls": [
+     "3e40054e99",
+     "4ce93734e7",
+     "b248655d43",
+     "f845c89cf9"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-12"
+   }
   }
  },
  "slots": {
@@ -7303,7 +7306,7 @@
    "morning": "sent"
   }
  },
- "saved_at": "2026-12-12T09:21:00+09:00",
+ "saved_at": "2026-12-12T13:22:36+09:00",
  "drops_day": "2026-12-12",
  "drops": {
   "MDC": {
