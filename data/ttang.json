@@ -1,6 +1,6 @@
 {
- "fetched_on": "2026-12-12",
- "fetched_at": "2026-12-12T09:20+09:00",
+ "fetched_on": "2026-12-13",
+ "fetched_at": "2026-12-13T00:14+09:00",
  "source": "https://www.ttang.com/ttangair/search/ttang/list.do?arr0=A2ALL&dep0=ICN&orderBy=LOW_COST",
  "items": [
   {
@@ -219,6 +219,17 @@
    "airline_code": "VJ",
    "direct": true,
    "trip": "roundtrip",
+   "depart_from": "2027-01-11",
+   "depart_to": "2027-03-24",
+   "price": 380000
+  },
+  {
+   "destination": "푸꾸옥",
+   "dest_code": "PQC",
+   "airline": "비엣젯항공",
+   "airline_code": "VJ",
+   "direct": true,
+   "trip": "roundtrip",
    "depart_from": "2027-01-17",
    "depart_to": "2027-03-23",
    "price": 380000
@@ -231,17 +242,6 @@
    "direct": true,
    "trip": "roundtrip",
    "depart_from": "2027-01-17",
-   "depart_to": "2027-03-24",
-   "price": 380000
-  },
-  {
-   "destination": "푸꾸옥",
-   "dest_code": "PQC",
-   "airline": "비엣젯항공",
-   "airline_code": "VJ",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-11",
    "depart_to": "2027-03-24",
    "price": 380000
   },
@@ -363,7 +363,7 @@
    "direct": true,
    "trip": "roundtrip",
    "depart_from": "2027-01-03",
-   "depart_to": "2027-03-22",
+   "depart_to": "2027-03-23",
    "price": 393800
   },
   {
@@ -450,7 +450,7 @@
    "airline_code": "TW",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2026-12-30",
+   "depart_from": "2026-12-31",
    "depart_to": "2027-03-22",
    "price": 400900
   },
@@ -472,7 +472,7 @@
    "airline_code": "7C",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-02",
+   "depart_from": "2027-01-01",
    "depart_to": "2027-03-22",
    "price": 403500
   },
@@ -494,7 +494,7 @@
    "airline_code": "LJ",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2026-12-29",
+   "depart_from": "2027-01-04",
    "depart_to": "2027-03-24",
    "price": 406000
   },
@@ -541,28 +541,6 @@
    "depart_from": "2027-01-01",
    "depart_to": "2027-03-22",
    "price": 418400
-  },
-  {
-   "destination": "보라카이(깔리보)",
-   "dest_code": "KLO",
-   "airline": "트리니티항공",
-   "airline_code": "TW",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2026-12-28",
-   "depart_to": "2027-03-22",
-   "price": 419000
-  },
-  {
-   "destination": "푸꾸옥",
-   "dest_code": "PQC",
-   "airline": "진에어",
-   "airline_code": "LJ",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-02",
-   "depart_to": "2027-02-28",
-   "price": 419000
   },
   {
    "destination": "타이중(대만)",
@@ -618,6 +596,17 @@
    "depart_from": "2027-01-04",
    "depart_to": "2027-03-22",
    "price": 427800
+  },
+  {
+   "destination": "보라카이(깔리보)",
+   "dest_code": "KLO",
+   "airline": "트리니티항공",
+   "airline_code": "TW",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2026-12-24",
+   "depart_to": "2027-03-21",
+   "price": 428000
   },
   {
    "destination": "다낭",
@@ -747,7 +736,7 @@
    "airline_code": "TW",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-05",
+   "depart_from": "2027-01-01",
    "depart_to": "2027-03-22",
    "price": 447200
   },
@@ -901,7 +890,7 @@
    "airline_code": "TW",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-03",
+   "depart_from": "2027-01-05",
    "depart_to": "2027-03-24",
    "price": 465500
   },
@@ -1000,7 +989,7 @@
    "airline_code": "TW",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-11",
+   "depart_from": "2027-01-16",
    "depart_to": "2027-03-22",
    "price": 478000
   },
@@ -1022,7 +1011,7 @@
    "airline_code": "LJ",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-02",
+   "depart_from": "2027-01-01",
    "depart_to": "2027-03-22",
    "price": 479100
   },
@@ -1176,8 +1165,8 @@
    "airline_code": "TW",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-03",
-   "depart_to": "2027-01-28",
+   "depart_from": "2027-01-01",
+   "depart_to": "2027-01-31",
    "price": 501600
   },
   {
@@ -1267,6 +1256,17 @@
    "depart_from": "2027-01-01",
    "depart_to": "2027-02-28",
    "price": 515200
+  },
+  {
+   "destination": "푸꾸옥",
+   "dest_code": "PQC",
+   "airline": "진에어",
+   "airline_code": "LJ",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-02-05",
+   "depart_to": "2027-03-22",
+   "price": 515800
   }
  ]
 }
