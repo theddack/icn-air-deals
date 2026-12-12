@@ -7188,13 +7188,89 @@
    "kinds": {
     "new": "2026-12-11"
    }
+  },
+  "trinity-f845c89cf9": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-20",
+    "dests": [],
+    "last": "2026-12-12",
+    "urls": [
+     "f845c89cf9"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-12"
+   }
+  },
+  "vietjet-89bb96610c": {
+   "info": {
+    "airline": "vietjet",
+    "name": "1212더블데이",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-11",
+    "urls": [
+     "89bb96610c"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-12"
+   }
+  },
+  "multi-f3d6c9b8fa": {
+   "info": {
+    "airline": "multi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-12",
+    "urls": [
+     "f3d6c9b8fa"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-12"
+   }
+  },
+  "h-hilton-3f37492ef1": {
+   "info": {
+    "airline": "h-hilton",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-12",
+    "urls": [
+     "3f37492ef1"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-12"
+   }
+  },
+  "h-other-536874d5b0": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-12",
+    "urls": [
+     "536874d5b0"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-12"
+   }
   }
  },
  "slots": {
-  "2026-12-04": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-05": {
    "morning": "sent",
    "evening": "sent"
@@ -7222,10 +7298,13 @@
   "2026-12-11": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-12": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-11T18:20:38+09:00",
- "drops_day": "2026-12-11",
+ "saved_at": "2026-12-12T09:21:00+09:00",
+ "drops_day": "2026-12-12",
  "drops": {
   "MDC": {
    "price": 245000,
@@ -7272,8 +7351,8 @@
    "date": "2026-12-09"
   },
   "KLO": {
-   "price": 428000,
-   "date": "2026-12-09"
+   "price": 419000,
+   "date": "2026-12-12"
   }
  },
  "weekly": "2026-12-06",
