@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:21:01+09:00",
+ "generated_at": "2026-12-12T13:17:28+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,18 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2743,
+  "rss_items": 2745,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1886,
+  "outlet_items": 1821,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 94,
-  "articles": 1087,
-  "new_articles": 0,
+  "articles": 1090,
+  "new_articles": 3,
   "deals": 184
  },
  "deals": [
@@ -2226,7 +2226,7 @@
    "status": "live"
   },
   {
-   "id": "trinity-f845c89cf9",
+   "id": "trinity-3e40054e99",
    "airline_id": "trinity",
    "airline": "트리니티항공",
    "airlines_mentioned": [
@@ -2235,7 +2235,7 @@
    "kind": "domestic",
    "category": "flight",
    "section": "flight",
-   "route": null,
+   "route": "international",
    "route_text": null,
    "scope": null,
    "lang": "ko",
@@ -2264,20 +2264,42 @@
     "travel": {
      "title": "싱글리스트 요약문: 탑승 기간은 일부기간을 제외한 2027년 3월 1일~10월 30일이며 △일본 △동남아 △중화권 △호주 △유럽…",
      "url": "https://www.slist.kr/news/articleView.html?idxno=789217"
+    },
+    "discount": {
+     "title": "트리니티항공, 내년 국제선 항공권 최대 14% 할인…20일까지",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Eb0dZUFc1c3dqT0J3eEE1R1hoU1M2V0F2VFJBc2lMTkQ3TUpSV2c5aG5adVdzVFJzemJDN2lZVXlDYUxnYkVud3c2TEpYckZ5Z3VkMGNOOUtRQQ?oc=5"
     }
    },
    "from_icn": "unknown",
-   "discount": null,
+   "discount": "최대 14%",
    "verification": "news",
    "first_published": "2026-12-12",
    "last_published": "2026-12-12",
    "first_seen": "2026-12-12T09:14:05+09:00",
-   "last_seen": "2026-12-12T09:14:05+09:00",
+   "last_seen": "2026-12-12T13:17:28+09:00",
    "articles": [
     {
      "title": "트리니티항공, 해외노선 얼리버드 프로모션...日부터 미주",
      "outlet": "싱글리스트",
      "url": "https://www.slist.kr/news/articleView.html?idxno=789217",
+     "published": "2026-12-12"
+    },
+    {
+     "title": "트리니티항공, 2027년 춘·하계 국제선 얼리버드 운항 일정 및 예약 프로모션 운영",
+     "outlet": "디스커버리뉴스(DISCOVERYNEWS)",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xZHFCenMxNlhmeFFfNWNFSVRHVklid0FJNmd6M2diMlF3ZWlGRzZxd2NWV1h6S0l3QzlWTDN2cVRPclVOT3lmZlJKSEVwejZodzdwSWJlM2JmQ3laMXd5aGN4MkZPY2ltTG5MZlBGNDRPUQ?oc=5",
+     "published": "2026-12-12"
+    },
+    {
+     "title": "트리니티항공, 국제선 얼리버드 프로모션 실시…할인코드·쿠폰 등 혜택",
+     "outlet": "더팩트",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxZ3FJS0R4WF9uSGRrSGM5YjFHeTlpR1hfVjdFWmk3T2plb1cxd1J0TnJlMGsySnRZNnk4ekVudWw5ZDk0YlF3Z2U4TnZUZFpIMkFkUnZ3cThmQdIBVEFVX3lxTFBpY296M1IyNHR3dWNlWjFVajlsWGdGRzVtTWpFdDExMjRWeXh5ODZjU200cnZ0YUdYN0tOMldNMnlRWk1peGdrWFVTdXFhVDJVRE16Uw?oc=5",
+     "published": "2026-12-12"
+    },
+    {
+     "title": "트리니티항공, 내년 국제선 항공권 최대 14% 할인…20일까지",
+     "outlet": "경북매일",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Eb0dZUFc1c3dqT0J3eEE1R1hoU1M2V0F2VFJBc2lMTkQ3TUpSV2c5aG5adVdzVFJzemJDN2lZVXlDYUxnYkVud3c2TEpYckZ5Z3VkMGNOOUtRQQ?oc=5",
      "published": "2026-12-12"
     }
    ],
