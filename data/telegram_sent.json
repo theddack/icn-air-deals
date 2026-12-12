@@ -16,21 +16,6 @@
     "new": "2026-10-26"
    }
   },
-  "h-accor-21056eba91": {
-   "info": {
-    "airline": "h-accor",
-    "name": "",
-    "sale_start": "2026-10-16",
-    "sale_end": "2026-12-13",
-    "dests": [],
-    "urls": [
-     "21056eba91"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-26"
-   }
-  },
   "aerok-76374c6ec0": {
    "info": {
     "airline": "aerok",
@@ -2394,24 +2379,6 @@
     "new": "2026-11-11"
    }
   },
-  "h-yeogi-278f9cee2a": {
-   "info": {
-    "airline": "h-yeogi",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-13",
-    "dests": [],
-    "last": "2026-11-11",
-    "urls": [
-     "278f9cee2a",
-     "2d7fc6029b",
-     "a5b847b782"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-11"
-   }
-  },
   "h-other-4fa58ef802": {
    "info": {
     "airline": "h-other",
@@ -4363,26 +4330,6 @@
     "new": "2026-11-23"
    }
   },
-  "trinity-178b034e55": {
-   "info": {
-    "airline": "trinity",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-13",
-    "dests": [
-     "방콕",
-     "치앙마이"
-    ],
-    "last": "2026-11-17",
-    "urls": [
-     "178b034e55",
-     "a97487e202"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-17"
-   }
-  },
   "h-hanatour-037de37291": {
    "info": {
     "airline": "h-hanatour",
@@ -5851,30 +5798,6 @@
     "new": "2026-12-01"
    }
   },
-  "jinair-5cfcf047c3": {
-   "info": {
-    "airline": "jinair",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-13",
-    "dests": [
-     "여수",
-     "제주"
-    ],
-    "last": "2026-12-01",
-    "urls": [
-     "305c8f5038",
-     "392f3ab5e9",
-     "5cfcf047c3",
-     "7dbd09291e",
-     "8bc4d321eb",
-     "cf2ece28b6"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-01"
-   }
-  },
   "h-other-2ba9726f20": {
    "info": {
     "airline": "h-other",
@@ -6573,53 +6496,6 @@
     "new": "2026-11-18"
    }
   },
-  "trinity-3cddd0fddf": {
-   "info": {
-    "airline": "trinity",
-    "name": "항공권할인제공",
-    "sale_start": null,
-    "sale_end": "2026-12-13",
-    "dests": [
-     "나고야"
-    ],
-    "last": "2026-12-06",
-    "urls": [
-     "02c17d6a59",
-     "0b64a7e743",
-     "0d8e08417b",
-     "17b66ef804",
-     "1ec17d156e",
-     "2a8b18aecd",
-     "305354b3d9",
-     "31b9a67240",
-     "364e92f03f",
-     "369548a2b0",
-     "3cddd0fddf",
-     "3e7103588d",
-     "437afbf648",
-     "44da0fed79",
-     "4769b3f944",
-     "4799a156ae",
-     "5901eb05ca",
-     "5be800683f",
-     "5dcad160b7",
-     "734c5d242c",
-     "88e7d5f05c",
-     "89dc751d69",
-     "8ea9a11c1e",
-     "8fc6269b3a",
-     "97cf966dd0",
-     "9c69cf2d26",
-     "b8d133f174",
-     "cce1089fd2",
-     "e281dceefc",
-     "e60c2af910"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-18"
-   }
-  },
   "h-accor-db61177ccc": {
    "info": {
     "airline": "h-accor",
@@ -6738,23 +6614,6 @@
    },
    "kinds": {
     "new": "2026-12-08"
-   }
-  },
-  "h-marriott-0e4038936d": {
-   "info": {
-    "airline": "h-marriott",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-20",
-    "urls": [
-     "0e4038936d",
-     "dea109af50"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-25"
    }
   },
   "scoot-b8d577d7cf": {
@@ -7253,6 +7112,174 @@
     "new": "2026-12-12"
    }
   },
+  "trinity-b248655d43": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-12",
+    "urls": [
+     "4ce93734e7",
+     "aeb3fb7fb3",
+     "b248655d43"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-12"
+   }
+  },
+  "h-marriott-ddef2184b6": {
+   "info": {
+    "airline": "h-marriott",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-11-20",
+    "urls": [
+     "0e4038936d",
+     "ddef2184b6",
+     "dea109af50"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-25"
+   }
+  },
+  "h-accor-21056eba91": {
+   "info": {
+    "airline": "h-accor",
+    "name": "",
+    "sale_start": "2026-10-16",
+    "sale_end": "2026-12-13",
+    "dests": [],
+    "last": "2026-09-22",
+    "urls": [
+     "21056eba91"
+    ]
+   },
+   "kinds": {
+    "new": "2026-10-26",
+    "closing_tomorrow": "2026-12-12"
+   }
+  },
+  "h-yeogi-278f9cee2a": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-13",
+    "dests": [],
+    "last": "2026-11-11",
+    "urls": [
+     "278f9cee2a",
+     "2d7fc6029b",
+     "a5b847b782",
+     "c59f61be47",
+     "c6529329c3"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-11",
+    "closing_tomorrow": "2026-12-12"
+   }
+  },
+  "trinity-178b034e55": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-13",
+    "dests": [
+     "방콕",
+     "치앙마이"
+    ],
+    "last": "2026-11-17",
+    "urls": [
+     "178b034e55",
+     "a97487e202"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-17",
+    "closing_tomorrow": "2026-12-12"
+   }
+  },
+  "jinair-5cfcf047c3": {
+   "info": {
+    "airline": "jinair",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-13",
+    "dests": [
+     "여수",
+     "제주"
+    ],
+    "last": "2026-12-01",
+    "urls": [
+     "305c8f5038",
+     "392f3ab5e9",
+     "5cfcf047c3",
+     "7dbd09291e",
+     "8bc4d321eb",
+     "cf2ece28b6"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-01",
+    "closing_tomorrow": "2026-12-12"
+   }
+  },
+  "trinity-3cddd0fddf": {
+   "info": {
+    "airline": "trinity",
+    "name": "항공권할인제공",
+    "sale_start": null,
+    "sale_end": "2026-12-13",
+    "dests": [
+     "나고야"
+    ],
+    "last": "2026-12-09",
+    "urls": [
+     "02c17d6a59",
+     "0b64a7e743",
+     "0d8e08417b",
+     "17b66ef804",
+     "1ec17d156e",
+     "2a8b18aecd",
+     "305354b3d9",
+     "31b9a67240",
+     "364e92f03f",
+     "369548a2b0",
+     "3cddd0fddf",
+     "3e7103588d",
+     "437afbf648",
+     "44da0fed79",
+     "4769b3f944",
+     "4799a156ae",
+     "5901eb05ca",
+     "5be800683f",
+     "5dcad160b7",
+     "734c5d242c",
+     "88e7d5f05c",
+     "89dc751d69",
+     "8ea9a11c1e",
+     "8fc6269b3a",
+     "97cf966dd0",
+     "9c69cf2d26",
+     "b8d133f174",
+     "cce1089fd2",
+     "e281dceefc",
+     "e2841f9ec8"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-18",
+    "closing_tomorrow": "2026-12-12"
+   }
+  },
   "trinity-3e40054e99": {
    "info": {
     "airline": "trinity",
@@ -7263,8 +7290,6 @@
     "last": "2026-12-12",
     "urls": [
      "3e40054e99",
-     "4ce93734e7",
-     "b248655d43",
      "f845c89cf9"
     ]
    },
@@ -7303,10 +7328,11 @@
    "evening": "sent"
   },
   "2026-12-12": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-12T13:22:36+09:00",
+ "saved_at": "2026-12-12T18:16:55+09:00",
  "drops_day": "2026-12-12",
  "drops": {
   "MDC": {
