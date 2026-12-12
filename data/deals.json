@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:47:25+09:00",
+ "generated_at": "2026-12-12T09:14:05+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -14,15 +14,15 @@
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1878,
-  "outlet_new_articles": 0,
+  "outlet_items": 1890,
+  "outlet_new_articles": 1,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
-  "articles_with_summary": 93,
-  "articles": 1083,
-  "new_articles": 0,
-  "deals": 180
+  "articles_with_summary": 94,
+  "articles": 1087,
+  "new_articles": 4,
+  "deals": 184
  },
  "deals": [
   {
@@ -2221,6 +2221,64 @@
      "outlet": "브릿지경제",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXeTMzT2RGd1JwdEF0aEMySDBsYnJycC1STXU5NUNuV3ZEQ3ZQaUNFeU9UTWVaaUZ2ZEVCenhyeUxkQmZGdk1VeG02NmJ2TFlvN2pESnBBVHA3dw?oc=5",
      "published": "2026-12-07"
+    }
+   ],
+   "status": "live"
+  },
+  {
+   "id": "trinity-f845c89cf9",
+   "airline_id": "trinity",
+   "airline": "트리니티항공",
+   "airlines_mentioned": [
+    "트리니티항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.twayair.com/",
+   "iata": [
+    "TW"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "트리니티항공, 해외노선 얼리버드 프로모션...日부터 미주",
+   "sale_start": null,
+   "sale_end": "2026-12-20",
+   "travel_start": "2027-03-01",
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "싱글리스트 요약문: …지 및 모바일 앱(웹)을 통해 해외 노선을 대상으로 ‘국제선 얼리버드 프로모션’을 오는 20일까지 진행한다.…",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=789217"
+    },
+    "travel": {
+     "title": "싱글리스트 요약문: 탑승 기간은 일부기간을 제외한 2027년 3월 1일~10월 30일이며 △일본 △동남아 △중화권 △호주 △유럽…",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=789217"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-12",
+   "last_published": "2026-12-12",
+   "first_seen": "2026-12-12T09:14:05+09:00",
+   "last_seen": "2026-12-12T09:14:05+09:00",
+   "articles": [
+    {
+     "title": "트리니티항공, 해외노선 얼리버드 프로모션...日부터 미주",
+     "outlet": "싱글리스트",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=789217",
+     "published": "2026-12-12"
     }
    ],
    "status": "live"
@@ -6919,6 +6977,158 @@
      "outlet": "Mashable",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ta0xOb0E5OG5tQjNkQVBEZ1Q3OTZBRVdMZTJSYldJR1ZuamtmN1E4eURoZzBLTmRzMmQteTRuWFhwNFEyeDcxWVVjNk03UGRZMFFtbkZsQ0p3SEU0MHhTV0lndmQ5cjRScWZydTh3Z3lSaEU?oc=5",
      "published": "2026-12-11"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "multi-f3d6c9b8fa",
+   "airline_id": "multi",
+   "airline": "여러 브랜드",
+   "airlines_mentioned": [
+    "메리어트",
+    "힐튼"
+   ],
+   "kind": "mixed",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Last chance to get 50% off premium bedding trusted by Marriott and Hilton hotels",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Last chance to get 50% off premium bedding trusted by Marriott and Hilton hotels",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV2NTZ2IyU2V1elNvSFJkTGQ4akhMM1lMLWg4dHlyamNlZEFhNFlrZ3UtR0xORDJBalZwX0xOS0NaeUdHSU9MY2FuaWpZQ3paaWpuTlBwakJjdHVtUXRTcXpPbWZhb0RmZTJmY2xTQkJyb1lqOHp3XzlrMUF2Y3kwbWtEa0FZdnRLc2FVWXJpTVh1bThZM0JEdndPWWJvdw?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "50% 할인",
+   "verification": "news",
+   "first_published": "2026-12-12",
+   "last_published": "2026-12-12",
+   "first_seen": "2026-12-12T09:14:05+09:00",
+   "last_seen": "2026-12-12T09:14:05+09:00",
+   "articles": [
+    {
+     "title": "Last chance to get 50% off premium bedding trusted by Marriott and Hilton hotels",
+     "outlet": "Manchester Evening News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV2NTZ2IyU2V1elNvSFJkTGQ4akhMM1lMLWg4dHlyamNlZEFhNFlrZ3UtR0xORDJBalZwX0xOS0NaeUdHSU9MY2FuaWpZQ3paaWpuTlBwakJjdHVtUXRTcXpPbWZhb0RmZTJmY2xTQkJyb1lqOHp3XzlrMUF2Y3kwbWtEa0FZdnRLc2FVWXJpTVh1bThZM0JEdndPWWJvdw?oc=5",
+     "published": "2026-12-12"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-hilton-3f37492ef1",
+   "airline_id": "h-hilton",
+   "airline": "힐튼",
+   "airlines_mentioned": [
+    "힐튼"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "This budget-friendly Hilton hotel has free breakfast and a way to save 17%",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "This budget-friendly Hilton hotel has free breakfast and a way to save 17%",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzRzhmQVBwNTRoOVY3TzhMUV9fYlJtRkNWTThkTWh0S0Z6MjFweFV2ZVQtaDhzbDI2WWI0bzlmXzJEVGM4RUpPalc0UGFQQm03UlpPbUhydmtPd056RlhJMWd2Nks1Q2VTWHRXZ1ppVnRxQmVyVW1HNVJn?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "17% 할인",
+   "verification": "news",
+   "first_published": "2026-12-12",
+   "last_published": "2026-12-12",
+   "first_seen": "2026-12-12T09:14:05+09:00",
+   "last_seen": "2026-12-12T09:14:05+09:00",
+   "articles": [
+    {
+     "title": "This budget-friendly Hilton hotel has free breakfast and a way to save 17%",
+     "outlet": "USA TODAY 10BEST",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzRzhmQVBwNTRoOVY3TzhMUV9fYlJtRkNWTThkTWh0S0Z6MjFweFV2ZVQtaDhzbDI2WWI0bzlmXzJEVGM4RUpPalc0UGFQQm03UlpPbUhydmtPd056RlhJMWd2Nks1Q2VTWHRXZ1ppVnRxQmVyVW1HNVJn?oc=5",
+     "published": "2026-12-12"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-536874d5b0",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Surprise Universal Theme Park Ticket & Hotel Flash Sale Provides Discounts for Limited Time",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-12",
+   "last_published": "2026-12-12",
+   "first_seen": "2026-12-12T09:14:05+09:00",
+   "last_seen": "2026-12-12T09:14:05+09:00",
+   "articles": [
+    {
+     "title": "Surprise Universal Theme Park Ticket & Hotel Flash Sale Provides Discounts for Limited Time",
+     "outlet": "Mickey Visit",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NWnZfTHVlWU9TLVN1aHpXYzJMa0RNYWNhTm1RSTNCbHUwUkZKQ1NjWFl3dmgxczYwaXNLcWpvYlR1dzZKZ0c4XzZna3dJR21Ndl9JYWs0aDNEMjh4NExzZWp5TEJEMFNNWkhCRVI5TmIzSDhMS21j?oc=5",
+     "published": "2026-12-12"
     }
    ],
    "status": "undated"
