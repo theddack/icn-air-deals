@@ -7148,6 +7148,23 @@
     "new": "2026-11-25"
    }
   },
+  "trinity-3e40054e99": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-20",
+    "dests": [],
+    "last": "2026-12-12",
+    "urls": [
+     "3e40054e99",
+     "f845c89cf9"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-12"
+   }
+  },
   "h-accor-21056eba91": {
    "info": {
     "airline": "h-accor",
@@ -7162,7 +7179,8 @@
    },
    "kinds": {
     "new": "2026-10-26",
-    "closing_tomorrow": "2026-12-12"
+    "closing_tomorrow": "2026-12-12",
+    "closing_today": "2026-12-13"
    }
   },
   "h-yeogi-278f9cee2a": {
@@ -7183,7 +7201,8 @@
    },
    "kinds": {
     "new": "2026-11-11",
-    "closing_tomorrow": "2026-12-12"
+    "closing_tomorrow": "2026-12-12",
+    "closing_today": "2026-12-13"
    }
   },
   "trinity-178b034e55": {
@@ -7204,7 +7223,8 @@
    },
    "kinds": {
     "new": "2026-11-17",
-    "closing_tomorrow": "2026-12-12"
+    "closing_tomorrow": "2026-12-12",
+    "closing_today": "2026-12-13"
    }
   },
   "jinair-5cfcf047c3": {
@@ -7229,7 +7249,8 @@
    },
    "kinds": {
     "new": "2026-12-01",
-    "closing_tomorrow": "2026-12-12"
+    "closing_tomorrow": "2026-12-12",
+    "closing_today": "2026-12-13"
    }
   },
   "trinity-3cddd0fddf": {
@@ -7241,7 +7262,7 @@
     "dests": [
      "나고야"
     ],
-    "last": "2026-12-09",
+    "last": "2026-12-12",
     "urls": [
      "02c17d6a59",
      "0b64a7e743",
@@ -7259,6 +7280,7 @@
      "44da0fed79",
      "4769b3f944",
      "4799a156ae",
+     "503fc98ef4",
      "5901eb05ca",
      "5be800683f",
      "5dcad160b7",
@@ -7271,38 +7293,17 @@
      "9c69cf2d26",
      "b8d133f174",
      "cce1089fd2",
-     "e281dceefc",
-     "e2841f9ec8"
+     "e281dceefc"
     ]
    },
    "kinds": {
     "new": "2026-11-18",
-    "closing_tomorrow": "2026-12-12"
-   }
-  },
-  "trinity-3e40054e99": {
-   "info": {
-    "airline": "trinity",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-20",
-    "dests": [],
-    "last": "2026-12-12",
-    "urls": [
-     "3e40054e99",
-     "f845c89cf9"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-12"
+    "closing_tomorrow": "2026-12-12",
+    "closing_today": "2026-12-13"
    }
   }
  },
  "slots": {
-  "2026-12-05": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-06": {
    "morning": "sent",
    "evening": "empty"
@@ -7330,10 +7331,13 @@
   "2026-12-12": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-13": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-12T18:16:55+09:00",
- "drops_day": "2026-12-12",
+ "saved_at": "2026-12-13T09:20:58+09:00",
+ "drops_day": "2026-12-13",
  "drops": {
   "MDC": {
    "price": 245000,
