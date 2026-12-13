@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T18:16:48+09:00",
+ "generated_at": "2026-12-13T22:17:34+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,18 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2683,
+  "rss_items": 2691,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1672,
+  "outlet_items": 1645,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 12,
   "mail_new_articles": 0,
   "articles_with_summary": 91,
-  "articles": 1074,
-  "new_articles": 0,
+  "articles": 1075,
+  "new_articles": 1,
   "deals": 179
  },
  "deals": [
@@ -138,7 +138,7 @@
    "status": "upcoming"
   },
   {
-   "id": "trinity-aeb3fb7fb3",
+   "id": "trinity-55802954bc",
    "airline_id": "trinity",
    "airline": "트리니티항공",
    "airlines_mentioned": [
@@ -158,7 +158,7 @@
     "TW"
    ],
    "agencies": [],
-   "event_name": null,
+   "event_name": "해외 노선 얼리버드 프로모션",
    "headline": "트리니티항공, 내년 3~10월 탑승 국제선 항공권 할인 프로모션",
    "sale_start": "2027-03-01",
    "sale_end": null,
@@ -188,7 +188,7 @@
    "first_published": "2026-12-12",
    "last_published": "2026-12-13",
    "first_seen": "2026-12-12T18:11:51+09:00",
-   "last_seen": "2026-12-13T13:17:30+09:00",
+   "last_seen": "2026-12-13T22:17:34+09:00",
    "articles": [
     {
      "title": "트리니티항공, 내년 3~10월 탑승 국제선 항공권 할인 프로모션",
@@ -206,6 +206,12 @@
      "title": "트리니티항공, 2027년 국제선 얼리버드… 다낭 14% 할인·최대 4만원 쿠폰",
      "outlet": "여행레저신문",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbXFzanRlZzZNYTFuYUtfUmNSZkdneGEtMFNEZkMtNXVuejJ4ZGZWY3RIWXRQRjlqaHpDS1RjRVc1OFhGZDNLY3ptTkhEQ1k3NlFOYTluc0FhWXpYeDVlTjdYN21keW1Wa0dXSlREcXBOT0RPbFUtRlBXQzUzUnY4TTEwYURxd19aemc?oc=5",
+     "published": "2026-12-12"
+    },
+    {
+     "title": "트리니티항공 '해외 노선 얼리버드 프로모션' 실시",
+     "outlet": "마일드경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZEFUdGNKRjl0ZngxeTJtdlhqaGlDV1pIYnNrckVub3U5cmJIUFo2SVdxN0duUGY1aXd2dWY3eV9TcEk3a2ZDNTJRZjRyM2hDTk5uN1ZwVWgyVlB5QU1kRUJ4QmF2V0t2TFdv?oc=5",
      "published": "2026-12-12"
     }
    ],
