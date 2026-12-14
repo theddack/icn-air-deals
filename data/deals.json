@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:21:12+09:00",
+ "generated_at": "2026-12-14T13:18:00+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,20 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2676,
+  "rss_items": 2687,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 1743,
+  "outlet_failed": 1,
+  "outlet_failed_feeds": [
+   "문화체육관광부: URLError"
+  ],
+  "outlet_items": 1970,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 12,
   "mail_new_articles": 0,
   "articles_with_summary": 90,
-  "articles": 1065,
-  "new_articles": 1,
+  "articles": 1071,
+  "new_articles": 6,
   "deals": 170
  },
  "deals": [
@@ -6419,7 +6421,7 @@
    "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "레스케이프, 연말 고객 감사 프로모션…객실 최대 15% 할인",
+   "headline": "객실 최대 15%·북경오리 20% 할인…명동 레스케이프 연말 혜택",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -6430,8 +6432,8 @@
    "conflicts": [],
    "evidence": {
     "discount": {
-     "title": "레스케이프, 연말 고객 감사 프로모션…객실 최대 15% 할인",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DOWN5ZzdjS0Q2bW5PSkNPSkRiSmE3VnptZ3oyVG9HQmhzdnpRS2hQNzBNeTdhYldSNnJEQ3VSckJEbzRSb2lOREhYQWlfclVUR3BxelpLeldMQVpod0FF?oc=5"
+     "title": "객실 최대 15%·북경오리 20% 할인…명동 레스케이프 연말 혜택",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zVzB6ZElFQTBad2JSM25NTGdOQ2hNR1h3WnE5a25ZeGtickxzTEZLZjRuZjZYMHBPTmx5dUJrTnRYSzREMUU0RHlFMF9XLXlWVDRBbDhsY1c1LW8wZzdvUXlsS3BRV0gxZUNxYw?oc=5"
     }
    },
    "from_icn": null,
@@ -6440,8 +6442,14 @@
    "first_published": "2026-12-14",
    "last_published": "2026-12-14",
    "first_seen": "2026-12-14T09:14:07+09:00",
-   "last_seen": "2026-12-14T09:14:07+09:00",
+   "last_seen": "2026-12-14T13:18:00+09:00",
    "articles": [
+    {
+     "title": "객실 최대 15%·북경오리 20% 할인…명동 레스케이프 연말 혜택",
+     "outlet": "뉴스탭",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zVzB6ZElFQTBad2JSM25NTGdOQ2hNR1h3WnE5a25ZeGtickxzTEZLZjRuZjZYMHBPTmx5dUJrTnRYSzREMUU0RHlFMF9XLXlWVDRBbDhsY1c1LW8wZzdvUXlsS3BRV0gxZUNxYw?oc=5",
+     "published": "2026-12-14"
+    },
     {
      "title": "레스케이프, 연말 고객 감사 프로모션…객실 최대 15% 할인",
      "outlet": "뉴스1",
@@ -6452,7 +6460,7 @@
    "status": "undated"
   },
   {
-   "id": "h-yeogi-83f3f7ba27",
+   "id": "h-yeogi-a11cb33b5f",
    "airline_id": "h-yeogi",
    "airline": "여기어때",
    "airlines_mentioned": [
@@ -6471,7 +6479,7 @@
    "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "여기어때 일본 돗토리 여행 할인…최대 22만원 쿠폰팩 제공",
+   "headline": "여기어때, 일본 소도시 여행 공략…돗토리현 숙박·항공 할인",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -6491,12 +6499,36 @@
    "first_published": "2026-12-14",
    "last_published": "2026-12-14",
    "first_seen": "2026-12-14T09:14:07+09:00",
-   "last_seen": "2026-12-14T09:14:07+09:00",
+   "last_seen": "2026-12-14T13:18:00+09:00",
    "articles": [
+    {
+     "title": "여기어때, 일본 소도시 여행 공략…돗토리현 숙박·항공 할인",
+     "outlet": "m.thepowernews.co.kr",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jQW9ZaVpCY3duZWt6VGxUSDZxM01sWmo5LUtlU0ZTZjRmeW85cFlRbmNDZEVYWXBnTXFuT0tETjNfVnhmeW9oOXpXZXRydkJIa2V2alc5eDE3dXBMUWNiejJhOHpVUEtVREEzNXY2dWtYWktlVnB1MUt6WW5lUQ?oc=5",
+     "published": "2026-12-14"
+    },
+    {
+     "title": "일본 소도시 여행 '찜'…여기어때, 돗토리 할인 혜택 가득",
+     "outlet": "신아일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OcUZFREVEVGhCTDFpV1JtcmVla2JpVHZDb3h3MlotUkx5MlJMLUxuM25oOE9pOEtYMzNtQjlQWnJwRlZvY2xTczNNdGRpTUplSmZzc09JdXNaNFBoaWVFd29nMHlXYmFtZDlnOFRUcko?oc=5",
+     "published": "2026-12-14"
+    },
+    {
+     "title": "일본 소도시 갈 땐 여기어때…돗토리현 항공·숙소 모두 할인",
+     "outlet": "오늘경제",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaMXhwMVRjWmZnWHh5a3kxM1NOamJJMVNhM0ZBMnMwNUhxWE1oOHdoaF9MRGVBbjZnTlpCQUFyMjVxSk9wM2FyMFh4YWpoc2VMaFN5Qm4wWlNaUG5rZ29mNEk1ZHVPeDZmekZlQTJlMUthWFU?oc=5",
+     "published": "2026-12-14"
+    },
     {
      "title": "여기어때 일본 돗토리 여행 할인…최대 22만원 쿠폰팩 제공",
      "outlet": "파이낸셜투데이",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tYmg1SXJEWm5TcVEyck40ZnBybVRoLVpDRXN1T0FNQzJQN2NsSXlaNHRmdEozcms0dHBxZ2gtSS1vMTJkanlYcEwwVTZEcm1SRi1DWElWQjJNY0YyZnR1RnAyWEpCc1c5OVHSAW5BVV95cUxNb3N3TXV6dzJaS3doYXlrVlAwZ0tldUVtNmNTcGZSMUtidkVXbzQ3d2pCMXJwU2FVaFNjOWVBY3dpcUNEYXRNNGdZZ2RYQzBlbGs5NmkzU1VLNXhuUko1SFBVWUcyV0FZUmFSNklvZw?oc=5",
+     "published": "2026-12-14"
+    },
+    {
+     "title": "여기어때, 일본 돗토리현 여행객에 최대 22만원 쿠폰팩 지급",
+     "outlet": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9XNjJUanU4Y0tzbnNPMnVsbXV3aE1UaEl4TlotbVFyeUhWTld6ci1ydzM3ckNXbzJrZm8yUjhaa2FGUQ?oc=5",
      "published": "2026-12-14"
     }
    ],
@@ -11277,7 +11309,7 @@
    ],
    "agencies": [],
    "event_name": "항공권 할인 제공",
-   "headline": "트리니티항공, 내년 해외여행 수요 선점 나선다…국제선 프로모션 진행",
+   "headline": "SK이노 E&S, 전남해상풍력 금융 협력... 트리니티항공 국제선 할인 외 [시경Today-에너지·항공·정유]",
    "sale_start": null,
    "sale_end": "2026-12-13",
    "travel_start": null,
@@ -11313,10 +11345,16 @@
    "discount": "최대 12%",
    "verification": "news",
    "first_published": "2026-11-18",
-   "last_published": "2026-12-12",
+   "last_published": "2026-12-14",
    "first_seen": "2026-11-18T13:18:19+09:00",
-   "last_seen": "2026-12-13T09:14:06+09:00",
+   "last_seen": "2026-12-14T13:18:00+09:00",
    "articles": [
+    {
+     "title": "SK이노 E&S, 전남해상풍력 금융 협력... 트리니티항공 국제선 할인 외 [시경Today-에너지·항공·정유]",
+     "outlet": "시장경제신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FWEc2M09GZGN4endzVkpBY2d0SXRTbzM1WWdDdXRJX1NCakZsWDRaN0ZtSEVyT0N2dnk4b2cya09GTW5FclFGQWdlRnlBZXF0eE04N0JOVEgyS2lkRDFzUmNjcW1vQ2FJOFpZMmF4WFY?oc=5",
+     "published": "2026-12-14"
+    },
     {
      "title": "트리니티항공, 내년 해외여행 수요 선점 나선다…국제선 프로모션 진행",
      "outlet": "메가경제",
