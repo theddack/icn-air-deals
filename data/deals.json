@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:25:51+09:00",
+ "generated_at": "2026-12-14T18:11:45+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2689,
+  "rss_items": 2711,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1977,
+  "outlet_items": 2011,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 12,
   "mail_new_articles": 0,
   "articles_with_summary": 90,
-  "articles": 1071,
-  "new_articles": 0,
-  "deals": 170
+  "articles": 1073,
+  "new_articles": 2,
+  "deals": 171
  },
  "deals": [
   {
@@ -6400,6 +6400,54 @@
    "status": "undated"
   },
   {
+   "id": "multi-77765b0944",
+   "airline_id": "multi",
+   "airline": "여러 항공사",
+   "airlines_mentioned": [
+    "제주항공",
+    "파라타항공"
+   ],
+   "kind": "mixed",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "[항공 라운지] 제주항공∙파라타∙섬에어…여객 기록 앞당기고 마일리지 구체화, 연말 경남 여행엔 특가",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-14",
+   "last_published": "2026-12-14",
+   "first_seen": "2026-12-14T18:11:45+09:00",
+   "last_seen": "2026-12-14T18:11:45+09:00",
+   "articles": [
+    {
+     "title": "[항공 라운지] 제주항공∙파라타∙섬에어…여객 기록 앞당기고 마일리지 구체화, 연말 경남 여행엔 특가",
+     "outlet": "한국면세뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmek5temNRelBGdl9nVmFLcGJDNTZEbGlZend5VFdpNUlHMDNTVV94aEUxWjg2cnRlWG42M2x5cS1ZazdoQkNKQ2xlYjZoY3JGdXQ1QzVJSEcyRVJfa2tJay1DSGFqSnhmU1E?oc=5",
+     "published": "2026-12-14"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-josun-0f1fe43e61",
    "airline_id": "h-josun",
    "airline": "조선호텔앤리조트",
@@ -6477,7 +6525,7 @@
    "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "여기어때, 일본 소도시 여행 공략…돗토리현 숙박·항공 할인",
+   "headline": "여기어때, 일본 돗토리현 숙박 최대 22만원 쿠폰팩…항공권 2만원 할인",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -6497,8 +6545,14 @@
    "first_published": "2026-12-14",
    "last_published": "2026-12-14",
    "first_seen": "2026-12-14T09:14:07+09:00",
-   "last_seen": "2026-12-14T13:18:00+09:00",
+   "last_seen": "2026-12-14T18:11:45+09:00",
    "articles": [
+    {
+     "title": "여기어때, 일본 돗토리현 숙박 최대 22만원 쿠폰팩…항공권 2만원 할인",
+     "outlet": "여행레저신문",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFJ3dG5CNHRYSm1KWWJfNDNXQmxSSHc4aDlKcVdBMnJ4dGVVbl9PZmJxQzM2X3VEcmhrRXZROU12NGRza3dJN0VkemE1MGF5cDc5UVMxLW0yTUFpaHlxX1FDdl9OVUN3UnI1SlpXcUdoWUtKWmJNS3RCcVRBaE1XZ1hUWUVUYTBl?oc=5",
+     "published": "2026-12-14"
+    },
     {
      "title": "여기어때, 일본 소도시 여행 공략…돗토리현 숙박·항공 할인",
      "outlet": "m.thepowernews.co.kr",
