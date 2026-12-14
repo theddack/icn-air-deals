@@ -7251,41 +7251,6 @@
     "closing_today": "2026-12-13"
    }
   },
-  "h-agoda-8ad8df9136": {
-   "info": {
-    "airline": "h-agoda",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-14",
-    "dests": [],
-    "last": "2026-12-09",
-    "urls": [
-     "8ad8df9136"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-10",
-    "closing_tomorrow": "2026-12-13"
-   }
-  },
-  "h-sono-11f2d8ad32": {
-   "info": {
-    "airline": "h-sono",
-    "name": "",
-    "sale_start": "2026-12-14",
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-12-10",
-    "urls": [
-     "11f2d8ad32"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-10",
-    "upcoming_d3": "2026-12-11",
-    "upcoming_d1": "2026-12-13"
-   }
-  },
   "trinity-55802954bc": {
    "info": {
     "airline": "trinity",
@@ -7304,13 +7269,94 @@
    "kinds": {
     "new": "2026-12-12"
    }
+  },
+  "h-sono-11f2d8ad32": {
+   "info": {
+    "airline": "h-sono",
+    "name": "",
+    "sale_start": "2026-12-14",
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-10",
+    "urls": [
+     "11f2d8ad32"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-10",
+    "upcoming_d3": "2026-12-11",
+    "upcoming_d1": "2026-12-13",
+    "start_today": "2026-12-14"
+   }
+  },
+  "h-agoda-8ad8df9136": {
+   "info": {
+    "airline": "h-agoda",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-14",
+    "dests": [],
+    "last": "2026-12-09",
+    "urls": [
+     "8ad8df9136"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-10",
+    "closing_tomorrow": "2026-12-13",
+    "closing_today": "2026-12-14"
+   }
+  },
+  "jejuair-3fcaffb02f": {
+   "info": {
+    "airline": "jejuair",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-15",
+    "dests": [],
+    "last": "2026-12-14",
+    "urls": [
+     "3fcaffb02f"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-14"
+   }
+  },
+  "h-josun-0f1fe43e61": {
+   "info": {
+    "airline": "h-josun",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-14",
+    "urls": [
+     "0f1fe43e61"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-14"
+   }
+  },
+  "h-yeogi-83f3f7ba27": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-14",
+    "urls": [
+     "83f3f7ba27"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-14"
+   }
   }
  },
  "slots": {
-  "2026-12-06": {
-   "morning": "sent",
-   "evening": "empty"
-  },
   "2026-12-07": {
    "morning": "empty",
    "evening": "sent"
@@ -7338,10 +7384,13 @@
   "2026-12-13": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-14": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-13T22:24:24+09:00",
- "drops_day": "2026-12-13",
+ "saved_at": "2026-12-14T09:21:13+09:00",
+ "drops_day": "2026-12-14",
  "drops": {
   "MDC": {
    "price": 245000,
@@ -7388,8 +7437,8 @@
    "date": "2026-12-09"
   },
   "KLO": {
-   "price": 419000,
-   "date": "2026-12-12"
+   "price": 416000,
+   "date": "2026-12-14"
   }
  },
  "weekly": "2026-12-13",
