@@ -4635,22 +4635,6 @@
     "new": "2026-11-25"
    }
   },
-  "h-other-09305b4913": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-15",
-    "dests": [],
-    "last": "2026-11-25",
-    "urls": [
-     "09305b4913"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-25"
-   }
-  },
   "h-other-eb70b2bba6": {
    "info": {
     "airline": "h-other",
@@ -7307,22 +7291,6 @@
     "closing_today": "2026-12-14"
    }
   },
-  "jejuair-3fcaffb02f": {
-   "info": {
-    "airline": "jejuair",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-15",
-    "dests": [],
-    "last": "2026-12-14",
-    "urls": [
-     "3fcaffb02f"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-14"
-   }
-  },
   "h-josun-0f1fe43e61": {
    "info": {
     "airline": "h-josun",
@@ -7353,6 +7321,56 @@
      "a11cb33b5f",
      "d331fd8ed2",
      "ef0054b509"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-14"
+   }
+  },
+  "h-other-09305b4913": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-15",
+    "dests": [],
+    "last": "2026-11-25",
+    "urls": [
+     "09305b4913"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-25",
+    "closing_tomorrow": "2026-12-14"
+   }
+  },
+  "jejuair-3fcaffb02f": {
+   "info": {
+    "airline": "jejuair",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-15",
+    "dests": [],
+    "last": "2026-12-14",
+    "urls": [
+     "3fcaffb02f"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-14",
+    "closing_tomorrow": "2026-12-14"
+   }
+  },
+  "multi-77765b0944": {
+   "info": {
+    "airline": "multi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-14",
+    "urls": [
+     "77765b0944"
     ]
    },
    "kinds": {
@@ -7390,10 +7408,11 @@
    "evening": "sent"
   },
   "2026-12-14": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-14T13:25:51+09:00",
+ "saved_at": "2026-12-14T18:20:41+09:00",
  "drops_day": "2026-12-14",
  "drops": {
   "MDC": {
