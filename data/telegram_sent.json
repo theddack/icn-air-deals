@@ -7327,6 +7327,22 @@
     "new": "2026-12-14"
    }
   },
+  "multi-77765b0944": {
+   "info": {
+    "airline": "multi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-14",
+    "urls": [
+     "77765b0944"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-14"
+   }
+  },
   "h-other-09305b4913": {
    "info": {
     "airline": "h-other",
@@ -7341,7 +7357,8 @@
    },
    "kinds": {
     "new": "2026-11-25",
-    "closing_tomorrow": "2026-12-14"
+    "closing_tomorrow": "2026-12-14",
+    "closing_today": "2026-12-15"
    }
   },
   "jejuair-3fcaffb02f": {
@@ -7358,31 +7375,47 @@
    },
    "kinds": {
     "new": "2026-12-14",
-    "closing_tomorrow": "2026-12-14"
+    "closing_tomorrow": "2026-12-14",
+    "closing_today": "2026-12-15"
    }
   },
-  "multi-77765b0944": {
+  "h-hanatour-0d261c5001": {
    "info": {
-    "airline": "multi",
+    "airline": "h-hanatour",
     "name": "",
     "sale_start": null,
-    "sale_end": null,
+    "sale_end": "2026-12-17",
     "dests": [],
-    "last": "2026-12-14",
+    "last": "2026-12-15",
     "urls": [
-     "77765b0944"
+     "0d261c5001",
+     "61e2e83703",
+     "78f79e6cb7",
+     "ac55a52a1b"
     ]
    },
    "kinds": {
-    "new": "2026-12-14"
+    "new": "2026-12-15"
+   }
+  },
+  "trinity-048002e3d6": {
+   "info": {
+    "airline": "trinity",
+    "name": "우리동네할인",
+    "sale_start": null,
+    "sale_end": "2026-12-23",
+    "dests": [],
+    "last": "2026-12-15",
+    "urls": [
+     "048002e3d6"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-15"
    }
   }
  },
  "slots": {
-  "2026-12-07": {
-   "morning": "empty",
-   "evening": "sent"
-  },
   "2026-12-08": {
    "morning": "sent",
    "evening": "sent"
@@ -7410,15 +7443,14 @@
   "2026-12-14": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-15": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-14T18:20:41+09:00",
- "drops_day": "2026-12-14",
+ "saved_at": "2026-12-15T09:22:04+09:00",
+ "drops_day": "2026-12-15",
  "drops": {
-  "MDC": {
-   "price": 245000,
-   "date": "2026-11-14"
-  },
   "SGN": {
    "price": 379000,
    "date": "2026-12-03"
