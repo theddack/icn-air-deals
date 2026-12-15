@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:22:43+09:00",
+ "generated_at": "2026-12-15T18:16:04+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2732,
+  "rss_items": 2744,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2188,
+  "outlet_items": 2226,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 91,
-  "articles": 1066,
-  "new_articles": 0,
-  "deals": 170
+  "articles": 1071,
+  "new_articles": 5,
+  "deals": 171
  },
  "deals": [
   {
@@ -5730,82 +5730,6 @@
    "status": "undated"
   },
   {
-   "id": "trinity-55802954bc",
-   "airline_id": "trinity",
-   "airline": "트리니티항공",
-   "airlines_mentioned": [
-    "트리니티항공"
-   ],
-   "kind": "domestic",
-   "category": "flight",
-   "section": "flight",
-   "route": "international",
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.twayair.com/",
-   "iata": [
-    "TW"
-   ],
-   "agencies": [],
-   "event_name": "해외 노선 얼리버드 프로모션",
-   "headline": "트리니티항공, 내년 3~10월 탑승 국제선 항공권 할인 프로모션",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": "2027-03-01",
-   "travel_end": "2027-10-31",
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "travel": {
-     "title": "트리니티항공, 내년 3~10월 탑승 국제선 항공권 할인 프로모션",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RMTB4bG54dlNuSE9GcWt2akU4R1ZLaE4zUUdZLThVcm1PQnEwX0ttRkpETkNCLXVnSzk5SDdnWm9qdDBEQWg0UFNVQ0pPN0FrN1pLMGhQV1pYQ1o3VkFXSkUtSkRrOWpSLVVTUUNuMA?oc=5"
-    },
-    "discount": {
-     "title": "트리니티항공, 2027년 국제선 얼리버드… 다낭 14% 할인·최대 4만원 쿠폰",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbXFzanRlZzZNYTFuYUtfUmNSZkdneGEtMFNEZkMtNXVuejJ4ZGZWY3RIWXRQRjlqaHpDS1RjRVc1OFhGZDNLY3ptTkhEQ1k3NlFOYTluc0FhWXpYeDVlTjdYN21keW1Wa0dXSlREcXBOT0RPbFUtRlBXQzUzUnY4TTEwYURxd19aemc?oc=5"
-    }
-   },
-   "from_icn": "unknown",
-   "discount": "14% 할인",
-   "verification": "news",
-   "first_published": "2026-12-12",
-   "last_published": "2026-12-13",
-   "first_seen": "2026-12-12T18:11:51+09:00",
-   "last_seen": "2026-12-14T09:14:07+09:00",
-   "articles": [
-    {
-     "title": "트리니티항공, 내년 3~10월 탑승 국제선 항공권 할인 프로모션",
-     "outlet": "비즈니스플러스",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RMTB4bG54dlNuSE9GcWt2akU4R1ZLaE4zUUdZLThVcm1PQnEwX0ttRkpETkNCLXVnSzk5SDdnWm9qdDBEQWg0UFNVQ0pPN0FrN1pLMGhQV1pYQ1o3VkFXSkUtSkRrOWpSLVVTUUNuMA?oc=5",
-     "published": "2026-12-13"
-    },
-    {
-     "title": "트리니티항공, 내년 3~10월 탑승 해외 노선 얼리버드 프로모션 전개",
-     "outlet": "경상매일신문",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MSTdvampKMGtwNnI2R3FocVpmdlVLalI4eHl5WjBoRlgyREpaaEtqVUZpY1J2UEN0cVRhSTJKTWwyUUZxazk0NHQ4SGRkUlhXX09CLWlpLXlxVXN2NllF?oc=5",
-     "published": "2026-12-13"
-    },
-    {
-     "title": "트리니티항공, 2027년 국제선 얼리버드… 다낭 14% 할인·최대 4만원 쿠폰",
-     "outlet": "여행레저신문",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbXFzanRlZzZNYTFuYUtfUmNSZkdneGEtMFNEZkMtNXVuejJ4ZGZWY3RIWXRQRjlqaHpDS1RjRVc1OFhGZDNLY3ptTkhEQ1k3NlFOYTluc0FhWXpYeDVlTjdYN21keW1Wa0dXSlREcXBOT0RPbFUtRlBXQzUzUnY4TTEwYURxd19aemc?oc=5",
-     "published": "2026-12-12"
-    },
-    {
-     "title": "트리니티항공 '해외 노선 얼리버드 프로모션' 실시",
-     "outlet": "마일드경제",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZEFUdGNKRjl0ZngxeTJtdlhqaGlDV1pIYnNrckVub3U5cmJIUFo2SVdxN0duUGY1aXd2dWY3eV9TcEk3a2ZDNTJRZjRyM2hDTk5uN1ZwVWgyVlB5QU1kRUJ4QmF2V0t2TFdv?oc=5",
-     "published": "2026-12-12"
-    }
-   ],
-   "status": "undated"
-  },
-  {
    "id": "multi-77765b0944",
    "airline_id": "multi",
    "airline": "여러 항공사",
@@ -5993,6 +5917,88 @@
    "status": "undated"
   },
   {
+   "id": "trinity-55802954bc",
+   "airline_id": "trinity",
+   "airline": "트리니티항공",
+   "airlines_mentioned": [
+    "트리니티항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": "international",
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.twayair.com/",
+   "iata": [
+    "TW"
+   ],
+   "agencies": [],
+   "event_name": "해외 노선 얼리버드 프로모션",
+   "headline": "트리니티 내년 3~10월 얼리버드…할인코드와 쿠폰 탑승 시작일이 다릅니다",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": "2027-03-01",
+   "travel_end": "2027-10-31",
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "travel": {
+     "title": "트리니티 내년 3~10월 얼리버드…할인코드와 쿠폰 탑승 시작일이 다릅니다",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15djh3cUp6cHFXOUxfVEt4UWJ1bXVjUzk4SkNCUnNoTk84Q2UyZjBYYUVacTJwN0hKREF4aW5ON1pRZWFIY3lIcHdrUzdyQmR6cVlsMGZYclllR3hIQWpndk15dTBYZU9td3VidA?oc=5"
+    },
+    "discount": {
+     "title": "트리니티항공, 2027년 국제선 얼리버드… 다낭 14% 할인·최대 4만원 쿠폰",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbXFzanRlZzZNYTFuYUtfUmNSZkdneGEtMFNEZkMtNXVuejJ4ZGZWY3RIWXRQRjlqaHpDS1RjRVc1OFhGZDNLY3ptTkhEQ1k3NlFOYTluc0FhWXpYeDVlTjdYN21keW1Wa0dXSlREcXBOT0RPbFUtRlBXQzUzUnY4TTEwYURxd19aemc?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "14% 할인",
+   "verification": "news",
+   "first_published": "2026-12-12",
+   "last_published": "2026-12-15",
+   "first_seen": "2026-12-12T18:11:51+09:00",
+   "last_seen": "2026-12-15T18:16:04+09:00",
+   "articles": [
+    {
+     "title": "트리니티 내년 3~10월 얼리버드…할인코드와 쿠폰 탑승 시작일이 다릅니다",
+     "outlet": "여행픽",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15djh3cUp6cHFXOUxfVEt4UWJ1bXVjUzk4SkNCUnNoTk84Q2UyZjBYYUVacTJwN0hKREF4aW5ON1pRZWFIY3lIcHdrUzdyQmR6cVlsMGZYclllR3hIQWpndk15dTBYZU9td3VidA?oc=5",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "트리니티항공, 내년 3~10월 탑승 국제선 항공권 할인 프로모션",
+     "outlet": "비즈니스플러스",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RMTB4bG54dlNuSE9GcWt2akU4R1ZLaE4zUUdZLThVcm1PQnEwX0ttRkpETkNCLXVnSzk5SDdnWm9qdDBEQWg0UFNVQ0pPN0FrN1pLMGhQV1pYQ1o3VkFXSkUtSkRrOWpSLVVTUUNuMA?oc=5",
+     "published": "2026-12-13"
+    },
+    {
+     "title": "트리니티항공, 내년 3~10월 탑승 해외 노선 얼리버드 프로모션 전개",
+     "outlet": "경상매일신문",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MSTdvampKMGtwNnI2R3FocVpmdlVLalI4eHl5WjBoRlgyREpaaEtqVUZpY1J2UEN0cVRhSTJKTWwyUUZxazk0NHQ4SGRkUlhXX09CLWlpLXlxVXN2NllF?oc=5",
+     "published": "2026-12-13"
+    },
+    {
+     "title": "트리니티항공, 2027년 국제선 얼리버드… 다낭 14% 할인·최대 4만원 쿠폰",
+     "outlet": "여행레저신문",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbXFzanRlZzZNYTFuYUtfUmNSZkdneGEtMFNEZkMtNXVuejJ4ZGZWY3RIWXRQRjlqaHpDS1RjRVc1OFhGZDNLY3ptTkhEQ1k3NlFOYTluc0FhWXpYeDVlTjdYN21keW1Wa0dXSlREcXBOT0RPbFUtRlBXQzUzUnY4TTEwYURxd19aemc?oc=5",
+     "published": "2026-12-12"
+    },
+    {
+     "title": "트리니티항공 '해외 노선 얼리버드 프로모션' 실시",
+     "outlet": "마일드경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUZEFUdGNKRjl0ZngxeTJtdlhqaGlDV1pIYnNrckVub3U5cmJIUFo2SVdxN0duUGY1aXd2dWY3eV9TcEk3a2ZDNTJRZjRyM2hDTk5uN1ZwVWgyVlB5QU1kRUJ4QmF2V0t2TFdv?oc=5",
+     "published": "2026-12-12"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "airbusan-91c729b76c",
    "airline_id": "airbusan",
    "airline": "에어부산",
@@ -6096,6 +6102,60 @@
      "title": "11번가, 하나투어와 해외여행 특가…세부·나트랑 20만원대부터",
      "outlet": "전자신문",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tQjlPWU56enJSSXhieDdlbkZ5VXZiNk1KSnVzZnZ6NlNNYUFObHdVb1RBeWU1R1ZHRlBhelJQdXRQUEZyRi1xVnp2d2VHdw?oc=5",
+     "published": "2026-12-15"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-hanatour-4bf2c0e8b6",
+   "airline_id": "h-hanatour",
+   "airline": "하나투어",
+   "airlines_mentioned": [
+    "하나투어"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": "https://www.hanatour.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "세부 패키지가 49만원부터…11번가, 하나투어와 해외여행 특가전",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "세부"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "세부 패키지가 49만원부터…11번가, 하나투어와 해외여행 특가전",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03TlBuem5SZmFXYXZhN2VMRkVlLUl5S1kya0cxb0QtNlBSMGotUGc5TFFkT3h3Rjhhd0VQSlN1Qm9PMDMxLW9HSTdCS3QzYjVfN3hHNkVB?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "49만원부터",
+   "verification": "news",
+   "first_published": "2026-12-15",
+   "last_published": "2026-12-15",
+   "first_seen": "2026-12-15T18:16:04+09:00",
+   "last_seen": "2026-12-15T18:16:04+09:00",
+   "articles": [
+    {
+     "title": "세부 패키지가 49만원부터…11번가, 하나투어와 해외여행 특가전",
+     "outlet": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03TlBuem5SZmFXYXZhN2VMRkVlLUl5S1kya0cxb0QtNlBSMGotUGc5TFFkT3h3Rjhhd0VQSlN1Qm9PMDMxLW9HSTdCS3QzYjVfN3hHNkVB?oc=5",
      "published": "2026-12-15"
     }
    ],
@@ -11324,7 +11384,7 @@
    ],
    "agencies": [],
    "event_name": "항공권 할인 제공",
-   "headline": "[항공 Pick] 진에어, 인천~기타큐슈 탑승객 공개…트리니티, 지역 공항 이용객 프로모션",
+   "headline": "트리니티항공 \"하늘길 확대\"... 대구 등 지역공항 5곳 항공권 할인",
    "sale_start": null,
    "sale_end": "2026-12-13",
    "travel_start": null,
@@ -11362,8 +11422,14 @@
    "first_published": "2026-11-18",
    "last_published": "2026-12-15",
    "first_seen": "2026-11-18T13:18:19+09:00",
-   "last_seen": "2026-12-15T13:17:32+09:00",
+   "last_seen": "2026-12-15T18:16:04+09:00",
    "articles": [
+    {
+     "title": "트리니티항공 \"하늘길 확대\"... 대구 등 지역공항 5곳 항공권 할인",
+     "outlet": "한국일보",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBreWN3cXNWTU1ZSXZVTHNxUTFpdDNtWm4xb0lLMWVfS0RNeU8yMk1rbmJiZ0MwSFZqcUc3SVJFX0o0VkJDYkpIVTlSRWtkN2ZSMWFFQlk3RVZPNXBySXdNU282VGU1Wk1NN3gtS2lR0gFzQVVfeXFMTkdrdXpKYko1S1VuTUIwWW5zenlUN3V2UVV6R2p0YkhmQzl0RWR6TjNacl9vYTZXVDFVM0Z6NnM2Z2hYYl9KTUVsRTJxdElvWk1IcDMyUm00VFJYNG5DZzdfUmltQWJiaTBHTVpxVGlERzVJcw?oc=5",
+     "published": "2026-12-15"
+    },
     {
      "title": "[항공 Pick] 진에어, 인천~기타큐슈 탑승객 공개…트리니티, 지역 공항 이용객 프로모션",
      "outlet": "라이센스뉴스",
