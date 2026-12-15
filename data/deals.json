@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:22:06+09:00",
+ "generated_at": "2026-12-15T13:17:32+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2673,
+  "rss_items": 2707,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1989,
+  "outlet_items": 2189,
   "outlet_new_articles": 0,
-  "outlet_enriched": 0,
-  "mail_articles": 12,
-  "mail_new_articles": 0,
-  "articles_with_summary": 89,
-  "articles": 1053,
-  "new_articles": 0,
-  "deals": 168
+  "outlet_enriched": 1,
+  "mail_articles": 13,
+  "mail_new_articles": 1,
+  "articles_with_summary": 91,
+  "articles": 1066,
+  "new_articles": 13,
+  "deals": 170
  },
  "deals": [
   {
@@ -1616,8 +1616,8 @@
    "official_url": "https://www.hanatour.com/",
    "iata": [],
    "agencies": [],
-   "event_name": null,
-   "headline": "11번가, 하나투어 협업 해외 인기 여행상품 특가전 진행",
+   "event_name": "해외여행 특가전",
+   "headline": "11번가, 하나투어와 해외여행 특가전…겨울방학·설 연휴 수요 공략",
    "sale_start": null,
    "sale_end": "2026-12-17",
    "travel_start": null,
@@ -1645,8 +1645,14 @@
    "first_published": "2026-12-15",
    "last_published": "2026-12-15",
    "first_seen": "2026-12-15T09:14:02+09:00",
-   "last_seen": "2026-12-15T09:14:02+09:00",
+   "last_seen": "2026-12-15T13:17:32+09:00",
    "articles": [
+    {
+     "title": "11번가, 하나투어와 해외여행 특가전…겨울방학·설 연휴 수요 공략",
+     "outlet": "인사이트코리아",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1b0JJbzdTdTdwcmtrLTB4STBVbE5mMUNQV2JhUmZrY1FENThENE4tUU9vSld2anh2VEwtbU02eDVHeVBkTkZYWHA1ZFFvMnNibmdlUmttOEJWR2hyXzNobmtnX1dteTBNNVd0TEpJQlZwTkXSAXdBVV95cUxQbU1ONTdBVWNnQjdEcFpDblUxSEktUWx1bFdMbG12MjQzcWFvS3RhUVVQTXpJZFlIYmtiRXZ6T3Boc1JidDFqVnpwOFB3UjdDUE5QaWw5YkhuYnUtRXJwOEthS1hlVW1vamZWajNYT21KX2tYd1pmSQ?oc=5",
+     "published": "2026-12-15"
+    },
     {
      "title": "11번가, 하나투어 협업 해외 인기 여행상품 특가전 진행",
      "outlet": "뉴스후플러스",
@@ -1654,9 +1660,27 @@
      "published": "2026-12-15"
     },
     {
+     "title": "11번가, 하나투어와 ‘해외여행 특가전’",
+     "outlet": "뉴스웰",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IMjBHdUtva2x0OUJQeVRxSEJ6T2tFOF9rOVVNTlFJUjBOWEZTZUdudGJFY1VZR1FaX3hISG9GbTk4Nk9ZT29Dc0NQNzVPN2VyWVZyWklxTW84S3F6TXlFN0I3cUVubTRRcU1Ydg?oc=5",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "세부를 49만원대에...11번가, 하나투어와 해외여행 특가 프로모션",
+     "outlet": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QeWFFcVRzdnhBSl9DbzN4QmdSaWgxLUlIYmRZV3FxdGU4akpYUjM2S3N0dFV3dGhxeEZIT1A2Y094WnBVUzQ3LXhlXzlRSWtBeHdmVmtMSXg1c3NCazRQZ3QySTYwMmR2dkHSAW9BVV95cUxNWkFDTVdTeVFlX3l0bUtPQnFubm5ZWFJKX1YtTTczWHI5UVZQeF9mODBYRWZmY2ZKemMzNmxWVkgxSHFtdEVyOE1MejZucTJkalhzb2paUzgwZzNlQ3dQSkZZaGc4Qzl4SmttYmhYdk0?oc=5",
+     "published": "2026-12-15"
+    },
+    {
      "title": "11번가, 하나투어와 해외여행 특가전…세부·나트랑 객실 업그레이드",
      "outlet": "싱글리스트",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55a0R2d1RIMXBRVjJlNDY3ZjUyUkR5V2VXRmRMZVMzdW12UE5YZWhHLXZWQjJ1enNlOW5DMFJNTUpBSW9OaDY0STMyclVISDUxcG5VcWxlaGwxbm40aGg5VTBtT0FwQQ?oc=5",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "11번가, 하나투어와 해외여행 특가 프로모션…세부·나트랑 패키지 단독 혜택",
+     "outlet": "인더뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvcTB3RlpuTVRSckZWSml1cHFWcmJQSVZHQ1VSUkU1aFMzbDQ2YVMwT3lZazkwNkd2YXBCenRSRUhCbTQzQWJqSVF2Vkd5NFRaSG1OSHhNV2c0cmxxQXdpWEtmUjk?oc=5",
      "published": "2026-12-15"
     },
     {
@@ -1891,7 +1915,7 @@
    ],
    "agencies": [],
    "event_name": "우리동네 할인",
-   "headline": "트리니티항공, ‘우리동네 할인’ 프로모션...지역공항 혜택",
+   "headline": "“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인",
    "sale_start": null,
    "sale_end": "2026-12-23",
    "travel_start": null,
@@ -1902,22 +1926,34 @@
    "conflicts": [],
    "evidence": {
     "sale": {
-     "title": "싱글리스트 요약문: 오는 23일까지 트리니티항공 공식 홈페이지 및 모바일 앱(웹)에서 진행되며 프로모션 대상은 △부산 △대구 △…",
-     "url": "https://www.slist.kr/news/articleView.html?idxno=789832"
+     "title": "ER 이코노믹리뷰 요약문: 이번 행사는 오는 23일까지 트리니티항공 공식 홈페이지와 모바일 앱(웹)에서 진행된다.",
+     "url": "https://www.econovill.com/news/articleView.html?idxno=760862"
     },
     "travel": {
-     "title": "싱글리스트 요약문: 탑승 기간은 2027년 2월 28일까지로 성수기 등 일부 기간은 제외된다.",
-     "url": "https://www.slist.kr/news/articleView.html?idxno=789832"
+     "title": "ER 이코노믹리뷰 요약문: 탑승 기간은 2027년 2월 28일까지이며, 성수기 등 일부 기간은 제외된",
+     "url": "https://www.econovill.com/news/articleView.html?idxno=760862"
     }
    },
-   "from_icn": "unknown",
+   "from_icn": "no",
    "discount": null,
    "verification": "news",
    "first_published": "2026-12-15",
    "last_published": "2026-12-15",
    "first_seen": "2026-12-15T09:14:02+09:00",
-   "last_seen": "2026-12-15T09:14:02+09:00",
+   "last_seen": "2026-12-15T13:17:32+09:00",
    "articles": [
+    {
+     "title": "“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인",
+     "outlet": "ER 이코노믹리뷰",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xZ09fVEZwWmhqYlRrYjNIYXk1VEJZeFJ0WVVIYy1KQmpvaHdDS0JpUnA2TWxiUVBzQTZZWm5CT0N2WUtueTEyVVNFVmxTR0lVQkE1M29nX3JBN29TLWVWcDllSktodjZjVHQtdA?oc=5",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "트리니티항공, 지역 공항 출발 항공편 할인 프로모션",
+     "outlet": "BBS",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83VVEtWFlCXzlsNVozT2I5TG1hMVpDWlRiNS1WWDFJNUhVS01NdDhRMUdKVUM0MWxpSTBvVnJQVUFKNjBQaC1rdU9Xdm1KUTh2ZTBOZW52T3pENnlqZlgxWGlYWTFlcHprc2hB?oc=5",
+     "published": "2026-12-15"
+    },
     {
      "title": "트리니티항공, ‘우리동네 할인’ 프로모션...지역공항 혜택",
      "outlet": "싱글리스트",
@@ -5952,6 +5988,115 @@
      "outlet": "브레이크뉴스",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9XNjJUanU4Y0tzbnNPMnVsbXV3aE1UaEl4TlotbVFyeUhWTld6ci1ydzM3ckNXbzJrZm8yUjhaa2FGUQ?oc=5",
      "published": "2026-12-14"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "airbusan-91c729b76c",
+   "airline_id": "airbusan",
+   "airline": "에어부산",
+   "airlines_mentioned": [
+    "에어부산"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.airbusan.com/",
+   "iata": [
+    "BX"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "에어부산 한여름의 햇살과 낭만의 섬, 발리 부가서비스 번들 최대 10만원 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "에어부산 한여름의 햇살과 낭만의 섬, 발리 부가서비스 번들 최대 10만원 할인",
+     "url": "https://www.airbusan.com/#mail-01ee0ae7b389cc5a"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "최대 10만원 할인",
+   "verification": "official",
+   "first_published": "2026-12-15",
+   "last_published": "2026-12-15",
+   "first_seen": "2026-12-15T13:17:29+09:00",
+   "last_seen": "2026-12-15T13:17:29+09:00",
+   "articles": [
+    {
+     "title": "에어부산 한여름의 햇살과 낭만의 섬, 발리 부가서비스 번들 최대 10만원 할인",
+     "outlet": "에어부산 메일",
+     "url": "https://www.airbusan.com/#mail-01ee0ae7b389cc5a",
+     "published": "2026-12-15"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-hanatour-8be6e33177",
+   "airline_id": "h-hanatour",
+   "airline": "하나투어",
+   "airlines_mentioned": [
+    "하나투어"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": "https://www.hanatour.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "11번가, 하나투어와 해외여행 특가…세부·나트랑 20만원대부터",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "세부",
+    "나트랑"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "11번가, 하나투어와 해외여행 특가…세부·나트랑 20만원대부터",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tQjlPWU56enJSSXhieDdlbkZ5VXZiNk1KSnVzZnZ6NlNNYUFObHdVb1RBeWU1R1ZHRlBhelJQdXRQUEZyRi1xVnp2d2VHdw?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "20만원대부터",
+   "verification": "news",
+   "first_published": "2026-12-15",
+   "last_published": "2026-12-15",
+   "first_seen": "2026-12-15T13:17:32+09:00",
+   "last_seen": "2026-12-15T13:17:32+09:00",
+   "articles": [
+    {
+     "title": "11번가, 하나투어와 해외여행 특가…세부·나트랑 20만원대부터",
+     "outlet": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tQjlPWU56enJSSXhieDdlbkZ5VXZiNk1KSnVzZnZ6NlNNYUFObHdVb1RBeWU1R1ZHRlBhelJQdXRQUEZyRi1xVnp2d2VHdw?oc=5",
+     "published": "2026-12-15"
     }
    ],
    "status": "undated"
@@ -11179,7 +11324,7 @@
    ],
    "agencies": [],
    "event_name": "항공권 할인 제공",
-   "headline": "SK이노 E&S, 전남해상풍력 금융 협력... 트리니티항공 국제선 할인 외 [시경Today-에너지·항공·정유]",
+   "headline": "[항공 Pick] 진에어, 인천~기타큐슈 탑승객 공개…트리니티, 지역 공항 이용객 프로모션",
    "sale_start": null,
    "sale_end": "2026-12-13",
    "travel_start": null,
@@ -11215,10 +11360,16 @@
    "discount": "최대 12%",
    "verification": "news",
    "first_published": "2026-11-18",
-   "last_published": "2026-12-14",
+   "last_published": "2026-12-15",
    "first_seen": "2026-11-18T13:18:19+09:00",
-   "last_seen": "2026-12-14T13:18:00+09:00",
+   "last_seen": "2026-12-15T13:17:32+09:00",
    "articles": [
+    {
+     "title": "[항공 Pick] 진에어, 인천~기타큐슈 탑승객 공개…트리니티, 지역 공항 이용객 프로모션",
+     "outlet": "라이센스뉴스",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40Vm8tdWFIbkJ1MnNKRi1RZWxzSGtIdlJyalZmNThyUmQyWHNuQjduN0hZemkySkZVMk9PZXk0MzNSWFFxQXZDbXlLc29zRUdJcEo2WTJHdHY2d2tYdHpZQWVxcUpKS0E4a1Nr?oc=5",
+     "published": "2026-12-15"
+    },
     {
      "title": "SK이노 E&S, 전남해상풍력 금융 협력... 트리니티항공 국제선 할인 외 [시경Today-에너지·항공·정유]",
      "outlet": "시장경제신문",
