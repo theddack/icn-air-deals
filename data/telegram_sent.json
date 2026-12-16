@@ -7363,25 +7363,6 @@
     "closing_today": "2026-12-15"
    }
   },
-  "h-hanatour-0d261c5001": {
-   "info": {
-    "airline": "h-hanatour",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-17",
-    "dests": [],
-    "last": "2026-12-15",
-    "urls": [
-     "0d261c5001",
-     "61e2e83703",
-     "78f79e6cb7",
-     "ac55a52a1b"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-15"
-   }
-  },
   "trinity-048002e3d6": {
    "info": {
     "airline": "trinity",
@@ -7479,6 +7460,47 @@
    "kinds": {
     "new": "2026-12-16"
    }
+  },
+  "h-hanatour-0d261c5001": {
+   "info": {
+    "airline": "h-hanatour",
+    "name": "해외여행특가전",
+    "sale_start": null,
+    "sale_end": "2026-12-17",
+    "dests": [],
+    "last": "2026-12-15",
+    "urls": [
+     "0d261c5001",
+     "42fb07a084",
+     "61e2e83703",
+     "6cb661ba54",
+     "78f79e6cb7",
+     "9260c8f219",
+     "ac55a52a1b",
+     "fa3c00b712"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-15",
+    "closing_tomorrow": "2026-12-16"
+   }
+  },
+  "h-myrealtrip-1672ad6dbe": {
+   "info": {
+    "airline": "h-myrealtrip",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-16",
+    "urls": [
+     "1672ad6dbe",
+     "79659ad4c4"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-16"
+   }
   }
  },
  "slots": {
@@ -7511,10 +7533,11 @@
    "evening": "sent"
   },
   "2026-12-16": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-16T13:24:31+09:00",
+ "saved_at": "2026-12-16T18:22:27+09:00",
  "drops_day": "2026-12-16",
  "drops": {
   "SGN": {
