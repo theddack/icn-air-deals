@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:51:38+09:00",
+ "generated_at": "2026-12-16T09:14:05+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,17 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2748,
+  "rss_items": 2755,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 1910,
+  "outlet_failed": 1,
+  "outlet_failed_feeds": [
+   "문화체육관광부: URLError"
+  ],
+  "outlet_items": 2082,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 91,
-  "articles": 1069,
+  "articles": 1070,
   "new_articles": 1,
   "deals": 160
  },
@@ -10675,7 +10677,7 @@
    ],
    "agencies": [],
    "event_name": "항공권 할인 제공",
-   "headline": "트리니티항공 \"하늘길 확대\"... 대구 등 지역공항 5곳 항공권 할인",
+   "headline": "올겨울 지방발부터 내년 가을 장거리까지…트리니티항공, ‘투트랙’ 특가 공세",
    "sale_start": null,
    "sale_end": "2026-12-13",
    "travel_start": null,
@@ -10711,10 +10713,16 @@
    "discount": "최대 12%",
    "verification": "news",
    "first_published": "2026-11-18",
-   "last_published": "2026-12-15",
+   "last_published": "2026-12-16",
    "first_seen": "2026-11-18T13:18:19+09:00",
-   "last_seen": "2026-12-15T18:16:04+09:00",
+   "last_seen": "2026-12-16T09:14:05+09:00",
    "articles": [
+    {
+     "title": "올겨울 지방발부터 내년 가을 장거리까지…트리니티항공, ‘투트랙’ 특가 공세",
+     "outlet": "에너지경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VZnh3RHdObnkyTGJSZlZYdGFmVHpwTjN5TVZQYS1SMUt3Z21DVldJNGdXbHJlQ2NxM3cwQTd2U3d5dEprN3pwcERSZFYydmJTeFZqOVB5MTZhcTdsRVpVSzk4VQ?oc=5",
+     "published": "2026-12-16"
+    },
     {
      "title": "트리니티항공 \"하늘길 확대\"... 대구 등 지역공항 5곳 항공권 할인",
      "outlet": "한국일보",
