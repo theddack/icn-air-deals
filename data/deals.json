@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:14:05+09:00",
+ "generated_at": "2026-12-16T09:22:33+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,20 +10,18 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2755,
+  "rss_items": 2752,
   "outlet_feeds": 29,
-  "outlet_failed": 1,
-  "outlet_failed_feeds": [
-   "문화체육관광부: URLError"
-  ],
-  "outlet_items": 2082,
+  "outlet_failed": 0,
+  "outlet_failed_feeds": [],
+  "outlet_items": 2097,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 91,
   "articles": 1070,
-  "new_articles": 1,
+  "new_articles": 0,
   "deals": 160
  },
  "deals": [
