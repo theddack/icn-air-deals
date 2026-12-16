@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:24:33+09:00",
+ "generated_at": "2026-12-16T18:13:49+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,22 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2755,
+  "rss_items": 2693,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 2224,
-  "outlet_new_articles": 0,
+  "outlet_failed": 2,
+  "outlet_failed_feeds": [
+   "아주경제 사회: TimeoutError",
+   "연합뉴스 문화: RemoteDisconnected"
+  ],
+  "outlet_items": 1733,
+  "outlet_new_articles": 1,
   "outlet_enriched": 0,
-  "mail_articles": 13,
-  "mail_new_articles": 0,
-  "articles_with_summary": 91,
-  "articles": 1072,
-  "new_articles": 0,
-  "deals": 161
+  "mail_articles": 14,
+  "mail_new_articles": 1,
+  "articles_with_summary": 93,
+  "articles": 1076,
+  "new_articles": 4,
+  "deals": 162
  },
  "deals": [
   {
@@ -3858,62 +3861,6 @@
    "status": "undated"
   },
   {
-   "id": "jetstar-0c4a53e0d2",
-   "airline_id": "jetstar",
-   "airline": "젯스타",
-   "airlines_mentioned": [
-    "젯스타"
-   ],
-   "kind": "foreign",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.jetstar.com/kr/ko/home",
-   "iata": [
-    "JQ",
-    "3K",
-    "GK"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "【SALE】12/9 (수) 14:00 스타트! 편도 299,000원부터! 시드니, 브리즈번행 젯스타 항공편 특가 이벤트!!",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "【SALE】12/9 (수) 14:00 스타트! 편도 299,000원부터! 시드니, 브리즈번행 젯스타 항공편 특가 이벤트!!",
-     "url": "https://www.jetstar.com/kr/ko/home#mail-259726f1d2092881"
-    }
-   },
-   "from_icn": "unknown",
-   "discount": "299,000원부터",
-   "verification": "official",
-   "first_published": "2026-12-09",
-   "last_published": "2026-12-09",
-   "first_seen": "2026-12-09T13:17:37+09:00",
-   "last_seen": "2026-12-09T13:17:37+09:00",
-   "articles": [
-    {
-     "title": "【SALE】12/9 (수) 14:00 스타트! 편도 299,000원부터! 시드니, 브리즈번행 젯스타 항공편 특가 이벤트!!",
-     "outlet": "젯스타 메일",
-     "url": "https://www.jetstar.com/kr/ko/home#mail-259726f1d2092881",
-     "published": "2026-12-09"
-    }
-   ],
-   "status": "undated"
-  },
-  {
    "id": "h-other-b06a412704",
    "airline_id": "h-other",
    "airline": "브랜드 미확인",
@@ -5283,6 +5230,128 @@
      "outlet": "인사이트",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLUHRGMEMwYkp3VzctR01MbGNRTVFNdlFrbXV3VElrWktKbGJKN2oxVGw1OGNrRmFkOW4tLUxvQ3ZHbGxrc21SSF9rTi1BQQ?oc=5",
      "published": "2026-12-16"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-myrealtrip-1672ad6dbe",
+   "airline_id": "h-myrealtrip",
+   "airline": "마이리얼트립",
+   "airlines_mentioned": [
+    "마이리얼트립"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": "https://www.myrealtrip.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "마이리얼트립, 마쓰야마 항공권 1만원·숙소 최대 8만원 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "일본"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "마이리얼트립, 마쓰야마 항공권 1만원·숙소 최대 8만원 할인",
+     "url": "https://www.kmib.co.kr/article/20261216501723"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 8만원 할인",
+   "verification": "news",
+   "first_published": "2026-12-16",
+   "last_published": "2026-12-16",
+   "first_seen": "2026-12-16T18:13:49+09:00",
+   "last_seen": "2026-12-16T18:13:49+09:00",
+   "articles": [
+    {
+     "title": "마이리얼트립, 마쓰야마 항공권 1만원·숙소 최대 8만원 할인",
+     "outlet": "국민일보",
+     "url": "https://www.kmib.co.kr/article/20261216501723",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "마쓰야마 항공권 발권 72%↑…마이리얼트립, 일본 소도시 겨울 여행 공략",
+     "outlet": "지디넷코리아",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LdGxRQjVzVy1vQUpHVmZRWkYzWHdhelU5U3F6OTZSWnd6OVhzRjNnV3IwR2k1SkpQTEJWRExVODFnY3JtSHZQVk14ZXE2R1lFR2Jrb0tn?oc=5",
+     "published": "2026-12-16"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "jetstar-0c4a53e0d2",
+   "airline_id": "jetstar",
+   "airline": "젯스타",
+   "airlines_mentioned": [
+    "젯스타"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.jetstar.com/kr/ko/home",
+   "iata": [
+    "JQ",
+    "3K",
+    "GK"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "【편도 299,000원부터!】시드니, 브리즈번행 젯스타 항공편 특가 이벤트 12/24 (목) 16:59까지!",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "【편도 299,000원부터!】시드니, 브리즈번행 젯스타 항공편 특가 이벤트 12/24 (목) 16:59까지!",
+     "url": "https://www.jetstar.com/kr/ko/home#mail-af03bffc6a9806a7"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "299,000원부터",
+   "verification": "official",
+   "first_published": "2026-12-09",
+   "last_published": "2026-12-16",
+   "first_seen": "2026-12-09T13:17:37+09:00",
+   "last_seen": "2026-12-16T18:13:46+09:00",
+   "articles": [
+    {
+     "title": "【편도 299,000원부터!】시드니, 브리즈번행 젯스타 항공편 특가 이벤트 12/24 (목) 16:59까지!",
+     "outlet": "젯스타 메일",
+     "url": "https://www.jetstar.com/kr/ko/home#mail-af03bffc6a9806a7",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "【SALE】12/9 (수) 14:00 스타트! 편도 299,000원부터! 시드니, 브리즈번행 젯스타 항공편 특가 이벤트!!",
+     "outlet": "젯스타 메일",
+     "url": "https://www.jetstar.com/kr/ko/home#mail-259726f1d2092881",
+     "published": "2026-12-09"
     }
    ],
    "status": "undated"
@@ -9452,7 +9521,7 @@
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "에어아시아, 전 좌석·전 노선 25% 할인 프로모션",
+   "headline": "에어아시아, 운항 25주년 맞아 전 노선 할인 프로모션…한국발 직항 노선 혜택 확대",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -9465,6 +9534,10 @@
     {
      "origin": null,
      "destination": "인천(ICN)"
+    },
+    {
+     "origin": "한국",
+     "destination": null
     }
    ],
    "regions": [],
@@ -9476,8 +9549,8 @@
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kTUh3TzJZamFMcEcxVmRhVE9WcHh6QWNfZ3RoS0xfMU03MHRLVHpTVkVBT2haeFNjd09ZV3V3YnhtYWJBV2tqeEF1T1MzZ25WTjJWTGxlRVBPTnBEdTl0cjc5SlBpTjcxVHhvY1RSSjg?oc=5"
     },
     "route": {
-     "title": "트래블데일리 요약문: 인천 직항 노선은 물론 에어아시아의 인기 간편 환승 노선까지 모두 아우르는 혜택이며, 여기에 더해 최초 1회…",
-     "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=72854"
+     "title": "에어아시아, 운항 25주년 맞아 전 노선 할인 프로모션…한국발 직항 노선 혜택 확대",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMNkxkaWdfR0RGYlo0ald5SXF3Tm0wSHJyTFNFdXFMZHhFdkx5dTlRTHljM2h4TDdKWE42QzlidVc1X0M2dDB4dzFpY0gtdFFtUzI0YWU0MENKQ2lDeUJwSFJCc1lpanY4bm9ZWE1iby1PRXJz0gFyQVVfeXFMTzBlN2RwSlhrWTNkNE0wb0dHdld5d3NyOTQ2TXZVTDNlTFNDaGdpQ3Y1QU04SnJtWk9JZy1HMmQxOXZqd1FyQVN0MVFzNWNMXzF0SGJXRC1va3N4Qm9pVGxnVXlUNy1ENEEyZDR5X0xDbHNR?oc=5"
     }
    },
    "from_icn": "unknown",
@@ -9486,8 +9559,14 @@
    "first_published": "2026-11-30",
    "last_published": "2026-11-30",
    "first_seen": "2026-11-30T13:18:13+09:00",
-   "last_seen": "2026-11-30T22:17:35+09:00",
+   "last_seen": "2026-12-16T18:13:49+09:00",
    "articles": [
+    {
+     "title": "에어아시아, 운항 25주년 맞아 전 노선 할인 프로모션…한국발 직항 노선 혜택 확대",
+     "outlet": "메가경제",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMNkxkaWdfR0RGYlo0ald5SXF3Tm0wSHJyTFNFdXFMZHhFdkx5dTlRTHljM2h4TDdKWE42QzlidVc1X0M2dDB4dzFpY0gtdFFtUzI0YWU0MENKQ2lDeUJwSFJCc1lpanY4bm9ZWE1iby1PRXJz0gFyQVVfeXFMTzBlN2RwSlhrWTNkNE0wb0dHdld5d3NyOTQ2TXZVTDNlTFNDaGdpQ3Y1QU04SnJtWk9JZy1HMmQxOXZqd1FyQVN0MVFzNWNMXzF0SGJXRC1va3N4Qm9pVGxnVXlUNy1ENEEyZDR5X0xDbHNR?oc=5",
+     "published": "2026-11-30"
+    },
     {
      "title": "에어아시아, 전 좌석·전 노선 25% 할인 프로모션",
      "outlet": "트래블데일리",
