@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:37:59+09:00",
+ "generated_at": "2026-12-17T18:11:43+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -9,20 +9,22 @@
  "baseline_first_seen": "2026-10-15T10:12:09+09:00",
  "stats": {
   "queries": 120,
-  "failed_queries": 0,
-  "rss_items": 2766,
+  "failed_queries": 1,
+  "rss_items": 2699,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 2202,
+  "outlet_failed": 1,
+  "outlet_failed_feeds": [
+   "연합뉴스: RemoteDisconnected"
+  ],
+  "outlet_items": 2043,
   "outlet_new_articles": 0,
-  "outlet_enriched": 0,
+  "outlet_enriched": 1,
   "mail_articles": 14,
   "mail_new_articles": 0,
-  "articles_with_summary": 92,
-  "articles": 1073,
-  "new_articles": 0,
-  "deals": 151
+  "articles_with_summary": 93,
+  "articles": 1076,
+  "new_articles": 3,
+  "deals": 154
  },
  "deals": [
   {
@@ -2191,6 +2193,58 @@
      "outlet": "뉴스와이어",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zckx1M1JyazRjU0UzMkN3Wi03cm1sN0pzYjRiTnhRai03U01tU0NPMzhtYWFuenRyZDRiQ01pN21RRi12TXRTZTVLZGY4aGl0Q2ZyRDdHdFNVMnlQLW40?oc=5",
      "published": "2026-12-10"
+    }
+   ],
+   "status": "live"
+  },
+  {
+   "id": "h-myrealtrip-620d8b1fbe",
+   "airline_id": "h-myrealtrip",
+   "airline": "마이리얼트립",
+   "airlines_mentioned": [
+    "마이리얼트립"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://www.myrealtrip.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "마이리얼트립, 日시코쿠 에히메현 프로모션…항공권·숙소 할인",
+   "sale_start": null,
+   "sale_end": "2027-01-15",
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "싱글리스트 요약문: …찾는 이들이 빠르게 증가하는 가운데 여행 슈퍼앱 마이리얼트립이 겨울여행 프로모션을 내달 15일까지 진행한다.…",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=790612"
+    }
+   },
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-17",
+   "last_published": "2026-12-17",
+   "first_seen": "2026-12-17T18:11:43+09:00",
+   "last_seen": "2026-12-17T18:11:43+09:00",
+   "articles": [
+    {
+     "title": "마이리얼트립, 日시코쿠 에히메현 프로모션…항공권·숙소 할인",
+     "outlet": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Lb3RpY2dZaU02ZjQ3ZUt6SkozNFlQMUcxZS14b2lzNlc1NEV4VE91WFlsNUlSYlo5UGVGd2xlcVhBVEJyRi1ybmlGbkNselZmZTE1M2JzMEVvVjNUUkRUU2xLekowUQ?oc=5",
+     "published": "2026-12-17"
     }
    ],
    "status": "live"
@@ -5037,6 +5091,58 @@
    "status": "undated"
   },
   {
+   "id": "h-nol-2bc3ce8f71",
+   "airline_id": "h-nol",
+   "airline": "놀(야놀자)",
+   "airlines_mentioned": [
+    "놀(야놀자)"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://nol.yanolja.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "현대카드, 여행·여가 특화 'NOL 현대카드' 2종 출시…최대 5% 적립",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "현대카드, 여행·여가 특화 'NOL 현대카드' 2종 출시…최대 5% 적립",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGdFhfSmFZRnFZUXZ0QVM1SkJ0S3NXMnNEVzJJRkZPckYtWTdmeWo5RjZZUGQwN0d0Y1VvMEFqUU1QRnFSUUZ6TzZYRFBqeU1rb0hzWG5mejYzSDZn?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 5%",
+   "verification": "news",
+   "first_published": "2026-12-17",
+   "last_published": "2026-12-17",
+   "first_seen": "2026-12-17T18:11:43+09:00",
+   "last_seen": "2026-12-17T18:11:43+09:00",
+   "articles": [
+    {
+     "title": "현대카드, 여행·여가 특화 'NOL 현대카드' 2종 출시…최대 5% 적립",
+     "outlet": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGdFhfSmFZRnFZUXZ0QVM1SkJ0S3NXMnNEVzJJRkZPckYtWTdmeWo5RjZZUGQwN0d0Y1VvMEFqUU1QRnFSUUZ6TzZYRFBqeU1rb0hzWG5mejYzSDZn?oc=5",
+     "published": "2026-12-17"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-myrealtrip-1672ad6dbe",
    "airline_id": "h-myrealtrip",
    "airline": "마이리얼트립",
@@ -5110,6 +5216,58 @@
      "outlet": "지디넷코리아",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LdGxRQjVzVy1vQUpHVmZRWkYzWHdhelU5U3F6OTZSWnd6OVhzRjNnV3IwR2k1SkpQTEJWRExVODFnY3JtSHZQVk14ZXE2R1lFR2Jrb0tn?oc=5",
      "published": "2026-12-16"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-91b0f00960",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Universal Orlando Offers 30% Off a 5-Night Hotel + Ticket Package",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Universal Orlando Offers 30% Off a 5-Night Hotel + Ticket Package",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0pKYXZySVdhUUd6NDlLQXVrbEZ6VGlIbWlSRWRLdjVqUW5aaEs2UXVJZW10UkxMYmw5d0tPcDdZVkN1QzUycEVHZ3ZJdmtoTF9saG9mdFRVVnk4cFZ3a25CVVBSTmRqelYtelgyMWk1RlZZMk9LblNhU283WFB0ZU1Pa2NCMF9Md21SSjVPeXlVVUE?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "30% 할인",
+   "verification": "news",
+   "first_published": "2026-12-17",
+   "last_published": "2026-12-17",
+   "first_seen": "2026-12-17T18:11:43+09:00",
+   "last_seen": "2026-12-17T18:11:43+09:00",
+   "articles": [
+    {
+     "title": "Universal Orlando Offers 30% Off a 5-Night Hotel + Ticket Package",
+     "outlet": "WDW News Today",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0pKYXZySVdhUUd6NDlLQXVrbEZ6VGlIbWlSRWRLdjVqUW5aaEs2UXVJZW10UkxMYmw5d0tPcDdZVkN1QzUycEVHZ3ZJdmtoTF9saG9mdFRVVnk4cFZ3a25CVVBSTmRqelYtelgyMWk1RlZZMk9LblNhU283WFB0ZU1Pa2NCMF9Md21SSjVPeXlVVUE?oc=5",
+     "published": "2026-12-17"
     }
    ],
    "status": "undated"
