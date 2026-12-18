@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:55:06+09:00",
+ "generated_at": "2026-12-18T18:11:46+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2746,
+  "rss_items": 2706,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2110,
+  "outlet_items": 2026,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 90,
-  "articles": 1016,
-  "new_articles": 0,
-  "deals": 145
+  "articles": 1018,
+  "new_articles": 2,
+  "deals": 146
  },
  "deals": [
   {
@@ -4716,6 +4716,58 @@
      "outlet": "WDW News Today",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0pKYXZySVdhUUd6NDlLQXVrbEZ6VGlIbWlSRWRLdjVqUW5aaEs2UXVJZW10UkxMYmw5d0tPcDdZVkN1QzUycEVHZ3ZJdmtoTF9saG9mdFRVVnk4cFZ3a25CVVBSTmRqelYtelgyMWk1RlZZMk9LblNhU283WFB0ZU1Pa2NCMF9Md21SSjVPeXlVVUE?oc=5",
      "published": "2026-12-17"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-761651bd0c",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "All I Want for Christmas Is a Hotel Confirmation Email—These 5 Deals Up to 30% Off Are Calling My Name",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "All I Want for Christmas Is a Hotel Confirmation Email—These 5 Deals Up to 30% Off Are Calling My Name",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHh6U0ZESVYwR0NjSkdXNUcwdnNwbDNINDFyNFlPRXpfbklQRmZGeHQ5Q3VRZmNSXzYzYUc4UjFObVNBN0lDYmtDVW5vaDU0YzdrRFpFNkFHYlUxMW5weURKVzEyRXl0eFRUMU1XeWdyM2xRcDF1S3k2UEJMaDczRmw4Q0t3Yk1JejE3U202YkQ2Z052eEk3cg?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 30%",
+   "verification": "news",
+   "first_published": "2026-12-18",
+   "last_published": "2026-12-18",
+   "first_seen": "2026-12-18T18:11:46+09:00",
+   "last_seen": "2026-12-18T18:11:46+09:00",
+   "articles": [
+    {
+     "title": "All I Want for Christmas Is a Hotel Confirmation Email—These 5 Deals Up to 30% Off Are Calling My Name",
+     "outlet": "Travel + Leisure",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHh6U0ZESVYwR0NjSkdXNUcwdnNwbDNINDFyNFlPRXpfbklQRmZGeHQ5Q3VRZmNSXzYzYUc4UjFObVNBN0lDYmtDVW5vaDU0YzdrRFpFNkFHYlUxMW5weURKVzEyRXl0eFRUMU1XeWdyM2xRcDF1S3k2UEJMaDczRmw4Q0t3Yk1JejE3U202YkQ2Z052eEk3cg?oc=5",
+     "published": "2026-12-18"
     }
    ],
    "status": "undated"
@@ -10097,7 +10149,7 @@
    "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "Agoda End of Year Sale: up to 15% off hotels, but only until December 14",
+   "headline": "Agoda Christmas Sale: up to 15% off hotels for your festive getaway",
    "sale_start": null,
    "sale_end": "2026-12-14",
    "travel_start": null,
@@ -10112,18 +10164,24 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTBoTkgtUXNfSldrQzgyRWp0RWZ3eHpIdjFhTnFLYUdFRGhzMk8wSXIwT0hFcXEzM2o1bjZTVHJDN1BNaktaMGNHWUtvUHh6SDVnYVpXTTlPOVBpbFlfcjFfbTZ0SjdQV0ZRcFpZZTJyS3VTUVJLcFhCZF9NWWJ6aWlMTk5RdkFqb2FnUks2bzhzZWpkSlNZTnhWdTF3VzE3TUZRMy0zVkxkbHg40gG8AUFVX3lxTE1nSFlYcmN1V05MRlowZVk0akRlTFNzbExtXzN0ekVjSVVFOWNybEFGVXNMY3k5U0hWUjB6RTVoMjhUcGtmVk5SUG5fUng4ZUZqMkFwOVdmX1JUb1JVaVZxVm1QY1FRZzZ6X1ZUcXVjeE1neExSNU11dkdtdGVBRHUxTjJ0cldYajFDN1J1TUZwcHlIVENWVkRXOVlmR2J3Nk1uR2NPeGJtcWRpc2tCX2o4X09DNU9yeVJlZ3pU?oc=5"
     },
     "discount": {
-     "title": "Agoda End of Year Sale: up to 15% off hotels, but only until December 14",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTBoTkgtUXNfSldrQzgyRWp0RWZ3eHpIdjFhTnFLYUdFRGhzMk8wSXIwT0hFcXEzM2o1bjZTVHJDN1BNaktaMGNHWUtvUHh6SDVnYVpXTTlPOVBpbFlfcjFfbTZ0SjdQV0ZRcFpZZTJyS3VTUVJLcFhCZF9NWWJ6aWlMTk5RdkFqb2FnUks2bzhzZWpkSlNZTnhWdTF3VzE3TUZRMy0zVkxkbHg40gG8AUFVX3lxTE1nSFlYcmN1V05MRlowZVk0akRlTFNzbExtXzN0ekVjSVVFOWNybEFGVXNMY3k5U0hWUjB6RTVoMjhUcGtmVk5SUG5fUng4ZUZqMkFwOVdmX1JUb1JVaVZxVm1QY1FRZzZ6X1ZUcXVjeE1neExSNU11dkdtdGVBRHUxTjJ0cldYajFDN1J1TUZwcHlIVENWVkRXOVlmR2J3Nk1uR2NPeGJtcWRpc2tCX2o4X09DNU9yeVJlZ3pU?oc=5"
+     "title": "Agoda Christmas Sale: up to 15% off hotels for your festive getaway",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTXhwa3JsTkV4a3ljZHJxTHFpdC1lU1E0OGRpeHo0ZnBpM3FkU3VXOU94eW1QTVUwZWRldDlFdU11YzJsMk94RDJONG9xYUNNX0NrdGUyQ3JDLXJ1OEhRUVJnZkVCeHdhOEx1aF83WVhWVEJUSEJwVHV5TmdSMnBrclRoVV9fcFNOWHpUOS14dVZ1YzcydlZ2dXlqbWRMUFRVa1kyZjJpONIBtwFBVV95cUxOUTJkaVRQeTRtS0w2UWhhMUZ6eElTd3UzSDVoYm41TWdkTzEzbFFESUxET1FMbnlOYWhMTHptOTNWS1J0QWs4MC1VTUgxcEJfZ0V1eVNuZDN2YnNKMC1fVGhmMzJ5ZlNqXzZBZDN0S3g4dXlPdWZGbFlfbS1JV0h4ZTZsVjBqaDR6VHB2cUhKUXVOLWotLUI0MzhIN0dlaThzWHRUVmtRQTk0dFlsWlozUjdBbXA5Zk0?oc=5"
     }
    },
    "from_icn": null,
    "discount": "최대 15%",
    "verification": "news",
    "first_published": "2026-12-09",
-   "last_published": "2026-12-09",
+   "last_published": "2026-12-18",
    "first_seen": "2026-12-09T22:17:35+09:00",
-   "last_seen": "2026-12-09T22:17:35+09:00",
+   "last_seen": "2026-12-18T18:11:46+09:00",
    "articles": [
+    {
+     "title": "Agoda Christmas Sale: up to 15% off hotels for your festive getaway",
+     "outlet": "Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTXhwa3JsTkV4a3ljZHJxTHFpdC1lU1E0OGRpeHo0ZnBpM3FkU3VXOU94eW1QTVUwZWRldDlFdU11YzJsMk94RDJONG9xYUNNX0NrdGUyQ3JDLXJ1OEhRUVJnZkVCeHdhOEx1aF83WVhWVEJUSEJwVHV5TmdSMnBrclRoVV9fcFNOWHpUOS14dVZ1YzcydlZ2dXlqbWRMUFRVa1kyZjJpONIBtwFBVV95cUxOUTJkaVRQeTRtS0w2UWhhMUZ6eElTd3UzSDVoYm41TWdkTzEzbFFESUxET1FMbnlOYWhMTHptOTNWS1J0QWs4MC1VTUgxcEJfZ0V1eVNuZDN2YnNKMC1fVGhmMzJ5ZlNqXzZBZDN0S3g4dXlPdWZGbFlfbS1JV0h4ZTZsVjBqaDR6VHB2cUhKUXVOLWotLUI0MzhIN0dlaThzWHRUVmtRQTk0dFlsWlozUjdBbXA5Zk0?oc=5",
+     "published": "2026-12-18"
+    },
     {
      "title": "Agoda End of Year Sale: up to 15% off hotels, but only until December 14",
      "outlet": "Gulf News",
