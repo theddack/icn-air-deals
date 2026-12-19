@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:11:45+09:00",
+ "generated_at": "2026-12-19T22:17:53+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,20 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2664,
+  "rss_items": 2687,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 1790,
+  "outlet_failed": 1,
+  "outlet_failed_feeds": [
+   "문화체육관광부: URLError"
+  ],
+  "outlet_items": 1673,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 87,
-  "articles": 1003,
-  "new_articles": 1,
+  "articles": 1006,
+  "new_articles": 3,
   "deals": 137
  },
  "deals": [
@@ -1228,7 +1230,7 @@
    ],
    "agencies": [],
    "event_name": "크리스마스 맞이 미주발 한국행 항공권 할인",
-   "headline": "에어프레미아, 미주발 최대 25% 할인",
+   "headline": "에어프레미아, 성탄 맞이 한국행 항공권 할인",
    "sale_start": "2026-12-07",
    "sale_end": "2026-12-20",
    "travel_start": null,
@@ -1252,18 +1254,24 @@
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05R0NnN2k4WEh0dHZIbDFpa1lfVU10Z3N5bkJ1OWhzVFo0dEx4TWkwUFRIZ3VjeklQY2VlSTlCUWhBWmFnQ25NSHp2Z0I0NE0?oc=5"
     },
     "route": {
-     "title": "에어프레미아, 한국행 항공권 할인 행사",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14VDhRM1BQLVVxMTBQVkp3UXFjc3NqMUgwYlZUUWVhcWV1Rm9laVVpVkgzUElhaF9XLWExT3hZQTc1ZWJGT3VXbWpHdmRDWmVCbzliNXIydTZQaVpwSEp5U05n?oc=5"
+     "title": "에어프레미아, 성탄 맞이 한국행 항공권 할인",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tYmlfSGN4WVc5ODR3ZldXWllSN240U3BXczBmTm0wU0NfTHhsNlhmaDFpQXVza254WGNxbHJFc25HR2htdEtXd0tCTEFXZUNaVjR6Y3VfaWNNTGlpelY0Nm1teEdGZkd6bzV0REt4dzRtTEFXM1E?oc=5"
     }
    },
    "from_icn": "no",
    "discount": "최대 25%",
    "verification": "news",
    "first_published": "2026-12-04",
-   "last_published": "2026-12-08",
+   "last_published": "2026-12-11",
    "first_seen": "2026-12-04T09:19:30+09:00",
-   "last_seen": "2026-12-08T08:18:03+09:00",
+   "last_seen": "2026-12-19T22:17:53+09:00",
    "articles": [
+    {
+     "title": "에어프레미아, 성탄 맞이 한국행 항공권 할인",
+     "outlet": "미주조선일보",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tYmlfSGN4WVc5ODR3ZldXWllSN240U3BXczBmTm0wU0NfTHhsNlhmaDFpQXVza254WGNxbHJFc25HR2htdEtXd0tCTEFXZUNaVjR6Y3VfaWNNTGlpelY0Nm1teEdGZkd6bzV0REt4dzRtTEFXM1E?oc=5",
+     "published": "2026-12-11"
+    },
     {
      "title": "에어프레미아, 미주발 최대 25% 할인",
      "outlet": "애틀랜타 중앙일보",
@@ -3909,64 +3917,6 @@
    "status": "undated"
   },
   {
-   "id": "h-josun-0f1fe43e61",
-   "airline_id": "h-josun",
-   "airline": "조선호텔앤리조트",
-   "airlines_mentioned": [
-    "조선호텔앤리조트"
-   ],
-   "kind": "hotel",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "hotel",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "객실 최대 15%·북경오리 20% 할인…명동 레스케이프 연말 혜택",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "객실 최대 15%·북경오리 20% 할인…명동 레스케이프 연말 혜택",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zVzB6ZElFQTBad2JSM25NTGdOQ2hNR1h3WnE5a25ZeGtickxzTEZLZjRuZjZYMHBPTmx5dUJrTnRYSzREMUU0RHlFMF9XLXlWVDRBbDhsY1c1LW8wZzdvUXlsS3BRV0gxZUNxYw?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 15%",
-   "verification": "news",
-   "first_published": "2026-12-14",
-   "last_published": "2026-12-14",
-   "first_seen": "2026-12-14T09:14:07+09:00",
-   "last_seen": "2026-12-14T13:18:00+09:00",
-   "articles": [
-    {
-     "title": "객실 최대 15%·북경오리 20% 할인…명동 레스케이프 연말 혜택",
-     "outlet": "뉴스탭",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zVzB6ZElFQTBad2JSM25NTGdOQ2hNR1h3WnE5a25ZeGtickxzTEZLZjRuZjZYMHBPTmx5dUJrTnRYSzREMUU0RHlFMF9XLXlWVDRBbDhsY1c1LW8wZzdvUXlsS3BRV0gxZUNxYw?oc=5",
-     "published": "2026-12-14"
-    },
-    {
-     "title": "레스케이프, 연말 고객 감사 프로모션…객실 최대 15% 할인",
-     "outlet": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DOWN5ZzdjS0Q2bW5PSkNPSkRiSmE3VnptZ3oyVG9HQmhzdnpRS2hQNzBNeTdhYldSNnJEQ3VSckJEbzRSb2lOREhYQWlfclVUR3BxelpLeldMQVpod0FF?oc=5",
-     "published": "2026-12-14"
-    }
-   ],
-   "status": "undated"
-  },
-  {
    "id": "h-hanatour-8be6e33177",
    "airline_id": "h-hanatour",
    "airline": "하나투어",
@@ -4477,6 +4427,70 @@
      "outlet": "Travel + Leisure",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHh6U0ZESVYwR0NjSkdXNUcwdnNwbDNINDFyNFlPRXpfbklQRmZGeHQ5Q3VRZmNSXzYzYUc4UjFObVNBN0lDYmtDVW5vaDU0YzdrRFpFNkFHYlUxMW5weURKVzEyRXl0eFRUMU1XeWdyM2xRcDF1S3k2UEJMaDczRmw4Q0t3Yk1JejE3U202YkQ2Z052eEk3cg?oc=5",
      "published": "2026-12-18"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-josun-0f1fe43e61",
+   "airline_id": "h-josun",
+   "airline": "조선호텔앤리조트",
+   "airlines_mentioned": [
+    "조선호텔앤리조트"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "레스케이프, 연말 고객 감사 프로모션…객실 최대 15%",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "레스케이프, 연말 고객 감사 프로모션…객실 최대 15%",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOb1F3UmNLQ1NMUnBSTlFOVkl5VDR3aFdTQUE2WlZnSi1ESTJzQVFtbkJCaThET0dxTXlrMGZNMWNXVWJPSm9GY19EWFM?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 15%",
+   "verification": "news",
+   "first_published": "2026-12-14",
+   "last_published": "2026-12-19",
+   "first_seen": "2026-12-14T09:14:07+09:00",
+   "last_seen": "2026-12-19T22:17:53+09:00",
+   "articles": [
+    {
+     "title": "레스케이프, 연말 고객 감사 프로모션…객실 최대 15%",
+     "outlet": "브런치",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOb1F3UmNLQ1NMUnBSTlFOVkl5VDR3aFdTQUE2WlZnSi1ESTJzQVFtbkJCaThET0dxTXlrMGZNMWNXVWJPSm9GY19EWFM?oc=5",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "객실 최대 15%·북경오리 20% 할인…명동 레스케이프 연말 혜택",
+     "outlet": "뉴스탭",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zVzB6ZElFQTBad2JSM25NTGdOQ2hNR1h3WnE5a25ZeGtickxzTEZLZjRuZjZYMHBPTmx5dUJrTnRYSzREMUU0RHlFMF9XLXlWVDRBbDhsY1c1LW8wZzdvUXlsS3BRV0gxZUNxYw?oc=5",
+     "published": "2026-12-14"
+    },
+    {
+     "title": "레스케이프, 연말 고객 감사 프로모션…객실 최대 15% 할인",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DOWN5ZzdjS0Q2bW5PSkNPSkRiSmE3VnptZ3oyVG9HQmhzdnpRS2hQNzBNeTdhYldSNnJEQ3VSckJEbzRSb2lOREhYQWlfclVUR3BxelpLeldMQVpod0FF?oc=5",
+     "published": "2026-12-14"
     }
    ],
    "status": "undated"
@@ -9651,8 +9665,8 @@
     "WE"
    ],
    "agencies": [],
-   "event_name": null,
-   "headline": "파라타항공, 21일 양양~상하이 신규 취항…항공권 5만원 할인",
+   "event_name": "항공권 할인",
+   "headline": "파라타항공, 양양∼상하이 첫 취항 ‘항공권 할인’",
    "sale_start": null,
    "sale_end": "2026-12-18",
    "travel_start": "2026-12-21",
@@ -9676,8 +9690,8 @@
      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=511575"
     },
     "route": {
-     "title": "파라타항공, 21일 양양~상하이 신규 취항…항공권 5만원 할인",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OWHpIM1gwOUctamhnUjg4dGM2YWRnUllfTHI3SFpKZ3hQMTVZamE5dWRlVzNkZVJTTVpneEUzeTN5bTN5cWRsM0JwTTdfanM1MVRBUXdn?oc=5"
+     "title": "파라타항공, 양양∼상하이 첫 취항 ‘항공권 할인’",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qaEtlZVZURl9LZWJCdGg5MWdnX1hKLVVudjR1bzRfbmpCel85bEprNldyd2NYUm41X2FpVHE2bVFMdGVIUl9oZVNncUYtTHlIclVfVnlVeVNLZUU?oc=5"
     }
    },
    "from_icn": "no",
@@ -9686,8 +9700,14 @@
    "first_published": "2026-12-07",
    "last_published": "2026-12-08",
    "first_seen": "2026-12-07T13:17:31+09:00",
-   "last_seen": "2026-12-16T13:17:29+09:00",
+   "last_seen": "2026-12-19T22:17:53+09:00",
    "articles": [
+    {
+     "title": "파라타항공, 양양∼상하이 첫 취항 ‘항공권 할인’",
+     "outlet": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qaEtlZVZURl9LZWJCdGg5MWdnX1hKLVVudjR1bzRfbmpCel85bEprNldyd2NYUm41X2FpVHE2bVFMdGVIUl9oZVNncUYtTHlIclVfVnlVeVNLZUU?oc=5",
+     "published": "2026-12-08"
+    },
     {
      "title": "파라타항공, 21일 양양~상하이 신규 취항…항공권 5만원 할인",
      "outlet": "와우투데이",
