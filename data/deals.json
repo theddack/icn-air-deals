@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:56:54+09:00",
+ "generated_at": "2026-12-19T09:14:10+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -9,20 +9,20 @@
  "baseline_first_seen": "2026-10-15T10:12:09+09:00",
  "stats": {
   "queries": 120,
-  "failed_queries": 1,
-  "rss_items": 2693,
+  "failed_queries": 0,
+  "rss_items": 2713,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1827,
+  "outlet_items": 1839,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 87,
-  "articles": 1001,
-  "new_articles": 0,
-  "deals": 136
+  "articles": 1002,
+  "new_articles": 1,
+  "deals": 137
  },
  "deals": [
   {
@@ -1804,6 +1804,60 @@
      "outlet": "한국면세뉴스",
      "url": "http://www.kdfnews.com/news/articleView.html?idxno=191791",
      "published": "2026-12-03"
+    }
+   ],
+   "status": "live"
+  },
+  {
+   "id": "h-agoda-a073b4d0e7",
+   "airline_id": "h-agoda",
+   "airline": "아고다",
+   "airlines_mentioned": [
+    "아고다"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://www.agoda.com/ko-kr/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "유후인 호텔 할인코드 12월 | 아고다 할인코드 료칸 TOP3, 5성급 2박 67,262원 실측 (12월 31일까지)",
+   "sale_start": null,
+   "sale_end": "2026-12-31",
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [
+    "연박"
+   ],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "유후인 호텔 할인코드 12월 | 아고다 할인코드 료칸 TOP3, 5성급 2박 67,262원 실측 (12월 31일까지)",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4xNmlrUEFmTHVwUmVPUW5EU0Z1bjhRMFdkWHpTZkNURnM3MlgzaXJUSU50YmtPM3N1X2NpMjhEQzdwUQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-18",
+   "last_published": "2026-12-18",
+   "first_seen": "2026-12-19T09:14:10+09:00",
+   "last_seen": "2026-12-19T09:14:10+09:00",
+   "articles": [
+    {
+     "title": "유후인 호텔 할인코드 12월 | 아고다 할인코드 료칸 TOP3, 5성급 2박 67,262원 실측 (12월 31일까지)",
+     "outlet": "YouTube",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE4xNmlrUEFmTHVwUmVPUW5EU0Z1bjhRMFdkWHpTZkNURnM3MlgzaXJUSU50YmtPM3N1X2NpMjhEQzdwUQ?oc=5",
+     "published": "2026-12-18"
     }
    ],
    "status": "live"
