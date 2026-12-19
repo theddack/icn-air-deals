@@ -7589,13 +7589,25 @@
    "kinds": {
     "new": "2026-11-29"
    }
+  },
+  "h-agoda-a073b4d0e7": {
+   "info": {
+    "airline": "h-agoda",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-31",
+    "dests": [],
+    "last": "2026-12-18",
+    "urls": [
+     "a073b4d0e7"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-19"
+   }
   }
  },
  "slots": {
-  "2026-12-11": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-12": {
    "morning": "sent",
    "evening": "sent"
@@ -7623,18 +7635,21 @@
   "2026-12-18": {
    "morning": "empty",
    "evening": "sent"
+  },
+  "2026-12-19": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-19T01:06:44+09:00",
- "drops_day": "2026-12-18",
+ "saved_at": "2026-12-19T09:21:17+09:00",
+ "drops_day": "2026-12-19",
  "drops": {
   "SGN": {
    "price": 379000,
    "date": "2026-12-03"
   },
   "VTE": {
-   "price": 388480,
-   "date": "2026-12-08"
+   "price": 348480,
+   "date": "2026-12-19"
   },
   "CEB": {
    "price": 299900,
