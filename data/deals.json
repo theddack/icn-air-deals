@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:14:13+09:00",
+ "generated_at": "2026-12-20T09:20:11+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,7 +10,7 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2694,
+  "rss_items": 2723,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
@@ -20,9 +20,9 @@
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 87,
-  "articles": 998,
-  "new_articles": 3,
-  "deals": 139
+  "articles": 1002,
+  "new_articles": 4,
+  "deals": 141
  },
  "deals": [
   {
@@ -4479,6 +4479,60 @@
    "status": "undated"
   },
   {
+   "id": "h-other-5970f0a8d9",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Best Black Friday Caribbean Hotel Deals 2026: Save up to 65%",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "카리브"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Best Black Friday Caribbean Hotel Deals 2026: Save up to 65%",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mdm9kcmkteUV1UlNod2s3RTNjdmlNQnZGVkg0LXUtQjFxcngzb2tzVzNRN21BZHBDR0ZpZ25Cd1dEQ01uc24xZlJ4bU96M2ROUjhXaVFjZlN3SUtTUHpWRlZod3d6b3lnWTA0R3hUeDVTbDUzdDBXNXBMOA?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 65%",
+   "verification": "news",
+   "first_published": "2026-12-18",
+   "last_published": "2026-12-18",
+   "first_seen": "2026-12-20T09:20:11+09:00",
+   "last_seen": "2026-12-20T09:20:11+09:00",
+   "articles": [
+    {
+     "title": "Best Black Friday Caribbean Hotel Deals 2026: Save up to 65%",
+     "outlet": "Upgraded Points",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mdm9kcmkteUV1UlNod2s3RTNjdmlNQnZGVkg0LXUtQjFxcngzb2tzVzNRN21BZHBDR0ZpZ25Cd1dEQ01uc24xZlJ4bU96M2ROUjhXaVFjZlN3SUtTUHpWRlZod3d6b3lnWTA0R3hUeDVTbDUzdDBXNXBMOA?oc=5",
+     "published": "2026-12-18"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "airseoul-9d15552b31",
    "airline_id": "airseoul",
    "airline": "에어서울",
@@ -8081,6 +8135,58 @@
      "title": "Capital One Travel Tuesday offers: Up to 30% off hotels, flight + stay packages, & more",
      "outlet": "Frequent Miler",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHdweGlENEFLT1VUNDVaQmJ6VlYtRkp3dmRmekdFSE9xcmJRX1llVzk1RjE5TzBwakozbU5WM2RpcWg3SlQzNUZhdjBMWl9ERzRCTjBSWlMyemNJOGNQNGQ1NzdXdk9NMkE0OXdOVWlIS1JRcHdMX2pmRVk1MjdSUXh5VzNsb0ZRRl9POGFoMUFKUl92d1F0Wjg4NVVxclFPRk5ubXpCMzlaQQ?oc=5",
+     "published": "2026-12-01"
+    }
+   ],
+   "status": "stale"
+  },
+  {
+   "id": "h-other-a3223936f8",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Your PTO is calling: Travel Tuesday hotel deals include up to 65% off luxury resorts",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Your PTO is calling: Travel Tuesday hotel deals include up to 65% off luxury resorts",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWGZTQmNVS2RnWkFMYWtGV0NhdlJ0OC1jaDdsZTJTZmJ1bndmWW5yaUQ1TnRzbC15VV81T0ViWHRLYlRQdVV3aGppZG1TZUlJSjBBRjFoTmJwZnp2N3RPSFBieHBvZ2dZb3M5X1R4U0ZFQjdMNkVnMm9RQ05zd1lnMXl3cHExc2pJUWI2QTBNT0trR0lpTTdQTnZXaDM4bkxkTnpXNFFUNlp1Ul9YNTZFZQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 65%",
+   "verification": "news",
+   "first_published": "2026-12-01",
+   "last_published": "2026-12-01",
+   "first_seen": "2026-12-20T09:20:11+09:00",
+   "last_seen": "2026-12-20T09:20:11+09:00",
+   "articles": [
+    {
+     "title": "Your PTO is calling: Travel Tuesday hotel deals include up to 65% off luxury resorts",
+     "outlet": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWGZTQmNVS2RnWkFMYWtGV0NhdlJ0OC1jaDdsZTJTZmJ1bndmWW5yaUQ1TnRzbC15VV81T0ViWHRLYlRQdVV3aGppZG1TZUlJSjBBRjFoTmJwZnp2N3RPSFBieHBvZ2dZb3M5X1R4U0ZFQjdMNkVnMm9RQ05zd1lnMXl3cHExc2pJUWI2QTBNT0trR0lpTTdQTnZXaDM4bkxkTnpXNFFUNlp1Ul9YNTZFZQ?oc=5",
      "published": "2026-12-01"
     }
    ],
