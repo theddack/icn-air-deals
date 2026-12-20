@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:11:29+09:00",
+ "generated_at": "2026-12-20T09:14:13+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,21 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2686,
+  "rss_items": 2694,
   "outlet_feeds": 29,
-  "outlet_failed": 1,
-  "outlet_failed_feeds": [
-   "문화체육관광부: URLError"
-  ],
-  "outlet_items": 1561,
+  "outlet_failed": 0,
+  "outlet_failed_feeds": [],
+  "outlet_items": 1607,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 87,
-  "articles": 995,
-  "new_articles": 0,
-  "deals": 136
+  "articles": 998,
+  "new_articles": 3,
+  "deals": 139
  },
  "deals": [
   {
@@ -4380,6 +4378,55 @@
    "status": "undated"
   },
   {
+   "id": "h-modetour-e7134c775f",
+   "airline_id": "h-modetour",
+   "airline": "모두투어",
+   "airlines_mentioned": [
+    "모두투어"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": "https://www.modetour.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "모두투어, 노쇼핑 발표 후 중국 예약 24.3%↑…테마여행 확대",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "중국"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-18",
+   "last_published": "2026-12-18",
+   "first_seen": "2026-12-20T09:14:13+09:00",
+   "last_seen": "2026-12-20T09:14:13+09:00",
+   "articles": [
+    {
+     "title": "모두투어, 노쇼핑 발표 후 중국 예약 24.3%↑…테마여행 확대",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pVzlMQ1E2b0M4em5aM1VMdFB1NUc4aGJCc2JJLXRMVk5Ya2xTTkZOUVhKOGhZckZxdUlKazJKVkdLOUV3aWhRWDZKdnZHYlpTbldOcXVHb0ZFSk5Cb3A2Yg?oc=5",
+     "published": "2026-12-18"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-other-761651bd0c",
    "airline_id": "h-other",
    "airline": "브랜드 미확인",
@@ -4427,6 +4474,55 @@
      "outlet": "Travel + Leisure",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHh6U0ZESVYwR0NjSkdXNUcwdnNwbDNINDFyNFlPRXpfbklQRmZGeHQ5Q3VRZmNSXzYzYUc4UjFObVNBN0lDYmtDVW5vaDU0YzdrRFpFNkFHYlUxMW5weURKVzEyRXl0eFRUMU1XeWdyM2xRcDF1S3k2UEJMaDczRmw4Q0t3Yk1JejE3U202YkQ2Z052eEk3cg?oc=5",
      "published": "2026-12-18"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "airseoul-9d15552b31",
+   "airline_id": "airseoul",
+   "airline": "에어서울",
+   "airlines_mentioned": [
+    "에어서울"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "domestic",
+   "route": "domestic",
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "domestic",
+   "official_url": "https://flyairseoul.com/",
+   "iata": [
+    "RS"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "에어서울, 국내선 모든 노선 할인 이",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": "no",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-19",
+   "last_published": "2026-12-19",
+   "first_seen": "2026-12-20T09:14:13+09:00",
+   "last_seen": "2026-12-20T09:14:13+09:00",
+   "articles": [
+    {
+     "title": "에어서울, 국내선 모든 노선 할인 이",
+     "outlet": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Rcm05MVpfQ2tYZWFVTE5JX04tcndkclF1ZmJLbzAxMlByenJlRFQ2QjQ3anZnYkxyZzNwY0FBTzhuV0pyS3VoSnlVSGtSY3F5c3ZiZmVVYWxyZjNzUlhtaWpjVnpjbmE5?oc=5",
+     "published": "2026-12-19"
     }
    ],
    "status": "undated"
@@ -4491,6 +4587,55 @@
      "outlet": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DOWN5ZzdjS0Q2bW5PSkNPSkRiSmE3VnptZ3oyVG9HQmhzdnpRS2hQNzBNeTdhYldSNnJEQ3VSckJEbzRSb2lOREhYQWlfclVUR3BxelpLeldMQVpod0FF?oc=5",
      "published": "2026-12-14"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "jejuair-aebab89446",
+   "airline_id": "jejuair",
+   "airline": "제주항공",
+   "airlines_mentioned": [
+    "제주항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.jejuair.net/",
+   "iata": [
+    "7C"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "[하늘길] 12월 4주, 연말 마지막 항공권 할인…제주항공 외 2가지 항공",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-20",
+   "last_published": "2026-12-20",
+   "first_seen": "2026-12-20T09:14:13+09:00",
+   "last_seen": "2026-12-20T09:14:13+09:00",
+   "articles": [
+    {
+     "title": "[하늘길] 12월 4주, 연말 마지막 항공권 할인…제주항공 외 2가지 항공",
+     "outlet": "신아일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Fb0x5LXRfYzVlZ3JxNkJCSFRCYXZsTGo5RDVLY0lsYUYzWjFTLWpmTFl2NHA0WFcwTzJMN1otd0hsOWoycWlManlZVUJlZXQ4dDJLaW1nUTI0Vm1odGtCLXBHZVJSc2FGamh6R01yUmg?oc=5",
+     "published": "2026-12-20"
     }
    ],
    "status": "undated"
