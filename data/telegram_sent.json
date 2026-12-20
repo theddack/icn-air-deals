@@ -7605,13 +7605,41 @@
    "kinds": {
     "new": "2026-12-19"
    }
+  },
+  "h-modetour-e7134c775f": {
+   "info": {
+    "airline": "h-modetour",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-18",
+    "urls": [
+     "e7134c775f"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-20"
+   }
+  },
+  "jejuair-aebab89446": {
+   "info": {
+    "airline": "jejuair",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-20",
+    "urls": [
+     "aebab89446"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-20"
+   }
   }
  },
  "slots": {
-  "2026-12-12": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-13": {
    "morning": "sent",
    "evening": "sent"
@@ -7639,10 +7667,13 @@
   "2026-12-19": {
    "morning": "sent",
    "evening": "empty"
+  },
+  "2026-12-20": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-19T18:19:38+09:00",
- "drops_day": "2026-12-19",
+ "saved_at": "2026-12-20T09:20:11+09:00",
+ "drops_day": "2026-12-20",
  "drops": {
   "SGN": {
    "price": 379000,
@@ -7691,6 +7722,10 @@
   "BKK": {
    "price": 454400,
    "date": "2026-12-17"
+  },
+  "HAN": {
+   "price": 299000,
+   "date": "2026-12-20"
   }
  },
  "weekly": "2026-12-13",
