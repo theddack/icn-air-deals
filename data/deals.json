@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:39:20+09:00",
+ "generated_at": "2026-12-20T18:11:48+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,20 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2702,
+  "rss_items": 2664,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 1713,
+  "outlet_failed": 1,
+  "outlet_failed_feeds": [
+   "문화체육관광부: URLError"
+  ],
+  "outlet_items": 1658,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 87,
-  "articles": 1002,
-  "new_articles": 0,
+  "articles": 1003,
+  "new_articles": 1,
   "deals": 141
  },
  "deals": [
@@ -1687,13 +1689,19 @@
    "first_published": "2026-12-15",
    "last_published": "2026-12-16",
    "first_seen": "2026-12-15T09:14:02+09:00",
-   "last_seen": "2026-12-16T22:17:32+09:00",
+   "last_seen": "2026-12-20T18:11:48+09:00",
    "articles": [
     {
      "title": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
      "outlet": "www.hidomin.com",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SUU5XMnQyV0NZZVIyTzFjSHVnaGp2OFJCbXkzeFptV1B3aUNmVHdJZGNob0x2T181RHZrT0xZbi1HRThmZGVvWEkxdXk3VXJIbFMzaHVGWDJ3SGFJLUJ4Z3RqSVJaRDNmeGc?oc=5",
      "published": "2026-12-16"
+    },
+    {
+     "title": "트리니티항공, 지역 공항 수요 확보 나서···5개 공항 출발 노선 할인",
+     "outlet": "뉴스프리존",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KN3FSdF9jb1Y0dTRVeUNPMEF2RGd5YnYzcVVXQ3BmTzV3bWUxWmZ1WURYS2RCVUp5alY1OXpJNkFEREVmYWRPNnBILS1DekR1amZHbmg1M1JOLTRYVWNoc3NKcUZIZ01Ya0VpNEd2M0JLeFnSAXdBVV95cUxNSXR4YWpuUzdxUmdPVEUwNWU0VlIwZTJGVWZCYkpWTnlnOGxJUmp4Uzd5alBrM0EyUDJMLUptOTJaejllQk9jcTlmMHNidC1tZWU3N2NwSlhVNk5OWUd2elVxbk9YdFVjYWxUcG1GWGVfZ3JqcXhyaw?oc=5",
+     "published": "2026-12-15"
     },
     {
      "title": "“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인",
