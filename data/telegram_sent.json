@@ -7637,6 +7637,22 @@
    "kinds": {
     "new": "2026-12-20"
    }
+  },
+  "h-other-5970f0a8d9": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-18",
+    "urls": [
+     "5970f0a8d9"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-20"
+   }
   }
  },
  "slots": {
@@ -7669,10 +7685,11 @@
    "evening": "empty"
   },
   "2026-12-20": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-20T09:20:11+09:00",
+ "saved_at": "2026-12-20T18:20:55+09:00",
  "drops_day": "2026-12-20",
  "drops": {
   "SGN": {
@@ -7728,6 +7745,6 @@
    "date": "2026-12-20"
   }
  },
- "weekly": "2026-12-13",
+ "weekly": "2026-12-20",
  "admin_failed": "2026-12-19"
 }
