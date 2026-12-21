@@ -3744,23 +3744,6 @@
     "new": "2026-11-18"
    }
   },
-  "h-hilton-76f38819c8": {
-   "info": {
-    "airline": "h-hilton",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-22",
-    "dests": [],
-    "last": "2026-11-13",
-    "urls": [
-     "76f38819c8",
-     "c6f7900de8"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-13"
-   }
-  },
   "h-other-c4088bf9e9": {
    "info": {
     "airline": "h-other",
@@ -7670,6 +7653,74 @@
    "kinds": {
     "new": "2026-12-21"
    }
+  },
+  "h-hilton-76f38819c8": {
+   "info": {
+    "airline": "h-hilton",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-22",
+    "dests": [],
+    "last": "2026-11-27",
+    "urls": [
+     "76f38819c8",
+     "9980053e35",
+     "c6f7900de8",
+     "fdc35279e7"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-13",
+    "closing_tomorrow": "2026-12-21"
+   }
+  },
+  "h-lotte-92b1b2a42e": {
+   "info": {
+    "airline": "h-lotte",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-21",
+    "urls": [
+     "92b1b2a42e"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-21"
+   }
+  },
+  "h-tripcom-d099e5ad54": {
+   "info": {
+    "airline": "h-tripcom",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-21",
+    "urls": [
+     "d099e5ad54"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-21"
+   }
+  },
+  "h-other-74a4a8ddc6": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-21",
+    "urls": [
+     "74a4a8ddc6"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-21"
+   }
   }
  },
  "slots": {
@@ -7702,10 +7753,11 @@
    "evening": "sent"
   },
   "2026-12-21": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-21T09:22:06+09:00",
+ "saved_at": "2026-12-21T18:21:17+09:00",
  "drops_day": "2026-12-21",
  "drops": {
   "SGN": {
