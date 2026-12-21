@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:23:26+09:00",
+ "generated_at": "2026-12-21T15:19:48+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2725,
+  "rss_items": 2705,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1956,
+  "outlet_items": 2025,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 12,
   "mail_new_articles": 0,
   "articles_with_summary": 86,
-  "articles": 995,
+  "articles": 996,
   "new_articles": 1,
-  "deals": 135
+  "deals": 136
  },
  "deals": [
   {
@@ -4700,6 +4700,53 @@
      "title": "서울 다음엔 어디로… 트립닷컴 한국행 캠페인서 서울 밖 호텔 예약 88%↑",
      "outlet": "한국면세뉴스",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Xc0dWVTh0cm1hQXNBWTdSVTd4RlpCVUlROUlmOC1uQzhaY3prTDhoV3g2Y0tCWXV5WWluQUF1VXpLV1MwMHgwOC1KT2hwVmtad0tlczhrOXVNSEpJVjhacmVRT21HZ055Wmc?oc=5",
+     "published": "2026-12-21"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-74a4a8ddc6",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "[MONEY] 연말연시 해외여행객 잡는 금융권…환전부터 숙박·쇼핑 할인까지",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-21",
+   "last_published": "2026-12-21",
+   "first_seen": "2026-12-21T15:19:48+09:00",
+   "last_seen": "2026-12-21T15:19:48+09:00",
+   "articles": [
+    {
+     "title": "[MONEY] 연말연시 해외여행객 잡는 금융권…환전부터 숙박·쇼핑 할인까지",
+     "outlet": "세계비즈",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11WG4zV2VwYjZnbnRwbUpTWnFEZ21VOF9KUkhGMzc2Nm1kWU9rQmppS0JLVUFKSVJuWXRJVTU4dkdrTzZtbjRuQ0V4dVFOZUlpV2JaaENfQQ?oc=5",
      "published": "2026-12-21"
     }
    ],
