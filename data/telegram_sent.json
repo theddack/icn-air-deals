@@ -7653,13 +7653,26 @@
    "kinds": {
     "new": "2026-12-20"
    }
+  },
+  "h-yeogi-4a13dbacce": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-21",
+    "urls": [
+     "16e18f82e8",
+     "4a13dbacce"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-21"
+   }
   }
  },
  "slots": {
-  "2026-12-13": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-14": {
    "morning": "sent",
    "evening": "sent"
@@ -7687,10 +7700,13 @@
   "2026-12-20": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-21": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-20T18:20:55+09:00",
- "drops_day": "2026-12-20",
+ "saved_at": "2026-12-21T09:22:06+09:00",
+ "drops_day": "2026-12-21",
  "drops": {
   "SGN": {
    "price": 379000,
