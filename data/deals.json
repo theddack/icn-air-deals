@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:21:55+09:00",
+ "generated_at": "2026-12-21T13:17:34+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2643,
+  "rss_items": 2691,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1718,
+  "outlet_items": 1954,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 12,
   "mail_new_articles": 0,
   "articles_with_summary": 86,
-  "articles": 991,
-  "new_articles": 0,
-  "deals": 133
+  "articles": 994,
+  "new_articles": 3,
+  "deals": 135
  },
  "deals": [
   {
@@ -4581,7 +4581,7 @@
    "first_published": "2026-12-21",
    "last_published": "2026-12-21",
    "first_seen": "2026-12-21T09:14:27+09:00",
-   "last_seen": "2026-12-21T09:14:27+09:00",
+   "last_seen": "2026-12-21T13:17:34+09:00",
    "articles": [
     {
      "title": "엔저에 소도시 공략 가속…여기어때, 오카야마 항공·숙소 할인",
@@ -4590,9 +4590,116 @@
      "published": "2026-12-21"
     },
     {
+     "title": "여기어때, 엔저 겨냥 오카야마 프로모션…숙소 최대 6만4,000원 할인",
+     "outlet": "공감신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91czdyNk9MUlNQMW1ZbW9qcHY2U3ZyRjRTZnQ1b0tiQXlxYWQwb05lY0oyZnBzZXFVS2pHRDRlc2ZRRmI5eEx2dE5SVXJyMUZ4dEtXN2swUjUyNmdwZ0ZWTlBBa1VPVWZP?oc=5",
+     "published": "2026-12-21"
+    },
+    {
      "title": "\"오사카에서 오카야마로\"…여기어때, 소도시 여행 할인",
      "outlet": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qbnpFUzl3NkJ1dG5vY1BNdnROZ29RY1ktZ2VDdDM5enM4WHNPaWhSYVlzV0xiS1ptRG8ta1lMUEtxd0tJOHZqcFdhS0Z4SktWOWxBUVBrSmtKOUJndmhCOQ?oc=5",
+     "published": "2026-12-21"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-lotte-92b1b2a42e",
+   "airline_id": "h-lotte",
+   "airline": "롯데호텔",
+   "airlines_mentioned": [
+    "롯데호텔"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "롯데호텔앤리조트 미셸 들라크루아 전시 연계 객실 상품 내놔, 투숙객에 관람료 30% 할인 혜택",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "롯데호텔앤리조트 미셸 들라크루아 전시 연계 객실 상품 내놔, 투숙객에 관람료 30% 할인 혜택",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBud3paV0hna3hvNXdvbWpGb1Q3VFBGZTVtaDMtd3lBM0RlRDB5TWt2OVdEVjYyc0EzLU4zc1I2dUx5VEdvMGRqcGdjRkVtWFZ4SklObzFxbjU3Q3JseGRxODg4bFE5MUF2ejQtSlZ0NTBsZlk?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "30% 할인",
+   "verification": "news",
+   "first_published": "2026-12-21",
+   "last_published": "2026-12-21",
+   "first_seen": "2026-12-21T13:17:34+09:00",
+   "last_seen": "2026-12-21T13:17:34+09:00",
+   "articles": [
+    {
+     "title": "롯데호텔앤리조트 미셸 들라크루아 전시 연계 객실 상품 내놔, 투숙객에 관람료 30% 할인 혜택",
+     "outlet": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBud3paV0hna3hvNXdvbWpGb1Q3VFBGZTVtaDMtd3lBM0RlRDB5TWt2OVdEVjYyc0EzLU4zc1I2dUx5VEdvMGRqcGdjRkVtWFZ4SklObzFxbjU3Q3JseGRxODg4bFE5MUF2ejQtSlZ0NTBsZlk?oc=5",
+     "published": "2026-12-21"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-tripcom-d099e5ad54",
+   "airline_id": "h-tripcom",
+   "airline": "트립닷컴",
+   "airlines_mentioned": [
+    "트립닷컴"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "domestic",
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://kr.trip.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "서울 다음엔 어디로… 트립닷컴 한국행 캠페인서 서울 밖 호텔 예약 88%↑",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "서울"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-21",
+   "last_published": "2026-12-21",
+   "first_seen": "2026-12-21T13:17:34+09:00",
+   "last_seen": "2026-12-21T13:17:34+09:00",
+   "articles": [
+    {
+     "title": "서울 다음엔 어디로… 트립닷컴 한국행 캠페인서 서울 밖 호텔 예약 88%↑",
+     "outlet": "한국면세뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Xc0dWVTh0cm1hQXNBWTdSVTd4RlpCVUlROUlmOC1uQzhaY3prTDhoV3g2Y0tCWXV5WWluQUF1VXpLV1MwMHgwOC1KT2hwVmtad0tlczhrOXVNSEpJVjhacmVRT21HZ055Wmc?oc=5",
      "published": "2026-12-21"
     }
    ],
