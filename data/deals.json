@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:26:37+09:00",
+ "generated_at": "2026-12-21T09:14:27+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,21 +10,21 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2683,
+  "rss_items": 2646,
   "outlet_feeds": 29,
   "outlet_failed": 1,
   "outlet_failed_feeds": [
    "문화체육관광부: URLError"
   ],
-  "outlet_items": 1522,
+  "outlet_items": 1696,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 12,
   "mail_new_articles": 0,
   "articles_with_summary": 86,
-  "articles": 989,
-  "new_articles": 0,
-  "deals": 132
+  "articles": 991,
+  "new_articles": 2,
+  "deals": 133
  },
  "deals": [
   {
@@ -4541,6 +4541,61 @@
      "outlet": "신아일보",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Fb0x5LXRfYzVlZ3JxNkJCSFRCYXZsTGo5RDVLY0lsYUYzWjFTLWpmTFl2NHA0WFcwTzJMN1otd0hsOWoycWlManlZVUJlZXQ4dDJLaW1nUTI0Vm1odGtCLXBHZVJSc2FGamh6R01yUmg?oc=5",
      "published": "2026-12-20"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-yeogi-4a13dbacce",
+   "airline_id": "h-yeogi",
+   "airline": "여기어때",
+   "airlines_mentioned": [
+    "여기어때"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": "https://www.yeogi.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "엔저에 소도시 공략 가속…여기어때, 오카야마 항공·숙소 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "오사카"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-21",
+   "last_published": "2026-12-21",
+   "first_seen": "2026-12-21T09:14:27+09:00",
+   "last_seen": "2026-12-21T09:14:27+09:00",
+   "articles": [
+    {
+     "title": "엔저에 소도시 공략 가속…여기어때, 오카야마 항공·숙소 할인",
+     "outlet": "데일리안",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQjlGa2RRVjI3b0dxMzRSV0JHTlh6YUJmQnR6cHNjQlI2M0F6RW1YdFpfU09DY0xmbGlmLTNUSEJYbVg4M0FwUTloTmZReThvNENNREgyWjJTLU52NFZjSUl6RVJGZ1ZUSkZYUG1jQXozellmdVlVYWc4OENDUGJwMHJzekwzaE1QRTVoVHRuQjBtZmJjamZyb1F6ZVNYMkh5UVhva1hKOVRZby1VX3RQektqLUd6VENVOU1OUl9PczdwMXN5OHBkTVVfeDBJMTJWaEcwSzE5Rm5sbElWSjJxaVZSUzRPNzhEYW93UHJSYmlBbTdJbWViNEhsR09BeC1LY3ZlME5vQ1JvRHJqMjdwcjhBYng0UzZNVmFqRzFDOG9Dazg?oc=5",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "\"오사카에서 오카야마로\"…여기어때, 소도시 여행 할인",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qbnpFUzl3NkJ1dG5vY1BNdnROZ29RY1ktZ2VDdDM5enM4WHNPaWhSYVlzV0xiS1ptRG8ta1lMUEtxd0tJOHZqcFdhS0Z4SktWOWxBUVBrSmtKOUJndmhCOQ?oc=5",
+     "published": "2026-12-21"
     }
    ],
    "status": "undated"
