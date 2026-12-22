@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:26:19+09:00",
+ "generated_at": "2026-12-22T16:02:53+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2688,
+  "rss_items": 2737,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2173,
+  "outlet_items": 2125,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 85,
-  "articles": 971,
-  "new_articles": 0,
-  "deals": 137
+  "articles": 978,
+  "new_articles": 7,
+  "deals": 141
  },
  "deals": [
   {
@@ -4803,7 +4803,56 @@
    "status": "undated"
   },
   {
-   "id": "h-lotte-2723b9273b",
+   "id": "multi-176b913c83",
+   "airline_id": "multi",
+   "airline": "여러 브랜드",
+   "airlines_mentioned": [
+    "롯데호텔",
+    "한화리조트",
+    "이랜드파크"
+   ],
+   "kind": "mixed",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "롯데리조트·한화호텔앤드리조트·이랜드파크, 객실 할인·미식으로 겨울 여행객 공략",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-22T16:02:53+09:00",
+   "last_seen": "2026-12-22T16:02:53+09:00",
+   "articles": [
+    {
+     "title": "롯데리조트·한화호텔앤드리조트·이랜드파크, 객실 할인·미식으로 겨울 여행객 공략",
+     "outlet": "토요경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XcUhoamlmWFBGUmM5LTYwa043Z2duOE1oOThnUEdwOUdwTkR1T2U1TldJeWl2R0x3RkJFeEdPWEtzMXprdm1CUUxwbjd0dUFJclp3MXZHNWdaNGJQVmhBT9IBb0FVX3lxTE9FTWxZRmNXekw1SE80X1RldFczY3l2YlNUY3UxU1pSUmtITWthbjNfVzdGV25KLWE0akJrQU9VSDJJdHJsbWlQRFlPZUcwRy1uRGpCZ2hzOUJ1bWkybnJzMTk3dzd0QjJTcVU1a0RQcw?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-lotte-71e69c79fe",
    "airline_id": "h-lotte",
    "airline": "롯데호텔",
    "airlines_mentioned": [
@@ -4822,7 +4871,7 @@
    "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "롯데리조트, 새해맞이 할인 행사…객실 최대 28%·그린피 73% 할인",
+   "headline": "새해 첫 여행 고민이라면···롯데리조트, 연중 최대 할인전 연다",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -4843,12 +4892,30 @@
    "first_published": "2026-12-22",
    "last_published": "2026-12-22",
    "first_seen": "2026-12-22T09:14:10+09:00",
-   "last_seen": "2026-12-22T09:14:10+09:00",
+   "last_seen": "2026-12-22T16:02:53+09:00",
    "articles": [
+    {
+     "title": "새해 첫 여행 고민이라면···롯데리조트, 연중 최대 할인전 연다",
+     "outlet": "이뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CUkUxbUtURlVvWlNLTVlhc2lUWkhvVWt4ZlVPQWkzakRSbmFpREVWUG5JWmpBVDNQSF9GUTIyanZYODdvQkpXYTZJSmp1R3ZHbmN6NzlVS2c0ZjdvWDRENF9idTAtVGJ5ckhTUDJaMUzSAXRBVV95cUxOMW1wd3pVRjZmSUp3YnFNNTh3TDZvNzdpOVlmdERWQW1qX0dDZGE1STVsVjI3dXlxSS1KbDhtclVhalBsRDRSZlBORHBKV25XeTRhbTlLUkZVRXBZRW94QWwyc25KaFZwSTRCM2NtOGsyYldlWg?oc=5",
+     "published": "2026-12-22"
+    },
     {
      "title": "롯데리조트, 새해맞이 할인 행사…객실 최대 28%·그린피 73% 할인",
      "outlet": "핀포인트뉴스",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCTmFyMDF1aDV5RWRrOUppRUVMMVh5enV5bmVvLVd6c0JrSnFhdm5yUmNfVDVVblBpemtPWVB2NFF4Vm90aFYzdk10SV9FWmMxbmNzZWo5MEdCVVUwWnVkczlrZUdlWVliUEMtcVFGaGx6RHPSAXdBVV95cUxOOEs0bG9kVXhIa29IbExtY21PNDkyVU1weDEzV0kzMkhjRy1YY0s0dFRCM0ZJZk9Zb1pLSkNuVUo2RUlDeEh3T0lsZVpGRE52aGpGNkp4Nkxyc0VoSjRTOXp1bE94MXJrNEJ5Ul8zZWJIRzVFb0FYRQ?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "롯데리조트, 새해맞이 프로모션 진행…객실 최대 28% 할인",
+     "outlet": "미래경제",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aWGJ0ekw4LUhLMmJrNmpoV2owdDVWckFqU1V6VHBlUkRXLXNRQ2hLZkNPRW9kWkZJc0VaU0dQNW00OTVPaXh3SUtGaWZVbXpnZ1ZrMVlUWFpGWWVNYnJGOUppUTZlWk50T2dj?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "롯데리조트, 새해 맞이 객실 최대 28% 할인 '럭키 뉴 이어' 실시",
+     "outlet": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fekRfV2E2OHJhcXB0UzhzcXl1aDlSSU5jYzJTZVZNRTBGdEpiN05kbW5CYldGNDk4UXhIOVRYYU9NYTNxU3Q4YTgydW53QQ?oc=5",
      "published": "2026-12-22"
     }
    ],
@@ -5086,6 +5153,55 @@
    "status": "undated"
   },
   {
+   "id": "koreanair-35b818f691",
+   "airline_id": "koreanair",
+   "airline": "대한항공",
+   "airlines_mentioned": [
+    "대한항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.koreanair.com/",
+   "iata": [
+    "KE"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "[취재후일담] 특가 빠지니 대한항공보다 비싸졌다…파라타항공의 LA행 속사정",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-22T16:02:53+09:00",
+   "last_seen": "2026-12-22T16:02:53+09:00",
+   "articles": [
+    {
+     "title": "[취재후일담] 특가 빠지니 대한항공보다 비싸졌다…파라타항공의 LA행 속사정",
+     "outlet": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KWjgySlBYdDBoaGVvR0FRajFnN0tDOE9ON2hJZjJMNEotN29xakVWdzRZcmRYeDB4elo2WUNhR1NpQmNJcmtYeFJ1WGtISzhsRXRVNUx6ZHQ1bFNiUW9oeTJXY1dENzNSdURtNDZn?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "jetstar-0c4a53e0d2",
    "airline_id": "jetstar",
    "airline": "젯스타",
@@ -5260,6 +5376,114 @@
      "title": "‘Next level’: 71% off Maldives luxury stay",
      "outlet": "News.com.au",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSDU1ZHZvLWhRYTdyZ1RraG82cnBfV1FjalVNNlRkWjFyUlA5WV9FY0cyaG9GajFUTC1UQVlwN0JyOFV4aWxTLVZFc2c0eVFyamc2c1hhZnZ6andkeTA1QU9mV2VlV1VmYi1RdUREUVJTVFFzd1JjVlFGMllVYkhiZlRBRV9sMjRFV0dSaDZoZFRXSWN0Q0RXUDM3NGpjdzBZTnBQY2doNjA1eFg3RTRKM0VmR0JZdzB1RkxwX0JBVjE3RHllR0VqYUNfbExQMDhwSlRHZzJWT3l0cDdoZ3E40gHkAUFVX3lxTE1vMGpKT19obGVoSjZEUkx3cEo5ck1iSGlZMGFTcHpuaDJlWHpteWJQSGczM0dUa25GelBPZ0hheURUSmtFRDhUY0IzSjhSblczNzNUbzNMZzRLM2Y3ckM2UVlMRmJ6T0lXNG1yc3drdzFtNXR3MWZfeFk0SlBEeV9Qd05lQXAyQ1ZKSVFTSTJ6clhxeUFDMUlodjkwSlFLeG82NWZwU21FSTQtdzJZbkY1bXY5Zzcwbm4xbGdlUXBhbEhUcTJGN0J5WXRrR0l3TXhaZFFkWjhMWjNzM3pMNEZVNXl2Mw?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-7ab3ef6f03",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "놀, 싱가포르 야생동물 공원 입장권 반값…숙소 최대 6만원 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "싱가포르"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "놀, 싱가포르 야생동물 공원 입장권 반값…숙소 최대 6만원 할인",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iYy14eTdZcFVtUE82RzRFN24xT2M4cDF2ci1XWmgtWlFSd1NqODQwenRMazhUZGxwcy01MUpIQk95bTc1SHkzdE1sVUxLQQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 6만원 할인",
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-22T16:02:53+09:00",
+   "last_seen": "2026-12-22T16:02:53+09:00",
+   "articles": [
+    {
+     "title": "놀, 싱가포르 야생동물 공원 입장권 반값…숙소 최대 6만원 할인",
+     "outlet": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iYy14eTdZcFVtUE82RzRFN24xT2M4cDF2ci1XWmgtWlFSd1NqODQwenRMazhUZGxwcy01MUpIQk95bTc1SHkzdE1sVUxLQQ?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-f39d3dc652",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "KB국민카드, ‘럭키 마카오’ 영상 공개…관광상품 최대 20% 할인·호텔 1박 무료",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "마카오"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "KB국민카드, ‘럭키 마카오’ 영상 공개…관광상품 최대 20% 할인·호텔 1박 무료",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ra2NWVlNuaS01NUFQYjgtVDU4VVBNTmhKM3g1c05oZGxLa0J0YkZRMEd5MkNsR1Joc29vN3VhMGY3Tm1TZUNRYVdjX05HcDMxVEpXVXpic2VoRW1lRFpUcTE0ajFWY2ZCU3fSAW5BVV95cUxNVXZLclR1ZDB3aFZGTzJDbFNjMVJUOGg5anBVUmJsdDdOdkN3TmJxMnB0NGY3RmNaLVV3WGFHYlBUek1UNmlpaVYxaGxLZkp4UmRuMm1ISjM1cVpMYTVtZnpOX0hueU5sRUF3U2RMUQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 20%",
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-22T16:02:53+09:00",
+   "last_seen": "2026-12-22T16:02:53+09:00",
+   "articles": [
+    {
+     "title": "KB국민카드, ‘럭키 마카오’ 영상 공개…관광상품 최대 20% 할인·호텔 1박 무료",
+     "outlet": "파이낸셜투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ra2NWVlNuaS01NUFQYjgtVDU4VVBNTmhKM3g1c05oZGxLa0J0YkZRMEd5MkNsR1Joc29vN3VhMGY3Tm1TZUNRYVdjX05HcDMxVEpXVXpic2VoRW1lRFpUcTE0ajFWY2ZCU3fSAW5BVV95cUxNVXZLclR1ZDB3aFZGTzJDbFNjMVJUOGg5anBVUmJsdDdOdkN3TmJxMnB0NGY3RmNaLVV3WGFHYlBUek1UNmlpaVYxaGxLZkp4UmRuMm1ISjM1cVpMYTVtZnpOX0hueU5sRUF3U2RMUQ?oc=5",
      "published": "2026-12-22"
     }
    ],
