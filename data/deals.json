@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:22:18+09:00",
+ "generated_at": "2026-12-22T13:17:39+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2697,
+  "rss_items": 2710,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1967,
+  "outlet_items": 2174,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
-  "mail_articles": 12,
-  "mail_new_articles": 0,
-  "articles_with_summary": 84,
-  "articles": 957,
-  "new_articles": 0,
-  "deals": 133
+  "mail_articles": 13,
+  "mail_new_articles": 1,
+  "articles_with_summary": 85,
+  "articles": 971,
+  "new_articles": 14,
+  "deals": 137
  },
  "deals": [
   {
@@ -4130,68 +4130,6 @@
    "status": "undated"
   },
   {
-   "id": "jetstar-0c4a53e0d2",
-   "airline_id": "jetstar",
-   "airline": "젯스타",
-   "airlines_mentioned": [
-    "젯스타"
-   ],
-   "kind": "foreign",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.jetstar.com/kr/ko/home",
-   "iata": [
-    "JQ",
-    "3K",
-    "GK"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "【편도 299,000원부터!】시드니, 브리즈번행 젯스타 항공편 특가 이벤트 12/24 (목) 16:59까지!",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "【편도 299,000원부터!】시드니, 브리즈번행 젯스타 항공편 특가 이벤트 12/24 (목) 16:59까지!",
-     "url": "https://www.jetstar.com/kr/ko/home#mail-af03bffc6a9806a7"
-    }
-   },
-   "from_icn": "unknown",
-   "discount": "299,000원부터",
-   "verification": "official",
-   "first_published": "2026-12-09",
-   "last_published": "2026-12-16",
-   "first_seen": "2026-12-09T13:17:37+09:00",
-   "last_seen": "2026-12-16T18:13:46+09:00",
-   "articles": [
-    {
-     "title": "【편도 299,000원부터!】시드니, 브리즈번행 젯스타 항공편 특가 이벤트 12/24 (목) 16:59까지!",
-     "outlet": "젯스타 메일",
-     "url": "https://www.jetstar.com/kr/ko/home#mail-af03bffc6a9806a7",
-     "published": "2026-12-16"
-    },
-    {
-     "title": "【SALE】12/9 (수) 14:00 스타트! 편도 299,000원부터! 시드니, 브리즈번행 젯스타 항공편 특가 이벤트!!",
-     "outlet": "젯스타 메일",
-     "url": "https://www.jetstar.com/kr/ko/home#mail-259726f1d2092881",
-     "published": "2026-12-09"
-    }
-   ],
-   "status": "undated"
-  },
-  {
    "id": "h-nol-2bc3ce8f71",
    "airline_id": "h-nol",
    "airline": "놀(야놀자)",
@@ -4815,6 +4753,56 @@
    "status": "undated"
   },
   {
+   "id": "multi-07694acd0c",
+   "airline_id": "multi",
+   "airline": "여러 브랜드",
+   "airlines_mentioned": [
+    "놀(야놀자)",
+    "여기어때"
+   ],
+   "kind": "mixed",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "NOL, 싱가포르 특가전 개최→여기어때, 오카야마 항공·숙소 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "싱가포르"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-22T13:17:39+09:00",
+   "last_seen": "2026-12-22T13:17:39+09:00",
+   "articles": [
+    {
+     "title": "NOL, 싱가포르 특가전 개최→여기어때, 오카야마 항공·숙소 할인",
+     "outlet": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81cU5iZHREYUFCdW9jeHYxeXhtNFMxMGl2ZXhZYW8tWE5ybXUtYmVSakRWeTJ2UU9FdDFYdjlZUVg0OW9HT1RjTnJLWTJrZi1zaUJtQXRMV00tXzQyWF96U1ZoMlR4UQ?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-lotte-2723b9273b",
    "airline_id": "h-lotte",
    "airline": "롯데호텔",
@@ -4934,6 +4922,242 @@
    "status": "undated"
   },
   {
+   "id": "h-yeogi-4bfcad174d",
+   "airline_id": "h-yeogi",
+   "airline": "여기어때",
+   "airlines_mentioned": [
+    "여기어때"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "domestic",
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://www.yeogi.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "여기어때, 전북 여행객에 숙박·체험 할인…지역관광 활성화",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "전북"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "여기어때, 전북 지역 숙소·체험 최대 5만 원 할인 행사 진행",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pY2xWbzN1TWFjeWFQeUpkWEx2RTJmUWN3amhwb3RiWUhjRFZxd1dadzUwQjgtajJIblY0Z0h4dldUNXJQQ2ZNcElna3MzSnVfaEVVRmlXNHRFVW41d2oxeHJGYXk3MUdQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 5만원 할인",
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-22T13:17:39+09:00",
+   "last_seen": "2026-12-22T13:17:39+09:00",
+   "articles": [
+    {
+     "title": "여기어때, 전북 여행객에 숙박·체험 할인…지역관광 활성화",
+     "outlet": "인더스트리뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vdTRWeFIyR2wyZVpTYnVEMnhpY19feVZ2LU1FTnYxSk5JaG8xNlI0Y1VQTHV1MkJvdnV1MGZYQWdEaHRPRFI5THRoa0VidXFlem41aTlqNEw4NGdTNnM2TTdQWVQ1NjlKcVBSenF3aVlWQQ?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "여기어때, 전북 여행객 위한 할인 혜택 제공",
+     "outlet": "파이낸스투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVU3U2NHFydDdzeWJZNFBLbUpZUEtpR1gxbXVHSnNsN1J5T3NLVEZqX0gtZzhmM05RY1NZVVg4MWpaZ2xFZEM3TE9OLWlabU0wVTJRMm4tWlprMi1FbnEyQWN1VUZQeUl5ejNCRA?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "여기어때, 전북 지역 숙소·체험 최대 5만 원 할인 행사 진행",
+     "outlet": "더쎈뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pY2xWbzN1TWFjeWFQeUpkWEx2RTJmUWN3amhwb3RiWUhjRFZxd1dadzUwQjgtajJIblY0Z0h4dldUNXJQQ2ZNcElna3MzSnVfaEVVRmlXNHRFVW41d2oxeHJGYXk3MUdQ?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "올겨울 전북 여행 할인받고 떠나자… 여기어때, 숙소·로컬 체험 할인전 진행",
+     "outlet": "맥스무비",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VTlctclZfbWdxbWMtUXlVV0tvQnRwTVNWb21USWh6ek80ZmFRSGg2dHBzX1MzS280Y3R0a2VXSkpMbFVEZDhqMXZPVEdmZU1iQ05sZjhPbmhQdUpwN20tSjVIdUFqckNJVmlj?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "여기어때, 연말연시 전북 숙박·체험 할인전 개최",
+     "outlet": "비건뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uNE95WW5OUnJVcGE2VnYtaEp3WmFJaTFmSDFiZ0pkaWZJRUJRSFlERVNvMV9ZYzVJYWhvak9BOUtNRFl4UXVUTmlUNkpYYnpKU0I4XzV4NE02WjFtMF93VFYwaVA1QQ?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "여기어때, 전북 여행 할인전 전개…연말연시 여행 수요 지역 관광으로 연결",
+     "outlet": "세계비즈",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OT2g0Z2F6WTJXY2lmcFZSZnJRWnZSTjBLRVJLOXowM2lkaWNiZ2lMYzZqS0Uyc0ZBOVc1NW9kcHhhZjl0ZzBQSGxPLW5xTUdfdTJpMmRqUkxVcExS?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-nol-a56566e4aa",
+   "airline_id": "h-nol",
+   "airline": "놀(야놀자)",
+   "airlines_mentioned": [
+    "놀(야놀자)"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": "https://nol.yanolja.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "NOL, 싱가포르 관광기관과 맞손...항공권·현지 체험 등 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "싱가포르"
+   ],
+   "conditions": [
+    "쿠폰"
+   ],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "싱가포르 숙소 최대 6만원 할인…NOL, 현지 3개 관광기관과 협력",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lQk1WR1VCelRNd1JPb0c4aXJPNlh3LThudlV1X2NzZ1JPRGJHVnd6aXNaM1VOdlZCUnI5UWpCZ3RVV1VrMUNxbDNHcTNBcVo2a2VMdHFPd3dIMnlna2Y1WEZrTG1MVjg4YTcyNw?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 6만원 할인",
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-22T13:17:39+09:00",
+   "last_seen": "2026-12-22T13:17:39+09:00",
+   "articles": [
+    {
+     "title": "NOL, 싱가포르 관광기관과 맞손...항공권·현지 체험 등 할인",
+     "outlet": "빅데이터뉴스",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkUW9xRnFKbFpVLVBiMWZXVWNDVU9hUUMxand2cTVNdTdhamNnaDFqVjQ1bTM4VW5RMVgxLVlxRUdqT1VRODZLLXdhR3VOX0M1QWg0MFNLLVpCbjVoTTRPQ05wVHZSTHZjZE5ZMlJlMnJldVctejBubXBYTC0?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "추위 피해 싱가포르로?···NOL, 숙소 6만 원 할인·투어 쿠폰 쏜다",
+     "outlet": "캠페인 인사이트",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82dU1qWGRmNVFaeG5uZHpXcUlaQ3p6X21QNUJzQ1cwOTlqR2JKMXh0bHNjUTNrWDgyWUN3X2J2RUNJSDBaR0RoSlVTMWgtUE1yMVlxd1FFdEZIOVFvZnZ2Q1Y4RXN3MnRVcU1pUnhoZWVIM2hO?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "NOL, 싱가포르 관광기관 3곳과 맞손…항공·숙박·체험 할인",
+     "outlet": "핀포인트뉴스",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EdXR1b2l5WUd4TGpMd1NfS202eEtWOEdSWEVsVUlWajBwZ3dLVmEzZkkyUnU5ankwZXJXMXN1MUVZZWxlaXZNeno5Q1lCbHotT3NJUzFxNjNhUl9UU0w3a1BaNW1GdzJvNmp3Ukh0eVV2TjjSAXdBVV95cUxQMUFBSExfeXhRTkk1RzRvSS03MzdKRmIycVJWWTdtclRTX0tSbEJnY2ZFbFRQTDJKN29iSWtKSW9jR0JMcnlMSzFKbE9BOTVoYU5HSnAxT1FmVlJQVHpUN3RSM3BuR1d1c09DUUhjdFUtbUVkR1RrNA?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "싱가포르 숙소 최대 6만원 할인…NOL, 현지 3개 관광기관과 협력",
+     "outlet": "뉴스탭",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lQk1WR1VCelRNd1JPb0c4aXJPNlh3LThudlV1X2NzZ1JPRGJHVnd6aXNaM1VOdlZCUnI5UWpCZ3RVV1VrMUNxbDNHcTNBcVo2a2VMdHFPd3dIMnlna2Y1WEZrTG1MVjg4YTcyNw?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "놀유니버스, '한 겹 더 깊은 싱가포르' 행사…항공권·숙소 할인",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xVUJBekJxejE4bURoNHVwNVJTQkZCRkt5MV84dGdjV0s2bWlBNTg3ZXRudHJZREhTRHRSckhrMktLYW1EeWJNUFRjZW1LWkhwUklMeHJwVF8xOVnSAWBBVV95cUxOMEdiem5QTWV4emtCbkpCN01TMFV6bHdfUDdlcWQzMUs5Tl9BZDJwNTVyMHl6UHF3MXlEb054ZjVHRHowTjlNWHp0dXVlYkMyeVloTU9xVUticERia1BpdlA?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "jetstar-0c4a53e0d2",
+   "airline_id": "jetstar",
+   "airline": "젯스타",
+   "airlines_mentioned": [
+    "젯스타"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.jetstar.com/kr/ko/home",
+   "iata": [
+    "JQ",
+    "3K",
+    "GK"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "젯스타 【SALE】12/24 (목) 16:59까지! 편도 299,000원부터! 내년 3월～9월 출발 항공편 특가 이벤트!!",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": "2027-09-01",
+   "travel_end": "2027-09-30",
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "travel": {
+     "title": "젯스타 【SALE】12/24 (목) 16:59까지! 편도 299,000원부터! 내년 3월～9월 출발 항공편 특가 이벤트!!",
+     "url": "https://www.jetstar.com/kr/ko/home#mail-cd6e2324f140c3a6"
+    },
+    "discount": {
+     "title": "젯스타 【SALE】12/24 (목) 16:59까지! 편도 299,000원부터! 내년 3월～9월 출발 항공편 특가 이벤트!!",
+     "url": "https://www.jetstar.com/kr/ko/home#mail-cd6e2324f140c3a6"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "299,000원부터",
+   "verification": "official",
+   "first_published": "2026-12-09",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-09T13:17:37+09:00",
+   "last_seen": "2026-12-22T13:17:35+09:00",
+   "articles": [
+    {
+     "title": "젯스타 【SALE】12/24 (목) 16:59까지! 편도 299,000원부터! 내년 3월～9월 출발 항공편 특가 이벤트!!",
+     "outlet": "젯스타 메일",
+     "url": "https://www.jetstar.com/kr/ko/home#mail-cd6e2324f140c3a6",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "【편도 299,000원부터!】시드니, 브리즈번행 젯스타 항공편 특가 이벤트 12/24 (목) 16:59까지!",
+     "outlet": "젯스타 메일",
+     "url": "https://www.jetstar.com/kr/ko/home#mail-af03bffc6a9806a7",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "【SALE】12/9 (수) 14:00 스타트! 편도 299,000원부터! 시드니, 브리즈번행 젯스타 항공편 특가 이벤트!!",
+     "outlet": "젯스타 메일",
+     "url": "https://www.jetstar.com/kr/ko/home#mail-259726f1d2092881",
+     "published": "2026-12-09"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-other-4723ed6e0a",
    "airline_id": "h-other",
    "airline": "브랜드 미확인",
@@ -4982,6 +5206,60 @@
      "title": "‘Deal of the year’: 66% off ‘luxe’ Bangkok stay",
      "outlet": "Escape Australia",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzhUaTVYSDRJbXZHeV9JOHNkZi1WbXcwWlBlWl9fVUxGVjNzWGd0Y0lyUVotbVdUVVhvUWJpU244WmJ4ZVBueW1kVTNpUjJVU1VSTzU5eWJKV3JQa1VoTGRfY2tPa191dWhuVEt1b0NYdTdtdHVXWVdTQW5RbmZlTW1Ray0yM3kwb2hpak1pVjJXZG9qOFVoTzV5MkloOVBhN1ZPX0Q5ZlJGcWl4UmVBMGU4TmFSUFdqX19BN3Bn0gHDAUFVX3lxTE4tTWx2OUVFOTl6VWFVVzR3b1BjOWd6dUE1UG5Fc2M3QTB0Unl5Q1Vta3ZuNWpBcXBnMnpvOEtueDh5WF9ZdGlWMjk1Z2ZvWE5KQ1RBQWxUTDhERzB1YU5YOE5IQy1ZSGN3ZS1FcDM4eTUxY0gwX2xpOE5KSHp0MmUyX3Q5Nmk4UnlXdHNUTDRTNTViVEt2Y3NpelhDc0Y5bEdUN01TZXprbl9iZHVDdU9SNWFUMlpxUUt4ZTktdXEybkxuQQ?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-f74b0a76c9",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "‘Next level’: 71% off Maldives luxury stay",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "몰디브"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "‘Next level’: 71% off Maldives luxury stay",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSDU1ZHZvLWhRYTdyZ1RraG82cnBfV1FjalVNNlRkWjFyUlA5WV9FY0cyaG9GajFUTC1UQVlwN0JyOFV4aWxTLVZFc2c0eVFyamc2c1hhZnZ6andkeTA1QU9mV2VlV1VmYi1RdUREUVJTVFFzd1JjVlFGMllVYkhiZlRBRV9sMjRFV0dSaDZoZFRXSWN0Q0RXUDM3NGpjdzBZTnBQY2doNjA1eFg3RTRKM0VmR0JZdzB1RkxwX0JBVjE3RHllR0VqYUNfbExQMDhwSlRHZzJWT3l0cDdoZ3E40gHkAUFVX3lxTE1vMGpKT19obGVoSjZEUkx3cEo5ck1iSGlZMGFTcHpuaDJlWHpteWJQSGczM0dUa25GelBPZ0hheURUSmtFRDhUY0IzSjhSblczNzNUbzNMZzRLM2Y3ckM2UVlMRmJ6T0lXNG1yc3drdzFtNXR3MWZfeFk0SlBEeV9Qd05lQXAyQ1ZKSVFTSTJ6clhxeUFDMUlodjkwSlFLeG82NWZwU21FSTQtdzJZbkY1bXY5Zzcwbm4xbGdlUXBhbEhUcTJGN0J5WXRrR0l3TXhaZFFkWjhMWjNzM3pMNEZVNXl2Mw?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "71% 할인",
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-22T13:17:39+09:00",
+   "last_seen": "2026-12-22T13:17:39+09:00",
+   "articles": [
+    {
+     "title": "‘Next level’: 71% off Maldives luxury stay",
+     "outlet": "News.com.au",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSDU1ZHZvLWhRYTdyZ1RraG82cnBfV1FjalVNNlRkWjFyUlA5WV9FY0cyaG9GajFUTC1UQVlwN0JyOFV4aWxTLVZFc2c0eVFyamc2c1hhZnZ6andkeTA1QU9mV2VlV1VmYi1RdUREUVJTVFFzd1JjVlFGMllVYkhiZlRBRV9sMjRFV0dSaDZoZFRXSWN0Q0RXUDM3NGpjdzBZTnBQY2doNjA1eFg3RTRKM0VmR0JZdzB1RkxwX0JBVjE3RHllR0VqYUNfbExQMDhwSlRHZzJWT3l0cDdoZ3E40gHkAUFVX3lxTE1vMGpKT19obGVoSjZEUkx3cEo5ck1iSGlZMGFTcHpuaDJlWHpteWJQSGczM0dUa25GelBPZ0hheURUSmtFRDhUY0IzSjhSblczNzNUbzNMZzRLM2Y3ckM2UVlMRmJ6T0lXNG1yc3drdzFtNXR3MWZfeFk0SlBEeV9Qd05lQXAyQ1ZKSVFTSTJ6clhxeUFDMUlodjkwSlFLeG82NWZwU21FSTQtdzJZbkY1bXY5Zzcwbm4xbGdlUXBhbEhUcTJGN0J5WXRrR0l3TXhaZFFkWjhMWjNzM3pMNEZVNXl2Mw?oc=5",
      "published": "2026-12-22"
     }
    ],
