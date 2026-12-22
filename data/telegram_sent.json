@@ -7773,6 +7773,161 @@
    "kinds": {
     "new": "2026-12-22"
    }
+  },
+  "multi-07694acd0c": {
+   "info": {
+    "airline": "multi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "07694acd0c"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
+  },
+  "multi-176b913c83": {
+   "info": {
+    "airline": "multi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "176b913c83"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
+  },
+  "h-yeogi-4bfcad174d": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "0005972450",
+     "07ea26988c",
+     "4bfcad174d",
+     "788e29db31",
+     "d1033922b9",
+     "ef7fe79caf"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
+  },
+  "h-nol-a56566e4aa": {
+   "info": {
+    "airline": "h-nol",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "082dc02bb2",
+     "49d30f5708",
+     "764c83400c",
+     "78dd3621f2",
+     "a56566e4aa"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
+  },
+  "koreanair-35b818f691": {
+   "info": {
+    "airline": "koreanair",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "35b818f691"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
+  },
+  "sunphuquoc-6b31f188c7": {
+   "info": {
+    "airline": "sunphuquoc",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [
+     "부산"
+    ],
+    "last": "2026-12-22",
+    "urls": [
+     "6b31f188c7"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
+  },
+  "h-other-7ab3ef6f03": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "7ab3ef6f03"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
+  },
+  "h-other-f39d3dc652": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "f39d3dc652"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
+  },
+  "h-other-6a88ea1fbd": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "6a88ea1fbd"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
   }
  },
  "slots": {
@@ -7805,10 +7960,11 @@
    "evening": "sent"
   },
   "2026-12-22": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-22T16:12:19+09:00",
+ "saved_at": "2026-12-22T18:16:50+09:00",
  "drops_day": "2026-12-22",
  "drops": {
   "SGN": {
