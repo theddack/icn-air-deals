@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:24:38+09:00",
+ "generated_at": "2026-12-23T02:14:40+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,23 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2744,
+  "rss_items": 2762,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 2053,
+  "outlet_failed": 3,
+  "outlet_failed_feeds": [
+   "신아일보: URLError",
+   "시장경제신문: URLError",
+   "여행신문: URLError"
+  ],
+  "outlet_items": 1727,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 85,
   "articles": 983,
-  "new_articles": 0,
-  "deals": 145
+  "new_articles": 2,
+  "deals": 139
  },
  "deals": [
   {
@@ -1397,80 +1401,6 @@
    "status": "live"
   },
   {
-   "id": "h-hilton-76f38819c8",
-   "airline_id": "h-hilton",
-   "airline": "힐튼",
-   "airlines_mentioned": [
-    "힐튼"
-   ],
-   "kind": "hotel",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "Hilton Offer: Up to 30% Off Resorts | November 2026",
-   "sale_start": null,
-   "sale_end": "2026-12-22",
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "Hilton 25% To 30% Off Worldwide Sale For Stays Through Late 2027 (Book By December 22)",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVW9Sa2RubGFOd0I0OGd0elVmSmRTaWFkUDE3U0J2eUFjWWtST09UdW81MlhYYndtTVBHY2Ricm9oOE9tYjFSdlg4WnQ0QW4zZWhHOG9TanRUYUwwVV8yUW1XYXZtWnVLNHpWRVV1aHNIQ0U1dVJiNkxnZHZ1OTNWUmJ0VnNkcjQ2T2Z4QkRpSnNZT24xYkZJMEktekwxYTdHZzJjM2l2X3lXWW11SjdGcWtubk9TMklEdERZ?oc=5"
-    },
-    "discount": {
-     "title": "Hilton Offer: Up to 30% Off Resorts | November 2026",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GcmxjeEZQVHZiUXRDRVRYcmtUUlI1WGNkNGlzdmlYcmo2Q1dWMTNrd3hzQm9tTWNDcTEtWlBpTE14cG82MFJOSWt1QzhWdw?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 30%",
-   "verification": "news",
-   "first_published": "2026-11-13",
-   "last_published": "2026-11-27",
-   "first_seen": "2026-11-13T02:44:33+09:00",
-   "last_seen": "2026-11-29T22:17:31+09:00",
-   "articles": [
-    {
-     "title": "Hilton Offer: Up to 30% Off Resorts | November 2026",
-     "outlet": "USA Today",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GcmxjeEZQVHZiUXRDRVRYcmtUUlI1WGNkNGlzdmlYcmo2Q1dWMTNrd3hzQm9tTWNDcTEtWlBpTE14cG82MFJOSWt1QzhWdw?oc=5",
-     "published": "2026-11-27"
-    },
-    {
-     "title": "Hilton Launches Worldwide Hotel Sale With Up to 30% Off Stays",
-     "outlet": "Rus Tourism News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb1E5U3JmNU02SlF2c1FBazdvWXdBXzBGekEyMzl3Y3RUVFdHanZZd2k2bkxtWWN1bXNBdTQ1ZlRKYzFKUHZ0cThCQ1NiZ2ZsR3dwSDRMclhOVFU3VmE2LUlqdVplU19fZFpUSHl4VHNjZE83SWw4VGJCME52WkYzSW94UEl4dEFNQzZFaWFKT3ljc243UDdtVVdRR21qbmVhV29zUnJR?oc=5",
-     "published": "2026-11-21"
-    },
-    {
-     "title": "Hilton 25% To 30% Off Worldwide Sale For Stays Through Late 2027 (Book By December 22)",
-     "outlet": "LoyaltyLobby",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVW9Sa2RubGFOd0I0OGd0elVmSmRTaWFkUDE3U0J2eUFjWWtST09UdW81MlhYYndtTVBHY2Ricm9oOE9tYjFSdlg4WnQ0QW4zZWhHOG9TanRUYUwwVV8yUW1XYXZtWnVLNHpWRVV1aHNIQ0U1dVJiNkxnZHZ1OTNWUmJ0VnNkcjQ2T2Z4QkRpSnNZT24xYkZJMEktekwxYTdHZzJjM2l2X3lXWW11SjdGcWtubk9TMklEdERZ?oc=5",
-     "published": "2026-11-13"
-    },
-    {
-     "title": "New Hilton Promotions: Save up to 30% on Stays With 6 Sales",
-     "outlet": "Upgraded Points",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50V3pPX3hyNk1vT0xYTHNLSUlCVnlmQWNhRlR2VWFpQ0otY0Fqdi1GQ21OalFBZ0o5WWVESnE0bGtlbk52V2xnMXZES0FpWWlIQWxtNHVJUTJjX3pXMF9v?oc=5",
-     "published": "2026-11-13"
-    }
-   ],
-   "status": "live"
-  },
-  {
    "id": "trinity-897b4df722",
    "airline_id": "trinity",
    "airline": "트리니티항공",
@@ -2332,433 +2262,6 @@
     }
    ],
    "status": "live"
-  },
-  {
-   "id": "h-tripcom-889a84178e",
-   "airline_id": "h-tripcom",
-   "airline": "트립닷컴",
-   "airlines_mentioned": [
-    "트립닷컴"
-   ],
-   "kind": "platform",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "hotel",
-   "official_url": "https://kr.trip.com/",
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "항공권 3%·객실 5%…겨울방학 앞둔 트립닷컴 쿠폰 총정리",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [
-    "쿠폰"
-   ],
-   "conflicts": [],
-   "evidence": {},
-   "from_icn": null,
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-12-08",
-   "last_published": "2026-12-08",
-   "first_seen": "2026-12-08T08:18:03+09:00",
-   "last_seen": "2026-12-08T08:18:03+09:00",
-   "articles": [
-    {
-     "title": "항공권 3%·객실 5%…겨울방학 앞둔 트립닷컴 쿠폰 총정리",
-     "outlet": "한국IT산업뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE43ZHk3S0tXbDJGNm5xRnZIdTVLd1BDRjFIaFB5cGpGWnN4Q09McmpLaU40UGRzd0RoVWtkbnUwcTlOeThXWjEwNDhUQU0?oc=5",
-     "published": "2026-12-08"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "h-agoda-001c30c653",
-   "airline_id": "h-agoda",
-   "airline": "아고다",
-   "airlines_mentioned": [
-    "아고다"
-   ],
-   "kind": "platform",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "ko",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": "https://www.agoda.com/ko-kr/",
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "해외 호텔 12% 깎아주는 겨울 숙박코드, 아고다 파트너가 풀었다",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {},
-   "from_icn": null,
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-12-08",
-   "last_published": "2026-12-08",
-   "first_seen": "2026-12-08T08:18:03+09:00",
-   "last_seen": "2026-12-08T08:18:03+09:00",
-   "articles": [
-    {
-     "title": "해외 호텔 12% 깎아주는 겨울 숙박코드, 아고다 파트너가 풀었다",
-     "outlet": "한국공공정책신문",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5TbENLS3p1OUpoLW84ZDctVUhtemp5R1BaUUlVTFZWQnpvRjZfRnZMbHdRNlNiT1dqU2Iwdm1saFJYVEMw?oc=5",
-     "published": "2026-12-08"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "scoot-b8d577d7cf",
-   "airline_id": "scoot",
-   "airline": "스쿠트항공",
-   "airlines_mentioned": [
-    "스쿠트항공"
-   ],
-   "kind": "foreign",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.flyscoot.com/ko",
-   "iata": [
-    "TR"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "스쿠트항공 스쿠트의 Everywhere 세일 개시! 항공 특가 편도 99,000원*부터",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": "2027-01-10",
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "travel": {
-     "title": "스쿠트항공 메일 본문",
-     "url": "https://www.flyscoot.com/ko#mail-6b24218eb3d080de"
-    }
-   },
-   "from_icn": "unknown",
-   "discount": null,
-   "verification": "official",
-   "first_published": "2026-12-08",
-   "last_published": "2026-12-08",
-   "first_seen": "2026-12-08T18:11:50+09:00",
-   "last_seen": "2026-12-08T18:11:50+09:00",
-   "articles": [
-    {
-     "title": "스쿠트항공 스쿠트의 Everywhere 세일 개시! 항공 특가 편도 99,000원*부터",
-     "outlet": "스쿠트항공 메일",
-     "url": "https://www.flyscoot.com/ko#mail-6b24218eb3d080de",
-     "published": "2026-12-08"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "aircanada-bbdce881bb",
-   "airline_id": "aircanada",
-   "airline": "에어캐나다",
-   "airlines_mentioned": [
-    "에어캐나다"
-   ],
-   "kind": "foreign",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.aircanada.com/kr/ko/aco/home.html",
-   "iata": [
-    "AC"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "신세계여행사🍀 오늘 하루만! 12월 8일 (오늘) 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [
-    {
-     "origin": null,
-     "destination": "한국"
-    }
-   ],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "신세계여행사🍀 오늘 하루만! 12월 8일 (오늘) 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRc3RwcXdYMFA2ODRSU3BNNzF5UTlwU1JFMXQ3ZEw4TEEyV1VNYjNmd0ZhNnJ0OTJUVXV3TGhlZ0hRNHRpMnFUNV95QlFHUm5kX3E4QzR1aEVVODdUVmc?oc=5"
-    },
-    "route": {
-     "title": "신세계여행사🍀 오늘 하루만! 12월 8일 (오늘) 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRc3RwcXdYMFA2ODRSU3BNNzF5UTlwU1JFMXQ3ZEw4TEEyV1VNYjNmd0ZhNnJ0OTJUVXV3TGhlZ0hRNHRpMnFUNV95QlFHUm5kX3E4QzR1aEVVODdUVmc?oc=5"
-    }
-   },
-   "from_icn": "no",
-   "discount": "최대 20%",
-   "verification": "news",
-   "first_published": "2026-12-03",
-   "last_published": "2026-12-08",
-   "first_seen": "2026-12-04T09:14:09+09:00",
-   "last_seen": "2026-12-22T04:27:26+09:00",
-   "articles": [
-    {
-     "title": "신세계여행사🍀 오늘 하루만! 12월 8일 (오늘) 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
-     "outlet": "캐나다 한국일보",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRc3RwcXdYMFA2ODRSU3BNNzF5UTlwU1JFMXQ3ZEw4TEEyV1VNYjNmd0ZhNnJ0OTJUVXV3TGhlZ0hRNHRpMnFUNV95QlFHUm5kX3E4QzR1aEVVODdUVmc?oc=5",
-     "published": "2026-12-08"
-    },
-    {
-     "title": "신세계여행사🍀 오늘 하루만! 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
-     "outlet": "캐나다 한국일보",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKZTFOczN1dV9NVjdkeUxleDBfcWNuRjVaWmtXM2Voc0xYVDk3YVZWZlpaekxsekp6ODhWUjFiTnZZMWMzcmdaSFdrMkgwc1paOTNCdkdXSEZhU0Y0d1E?oc=5",
-     "published": "2026-12-03"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "h-hotelscom-b9bef75e14",
-   "airline_id": "h-hotelscom",
-   "airline": "호텔스닷컴",
-   "airlines_mentioned": [
-    "호텔스닷컴"
-   ],
-   "kind": "platform",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "hotel",
-   "official_url": "https://kr.hotels.com/",
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "카드사별 최대 15% 혜택, 호텔스닷컴에서 연말 객실 싸게 잡는 법",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "카드사별 최대 15% 혜택, 호텔스닷컴에서 연말 객실 싸게 잡는 법",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55NUVUSnZ1U284c29jakFreFVQWkg0Qm1IUUhObDUtSEpncmo2TjhadmF0RXUyTFl5eUV2cGc5cXNrVFJiemd5LTVaWTg?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 15%",
-   "verification": "news",
-   "first_published": "2026-12-08",
-   "last_published": "2026-12-08",
-   "first_seen": "2026-12-08T08:18:03+09:00",
-   "last_seen": "2026-12-08T08:18:03+09:00",
-   "articles": [
-    {
-     "title": "카드사별 최대 15% 혜택, 호텔스닷컴에서 연말 객실 싸게 잡는 법",
-     "outlet": "한국IT산업뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55NUVUSnZ1U284c29jakFreFVQWkg0Qm1IUUhObDUtSEpncmo2TjhadmF0RXUyTFl5eUV2cGc5cXNrVFJiemd5LTVaWTg?oc=5",
-     "published": "2026-12-08"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "airasia-8d6e9157b8",
-   "airline_id": "airasia",
-   "airline": "에어아시아",
-   "airlines_mentioned": [
-    "에어아시아"
-   ],
-   "kind": "foreign",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.airasia.com/ko/kr",
-   "iata": [
-    "AK",
-    "D7",
-    "FD",
-    "Z2",
-    "XJ"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "에어아시아 쿠알라룸푸르 특가, 오늘 13~15시…35%는 기본운임만 할인",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {},
-   "from_icn": "unknown",
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-12-08",
-   "last_published": "2026-12-08",
-   "first_seen": "2026-12-08T18:11:53+09:00",
-   "last_seen": "2026-12-08T18:11:53+09:00",
-   "articles": [
-    {
-     "title": "에어아시아 쿠알라룸푸르 특가, 오늘 13~15시…35%는 기본운임만 할인",
-     "outlet": "여행픽",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zak5fVDRRc2V3XzZyT3habjNKMk5zQ0FjZnBpWGFlZTg2RHZFaDVSNjBfalNVSHNYc3JsaHlZdWFtT2duekRBVW9FNUVrM05KSWhfb2FOWjJSb1F6YktPUWl5cUs1SUVCemVRNQ?oc=5",
-     "published": "2026-12-08"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "h-other-d9efa57e3e",
-   "airline_id": "h-other",
-   "airline": "브랜드 미확인",
-   "airlines_mentioned": [
-    "브랜드 미확인"
-   ],
-   "kind": "other",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "ko",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "라쿠텐 15% 쿠폰, 금·토 숙박은 빠진다…내년 일본 호텔 예약 계산법",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "일본"
-   ],
-   "conditions": [
-    "쿠폰"
-   ],
-   "conflicts": [],
-   "evidence": {},
-   "from_icn": null,
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-12-08",
-   "last_published": "2026-12-08",
-   "first_seen": "2026-12-08T08:18:03+09:00",
-   "last_seen": "2026-12-08T08:18:03+09:00",
-   "articles": [
-    {
-     "title": "라쿠텐 15% 쿠폰, 금·토 숙박은 빠진다…내년 일본 호텔 예약 계산법",
-     "outlet": "여행픽",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CVUZ4Vi1OMGhCMUR5dnNMVXdnRi1VN1pzMDVGZy1hdWEzT3Vfd0hrUnZTaERKeVBWSkRldmE2SXRtYzM5YXBVTjZrWUUyWW1tR1JBS1BpWVJ4eWRfZmFvVjZ0YUtnZlBWNWJfNg?oc=5",
-     "published": "2026-12-08"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "h-other-db661a0c5d",
-   "airline_id": "h-other",
-   "airline": "브랜드 미확인",
-   "airlines_mentioned": [
-    "브랜드 미확인"
-   ],
-   "kind": "other",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "Save up to 40% on Disney World Hotels With Priceline",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "Save up to 40% on Disney World Hotels With Priceline",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hRnBZLXJTZzRaRE1FekRmbjI5bnpaX3dfX1lUeXhxUkhPXzk5ZjZVbGxLdVdWbDBWWTEwV2FwbGZTNkVwQnFXOTYwYWpPejdWTzZaeElDY2FKWmpsYk0xZURkS0VETnJPdmdMdUF0NkxNSFk?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 40%",
-   "verification": "news",
-   "first_published": "2026-12-08",
-   "last_published": "2026-12-08",
-   "first_seen": "2026-12-09T20:59:24+09:00",
-   "last_seen": "2026-12-09T20:59:24+09:00",
-   "articles": [
-    {
-     "title": "Save up to 40% on Disney World Hotels With Priceline",
-     "outlet": "Upgraded Points",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hRnBZLXJTZzRaRE1FekRmbjI5bnpaX3dfX1lUeXhxUkhPXzk5ZjZVbGxLdVdWbDBWWTEwV2FwbGZTNkVwQnFXOTYwYWpPejdWTzZaeElDY2FKWmpsYk0xZURkS0VETnJPdmdMdUF0NkxNSFk?oc=5",
-     "published": "2026-12-08"
-    }
-   ],
-   "status": "undated"
   },
   {
    "id": "h-yeogi-0625e2b7e3",
@@ -4947,7 +4450,7 @@
    "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "여기어때 \"오카야마 숙소 예약하면 최대 6만4000원 할인\"",
+   "headline": "엔저에 소도시 공략 가속… 여기어때, 오카야마 항공·숙소 최대 6만4000원 할인",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -4965,8 +4468,14 @@
    "first_published": "2026-12-21",
    "last_published": "2026-12-22",
    "first_seen": "2026-12-21T09:14:27+09:00",
-   "last_seen": "2026-12-22T09:14:10+09:00",
+   "last_seen": "2026-12-23T02:14:40+09:00",
    "articles": [
+    {
+     "title": "엔저에 소도시 공략 가속… 여기어때, 오카야마 항공·숙소 최대 6만4000원 할인",
+     "outlet": "여행레저신문",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUjZpcl9nYlB3cEt6bW02WlVJcVMyNDNwVmI5amk1LUlWcndqb0x4R1BscGdQXzJJQnBBajlPRThhRWM2d09kdk1QVTJvSXVUS2U5UzhTcHpISkNIWWJaYWY5dzQ1N2RQYS1FYWhjT3N5d1ZkTXMxZFp3MU9obWVvZUNBX3lVendnRmp0Vw?oc=5",
+     "published": "2026-12-22"
+    },
     {
      "title": "여기어때 \"오카야마 숙소 예약하면 최대 6만4000원 할인\"",
      "outlet": "브레이크뉴스",
@@ -5608,6 +5117,60 @@
    "status": "undated"
   },
   {
+   "id": "h-other-cfa9cc7cab",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "KB국민카드, 마카오 호텔 3박 예약하면 1박 무료…관광·체험 최대 20% 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "마카오"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "KB국민카드, 마카오 호텔 3박 예약하면 1박 무료…관광·체험 최대 20% 할인",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tZmRTc1BETXN2TjYyaE10SWdrdXRMSVJQcm5SV2Z1Y2owM1EyTjlIbWVoa3RhWUhDX1NKVGRnaWczWmQ5N3pmckx5eUtJZXp2MW5OOA?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 20%",
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-23T02:14:40+09:00",
+   "last_seen": "2026-12-23T02:14:40+09:00",
+   "articles": [
+    {
+     "title": "KB국민카드, 마카오 호텔 3박 예약하면 1박 무료…관광·체험 최대 20% 할인",
+     "outlet": "더글로벌기빙뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tZmRTc1BETXN2TjYyaE10SWdrdXRMSVJQcm5SV2Z1Y2owM1EyTjlIbWVoa3RhWUhDX1NKVGRnaWczWmQ5N3pmckx5eUtJZXp2MW5OOA?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-hanatour-037de37291",
    "airline_id": "h-hanatour",
    "airline": "하나투어",
@@ -5772,60 +5335,6 @@
      "outlet": "프레시안",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Ua1hCbXdUaVk4Y2t0amM0SUJSZXRkbG9FYjNYbU9RdV9FWklFRHZpNTk4a05GNmRWcER0MlpNS3FqeDEyNjlDZU01SVM2bHVlQUdCMmVBZnFwb0JwZVJ5cEtFY01ScDEtMHpv?oc=5",
      "published": "2026-11-17"
-    }
-   ],
-   "status": "stale"
-  },
-  {
-   "id": "h-other-33066210cc",
-   "airline_id": "h-other",
-   "airline": "브랜드 미확인",
-   "airlines_mentioned": [
-    "브랜드 미확인"
-   ],
-   "kind": "other",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "Disney's Best Black Friday Deal: 40% Off Hotels & 3-Day Tickets for Price of 2 at Hong Kong Disneyland",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "홍콩"
-   ],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "Disney's Best Black Friday Deal: 40% Off Hotels & 3-Day Tickets for Price of 2 at Hong Kong Disneyland",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdGRRQnJuTFdqWXMwTkFhdGR6aW1lNG1fSzFHQTNVcUR5ZERvMTJGYWtiMHcwNlBCbE45a01lcl8wVDV4UWItZE9jb2lsczljRWs0LTc1bklkOGlRVG9iLVpiZkQ0M1pRemJmVWVKeUdFd0F4N0RzdkowenZFNTVENGpiV0ZtNS1PYklRQktweVNTdjNickt1b01GbjQxMHp4UHlNb3o2X1d2NVZYZWJ2R2pLQ05QNDRsZXJCRkpBck1KTHlKQUItM1F6R04?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "40% 할인",
-   "verification": "news",
-   "first_published": "2026-11-22",
-   "last_published": "2026-11-22",
-   "first_seen": "2026-11-23T02:23:38+09:00",
-   "last_seen": "2026-11-23T02:23:38+09:00",
-   "articles": [
-    {
-     "title": "Disney's Best Black Friday Deal: 40% Off Hotels & 3-Day Tickets for Price of 2 at Hong Kong Disneyland",
-     "outlet": "Disney Tourist Blog",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdGRRQnJuTFdqWXMwTkFhdGR6aW1lNG1fSzFHQTNVcUR5ZERvMTJGYWtiMHcwNlBCbE45a01lcl8wVDV4UWItZE9jb2lsczljRWs0LTc1bklkOGlRVG9iLVpiZkQ0M1pRemJmVWVKeUdFd0F4N0RzdkowenZFNTVENGpiV0ZtNS1PYklRQktweVNTdjNickt1b01GbjQxMHp4UHlNb3o2X1d2NVZYZWJ2R2pLQ05QNDRsZXJCRkpBck1KTHlKQUItM1F6R04?oc=5",
-     "published": "2026-11-22"
     }
    ],
    "status": "stale"
@@ -9291,6 +8800,233 @@
    "status": "stale"
   },
   {
+   "id": "scoot-b8d577d7cf",
+   "airline_id": "scoot",
+   "airline": "스쿠트항공",
+   "airlines_mentioned": [
+    "스쿠트항공"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.flyscoot.com/ko",
+   "iata": [
+    "TR"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "스쿠트항공 스쿠트의 Everywhere 세일 개시! 항공 특가 편도 99,000원*부터",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": "2027-01-10",
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "travel": {
+     "title": "스쿠트항공 메일 본문",
+     "url": "https://www.flyscoot.com/ko#mail-6b24218eb3d080de"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "official",
+   "first_published": "2026-12-08",
+   "last_published": "2026-12-08",
+   "first_seen": "2026-12-08T18:11:50+09:00",
+   "last_seen": "2026-12-08T18:11:50+09:00",
+   "articles": [
+    {
+     "title": "스쿠트항공 스쿠트의 Everywhere 세일 개시! 항공 특가 편도 99,000원*부터",
+     "outlet": "스쿠트항공 메일",
+     "url": "https://www.flyscoot.com/ko#mail-6b24218eb3d080de",
+     "published": "2026-12-08"
+    }
+   ],
+   "status": "stale"
+  },
+  {
+   "id": "aircanada-bbdce881bb",
+   "airline_id": "aircanada",
+   "airline": "에어캐나다",
+   "airlines_mentioned": [
+    "에어캐나다"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.aircanada.com/kr/ko/aco/home.html",
+   "iata": [
+    "AC"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "신세계여행사🍀 오늘 하루만! 12월 8일 (오늘) 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [
+    {
+     "origin": null,
+     "destination": "한국"
+    }
+   ],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "신세계여행사🍀 오늘 하루만! 12월 8일 (오늘) 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRc3RwcXdYMFA2ODRSU3BNNzF5UTlwU1JFMXQ3ZEw4TEEyV1VNYjNmd0ZhNnJ0OTJUVXV3TGhlZ0hRNHRpMnFUNV95QlFHUm5kX3E4QzR1aEVVODdUVmc?oc=5"
+    },
+    "route": {
+     "title": "신세계여행사🍀 오늘 하루만! 12월 8일 (오늘) 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRc3RwcXdYMFA2ODRSU3BNNzF5UTlwU1JFMXQ3ZEw4TEEyV1VNYjNmd0ZhNnJ0OTJUVXV3TGhlZ0hRNHRpMnFUNV95QlFHUm5kX3E4QzR1aEVVODdUVmc?oc=5"
+    }
+   },
+   "from_icn": "no",
+   "discount": "최대 20%",
+   "verification": "news",
+   "first_published": "2026-12-03",
+   "last_published": "2026-12-08",
+   "first_seen": "2026-12-04T09:14:09+09:00",
+   "last_seen": "2026-12-22T04:27:26+09:00",
+   "articles": [
+    {
+     "title": "신세계여행사🍀 오늘 하루만! 12월 8일 (오늘) 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
+     "outlet": "캐나다 한국일보",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRc3RwcXdYMFA2ODRSU3BNNzF5UTlwU1JFMXQ3ZEw4TEEyV1VNYjNmd0ZhNnJ0OTJUVXV3TGhlZ0hRNHRpMnFUNV95QlFHUm5kX3E4QzR1aEVVODdUVmc?oc=5",
+     "published": "2026-12-08"
+    },
+    {
+     "title": "신세계여행사🍀 오늘 하루만! 에어캐나다 겨울 특가 최대 20% 할인 🍀 한국행 10% 할인 🍀 416-536-5000",
+     "outlet": "캐나다 한국일보",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKZTFOczN1dV9NVjdkeUxleDBfcWNuRjVaWmtXM2Voc0xYVDk3YVZWZlpaekxsekp6ODhWUjFiTnZZMWMzcmdaSFdrMkgwc1paOTNCdkdXSEZhU0Y0d1E?oc=5",
+     "published": "2026-12-03"
+    }
+   ],
+   "status": "stale"
+  },
+  {
+   "id": "h-hotelscom-b9bef75e14",
+   "airline_id": "h-hotelscom",
+   "airline": "호텔스닷컴",
+   "airlines_mentioned": [
+    "호텔스닷컴"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://kr.hotels.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "카드사별 최대 15% 혜택, 호텔스닷컴에서 연말 객실 싸게 잡는 법",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "카드사별 최대 15% 혜택, 호텔스닷컴에서 연말 객실 싸게 잡는 법",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55NUVUSnZ1U284c29jakFreFVQWkg0Qm1IUUhObDUtSEpncmo2TjhadmF0RXUyTFl5eUV2cGc5cXNrVFJiemd5LTVaWTg?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 15%",
+   "verification": "news",
+   "first_published": "2026-12-08",
+   "last_published": "2026-12-08",
+   "first_seen": "2026-12-08T08:18:03+09:00",
+   "last_seen": "2026-12-08T08:18:03+09:00",
+   "articles": [
+    {
+     "title": "카드사별 최대 15% 혜택, 호텔스닷컴에서 연말 객실 싸게 잡는 법",
+     "outlet": "한국IT산업뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55NUVUSnZ1U284c29jakFreFVQWkg0Qm1IUUhObDUtSEpncmo2TjhadmF0RXUyTFl5eUV2cGc5cXNrVFJiemd5LTVaWTg?oc=5",
+     "published": "2026-12-08"
+    }
+   ],
+   "status": "stale"
+  },
+  {
+   "id": "h-other-db661a0c5d",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Save up to 40% on Disney World Hotels With Priceline",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Save up to 40% on Disney World Hotels With Priceline",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hRnBZLXJTZzRaRE1FekRmbjI5bnpaX3dfX1lUeXhxUkhPXzk5ZjZVbGxLdVdWbDBWWTEwV2FwbGZTNkVwQnFXOTYwYWpPejdWTzZaeElDY2FKWmpsYk0xZURkS0VETnJPdmdMdUF0NkxNSFk?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 40%",
+   "verification": "news",
+   "first_published": "2026-12-08",
+   "last_published": "2026-12-08",
+   "first_seen": "2026-12-09T20:59:24+09:00",
+   "last_seen": "2026-12-09T20:59:24+09:00",
+   "articles": [
+    {
+     "title": "Save up to 40% on Disney World Hotels With Priceline",
+     "outlet": "Upgraded Points",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hRnBZLXJTZzRaRE1FekRmbjI5bnpaX3dfX1lUeXhxUkhPXzk5ZjZVbGxLdVdWbDBWWTEwV2FwbGZTNkVwQnFXOTYwYWpPejdWTzZaeElDY2FKWmpsYk0xZURkS0VETnJPdmdMdUF0NkxNSFk?oc=5",
+     "published": "2026-12-08"
+    }
+   ],
+   "status": "stale"
+  },
+  {
    "id": "airpremia-fe81e9c6b9",
    "airline_id": "airpremia",
    "airline": "에어프레미아",
@@ -9443,122 +9179,6 @@
      "outlet": "미주한국일보",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pT0xObU50cDl0MVoyTFpxRTJFV0ZSakl6X0MxLWg1eHpkdlRvNlBtekFIbVBoRWhqYThUaGRRZEF6MTRlbGN0U3diby04STExbTJpOFdB?oc=5",
      "published": "2026-12-04"
-    }
-   ],
-   "status": "ended"
-  },
-  {
-   "id": "h-other-09305b4913",
-   "airline_id": "h-other",
-   "airline": "브랜드 미확인",
-   "airlines_mentioned": [
-    "브랜드 미확인"
-   ],
-   "kind": "other",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "Hong Kong Disneyland Black Friday: 40% Off 2027 Stays by Dec. 15",
-   "sale_start": null,
-   "sale_end": "2026-12-15",
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "홍콩"
-   ],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "Hong Kong Disneyland Black Friday: 40% Off 2027 Stays by Dec. 15",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcDFrVF9oV3YyWGlGZzh2alJuUjVMWnVtRkRPYTJGTlZRaHpESjBydUZHcVdmRnhmTTA1TDhaZEJ3QkZETHlrVGZuZ1E0aEdCdlZCR3N6b0JJdHR0dzZiR25pZnAxelIxdlFwRzh4MUJCU3lFcFpiTlRFY3BZb1BDbWc2ZVRkbUFLSFJkTE1uOFFibmxBN2hPbw?oc=5"
-    },
-    "discount": {
-     "title": "Hong Kong Disneyland Black Friday: 40% Off 2027 Stays by Dec. 15",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcDFrVF9oV3YyWGlGZzh2alJuUjVMWnVtRkRPYTJGTlZRaHpESjBydUZHcVdmRnhmTTA1TDhaZEJ3QkZETHlrVGZuZ1E0aEdCdlZCR3N6b0JJdHR0dzZiR25pZnAxelIxdlFwRzh4MUJCU3lFcFpiTlRFY3BZb1BDbWc2ZVRkbUFLSFJkTE1uOFFibmxBN2hPbw?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "40% 할인",
-   "verification": "news",
-   "first_published": "2026-11-25",
-   "last_published": "2026-11-25",
-   "first_seen": "2026-11-25T18:10:08+09:00",
-   "last_seen": "2026-11-25T18:10:08+09:00",
-   "articles": [
-    {
-     "title": "Hong Kong Disneyland Black Friday: 40% Off 2027 Stays by Dec. 15",
-     "outlet": "https://deeparrival.com/",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcDFrVF9oV3YyWGlGZzh2alJuUjVMWnVtRkRPYTJGTlZRaHpESjBydUZHcVdmRnhmTTA1TDhaZEJ3QkZETHlrVGZuZ1E0aEdCdlZCR3N6b0JJdHR0dzZiR25pZnAxelIxdlFwRzh4MUJCU3lFcFpiTlRFY3BZb1BDbWc2ZVRkbUFLSFJkTE1uOFFibmxBN2hPbw?oc=5",
-     "published": "2026-11-25"
-    }
-   ],
-   "status": "ended"
-  },
-  {
-   "id": "jejuair-3fcaffb02f",
-   "airline_id": "jejuair",
-   "airline": "제주항공",
-   "airlines_mentioned": [
-    "제주항공"
-   ],
-   "kind": "domestic",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.jejuair.net/",
-   "iata": [
-    "7C"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "제주항공 웨이하이 9만6700원·싱가포르 13만2300원부터…15일 마감 두 특가",
-   "sale_start": null,
-   "sale_end": "2026-12-15",
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "제주항공 웨이하이 9만6700원·싱가포르 13만2300원부터…15일 마감 두 특가",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWUEtZzMtaUtiUXowZnY1N1FkOFdTLTdESjA1ajBnUEJ3MGE1M1ZlbGJFN3E4d3JObno2N0JWTzFFU1BERU1rM0lhcmlnWUFSdDJxWEkwUGd6VE4zVFJQZFhTYlltUW03NTJqWg?oc=5"
-    },
-    "discount": {
-     "title": "제주항공 웨이하이 9만6700원·싱가포르 13만2300원부터…15일 마감 두 특가",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWUEtZzMtaUtiUXowZnY1N1FkOFdTLTdESjA1ajBnUEJ3MGE1M1ZlbGJFN3E4d3JObno2N0JWTzFFU1BERU1rM0lhcmlnWUFSdDJxWEkwUGd6VE4zVFJQZFhTYlltUW03NTJqWg?oc=5"
-    }
-   },
-   "from_icn": "unknown",
-   "discount": "13만2300원부터",
-   "verification": "news",
-   "first_published": "2026-12-14",
-   "last_published": "2026-12-14",
-   "first_seen": "2026-12-14T09:14:07+09:00",
-   "last_seen": "2026-12-14T09:14:07+09:00",
-   "articles": [
-    {
-     "title": "제주항공 웨이하이 9만6700원·싱가포르 13만2300원부터…15일 마감 두 특가",
-     "outlet": "여행픽",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWUEtZzMtaUtiUXowZnY1N1FkOFdTLTdESjA1ajBnUEJ3MGE1M1ZlbGJFN3E4d3JObno2N0JWTzFFU1BERU1rM0lhcmlnWUFSdDJxWEkwUGd6VE4zVFJQZFhTYlltUW03NTJqWg?oc=5",
-     "published": "2026-12-14"
     }
    ],
    "status": "ended"
@@ -9799,6 +9419,80 @@
      "outlet": "KBS 뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUnBibi1XUGVqOHNuOWd3VjFIWjZxcmI1aWJ6Z2cxZ0c5RTRROXNZUkFSUVVLMUdSRjBpaFRuX1dJT09aampSV09fVjBxdl81R3l3MldoMk1jXzQ?oc=5",
      "published": "2026-12-07"
+    }
+   ],
+   "status": "ended"
+  },
+  {
+   "id": "h-hilton-76f38819c8",
+   "airline_id": "h-hilton",
+   "airline": "힐튼",
+   "airlines_mentioned": [
+    "힐튼"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Hilton Offer: Up to 30% Off Resorts | November 2026",
+   "sale_start": null,
+   "sale_end": "2026-12-22",
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "Hilton 25% To 30% Off Worldwide Sale For Stays Through Late 2027 (Book By December 22)",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVW9Sa2RubGFOd0I0OGd0elVmSmRTaWFkUDE3U0J2eUFjWWtST09UdW81MlhYYndtTVBHY2Ricm9oOE9tYjFSdlg4WnQ0QW4zZWhHOG9TanRUYUwwVV8yUW1XYXZtWnVLNHpWRVV1aHNIQ0U1dVJiNkxnZHZ1OTNWUmJ0VnNkcjQ2T2Z4QkRpSnNZT24xYkZJMEktekwxYTdHZzJjM2l2X3lXWW11SjdGcWtubk9TMklEdERZ?oc=5"
+    },
+    "discount": {
+     "title": "Hilton Offer: Up to 30% Off Resorts | November 2026",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GcmxjeEZQVHZiUXRDRVRYcmtUUlI1WGNkNGlzdmlYcmo2Q1dWMTNrd3hzQm9tTWNDcTEtWlBpTE14cG82MFJOSWt1QzhWdw?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 30%",
+   "verification": "news",
+   "first_published": "2026-11-13",
+   "last_published": "2026-11-27",
+   "first_seen": "2026-11-13T02:44:33+09:00",
+   "last_seen": "2026-11-29T22:17:31+09:00",
+   "articles": [
+    {
+     "title": "Hilton Offer: Up to 30% Off Resorts | November 2026",
+     "outlet": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GcmxjeEZQVHZiUXRDRVRYcmtUUlI1WGNkNGlzdmlYcmo2Q1dWMTNrd3hzQm9tTWNDcTEtWlBpTE14cG82MFJOSWt1QzhWdw?oc=5",
+     "published": "2026-11-27"
+    },
+    {
+     "title": "Hilton Launches Worldwide Hotel Sale With Up to 30% Off Stays",
+     "outlet": "Rus Tourism News",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb1E5U3JmNU02SlF2c1FBazdvWXdBXzBGekEyMzl3Y3RUVFdHanZZd2k2bkxtWWN1bXNBdTQ1ZlRKYzFKUHZ0cThCQ1NiZ2ZsR3dwSDRMclhOVFU3VmE2LUlqdVplU19fZFpUSHl4VHNjZE83SWw4VGJCME52WkYzSW94UEl4dEFNQzZFaWFKT3ljc243UDdtVVdRR21qbmVhV29zUnJR?oc=5",
+     "published": "2026-11-21"
+    },
+    {
+     "title": "Hilton 25% To 30% Off Worldwide Sale For Stays Through Late 2027 (Book By December 22)",
+     "outlet": "LoyaltyLobby",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVW9Sa2RubGFOd0I0OGd0elVmSmRTaWFkUDE3U0J2eUFjWWtST09UdW81MlhYYndtTVBHY2Ricm9oOE9tYjFSdlg4WnQ0QW4zZWhHOG9TanRUYUwwVV8yUW1XYXZtWnVLNHpWRVV1aHNIQ0U1dVJiNkxnZHZ1OTNWUmJ0VnNkcjQ2T2Z4QkRpSnNZT24xYkZJMEktekwxYTdHZzJjM2l2X3lXWW11SjdGcWtubk9TMklEdERZ?oc=5",
+     "published": "2026-11-13"
+    },
+    {
+     "title": "New Hilton Promotions: Save up to 30% on Stays With 6 Sales",
+     "outlet": "Upgraded Points",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50V3pPX3hyNk1vT0xYTHNLSUlCVnlmQWNhRlR2VWFpQ0otY0Fqdi1GQ21OalFBZ0o5WWVESnE0bGtlbk52V2xnMXZES0FpWWlIQWxtNHVJUTJjX3pXMF9v?oc=5",
+     "published": "2026-11-13"
     }
    ],
    "status": "ended"
