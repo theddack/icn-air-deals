@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:27:26+09:00",
+ "generated_at": "2026-12-22T09:14:10+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,21 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2701,
+  "rss_items": 2692,
   "outlet_feeds": 29,
-  "outlet_failed": 1,
-  "outlet_failed_feeds": [
-   "문화체육관광부: URLError"
-  ],
-  "outlet_items": 1746,
+  "outlet_failed": 0,
+  "outlet_failed_feeds": [],
+  "outlet_items": 1941,
   "outlet_new_articles": 0,
-  "outlet_enriched": 0,
+  "outlet_enriched": 1,
   "mail_articles": 12,
   "mail_new_articles": 0,
-  "articles_with_summary": 83,
-  "articles": 952,
-  "new_articles": 2,
-  "deals": 130
+  "articles_with_summary": 84,
+  "articles": 957,
+  "new_articles": 5,
+  "deals": 133
  },
  "deals": [
   {
@@ -4667,67 +4665,6 @@
    "status": "undated"
   },
   {
-   "id": "h-yeogi-4a13dbacce",
-   "airline_id": "h-yeogi",
-   "airline": "여기어때",
-   "airlines_mentioned": [
-    "여기어때"
-   ],
-   "kind": "platform",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "ko",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": "https://www.yeogi.com/",
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "엔저에 소도시 공략 가속…여기어때, 오카야마 항공·숙소 할인",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "오사카"
-   ],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {},
-   "from_icn": null,
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-12-21",
-   "last_published": "2026-12-21",
-   "first_seen": "2026-12-21T09:14:27+09:00",
-   "last_seen": "2026-12-21T13:17:34+09:00",
-   "articles": [
-    {
-     "title": "엔저에 소도시 공략 가속…여기어때, 오카야마 항공·숙소 할인",
-     "outlet": "데일리안",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQjlGa2RRVjI3b0dxMzRSV0JHTlh6YUJmQnR6cHNjQlI2M0F6RW1YdFpfU09DY0xmbGlmLTNUSEJYbVg4M0FwUTloTmZReThvNENNREgyWjJTLU52NFZjSUl6RVJGZ1ZUSkZYUG1jQXozellmdVlVYWc4OENDUGJwMHJzekwzaE1QRTVoVHRuQjBtZmJjamZyb1F6ZVNYMkh5UVhva1hKOVRZby1VX3RQektqLUd6VENVOU1OUl9PczdwMXN5OHBkTVVfeDBJMTJWaEcwSzE5Rm5sbElWSjJxaVZSUzRPNzhEYW93UHJSYmlBbTdJbWViNEhsR09BeC1LY3ZlME5vQ1JvRHJqMjdwcjhBYng0UzZNVmFqRzFDOG9Dazg?oc=5",
-     "published": "2026-12-21"
-    },
-    {
-     "title": "여기어때, 엔저 겨냥 오카야마 프로모션…숙소 최대 6만4,000원 할인",
-     "outlet": "공감신문",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91czdyNk9MUlNQMW1ZbW9qcHY2U3ZyRjRTZnQ1b0tiQXlxYWQwb05lY0oyZnBzZXFVS2pHRDRlc2ZRRmI5eEx2dE5SVXJyMUZ4dEtXN2swUjUyNmdwZ0ZWTlBBa1VPVWZP?oc=5",
-     "published": "2026-12-21"
-    },
-    {
-     "title": "\"오사카에서 오카야마로\"…여기어때, 소도시 여행 할인",
-     "outlet": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qbnpFUzl3NkJ1dG5vY1BNdnROZ29RY1ktZ2VDdDM5enM4WHNPaWhSYVlzV0xiS1ptRG8ta1lMUEtxd0tJOHZqcFdhS0Z4SktWOWxBUVBrSmtKOUJndmhCOQ?oc=5",
-     "published": "2026-12-21"
-    }
-   ],
-   "status": "undated"
-  },
-  {
    "id": "h-tripcom-d099e5ad54",
    "airline_id": "h-tripcom",
    "airline": "트립닷컴",
@@ -4777,6 +4714,60 @@
    "status": "undated"
   },
   {
+   "id": "trinity-2a8616da9d",
+   "airline_id": "trinity",
+   "airline": "트리니티항공",
+   "airlines_mentioned": [
+    "트리니티항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": "international",
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.twayair.com/",
+   "iata": [
+    "TW"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "트리니티항공 동남아 이코노미 최대 12% 할인…국제선 3만원 쿠폰은 60만원부터",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "트리니티항공 동남아 이코노미 최대 12% 할인…국제선 3만원 쿠폰은 60만원부터",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YWjFHSEk2NTd5TnZMcVRNZnAzMXBJVU9YeF9fTlhMN2NIWF9kZGFESlRrcjV1X290bFRHVEVuTnk0QTllVFA5VDQ1XzRUS0I1NjFISXI0T1hTZmtmbkhFcnh1YUJrdUtPaFAtYg?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "최대 12%",
+   "verification": "news",
+   "first_published": "2026-12-21",
+   "last_published": "2026-12-21",
+   "first_seen": "2026-12-22T09:14:10+09:00",
+   "last_seen": "2026-12-22T09:14:10+09:00",
+   "articles": [
+    {
+     "title": "트리니티항공 동남아 이코노미 최대 12% 할인…국제선 3만원 쿠폰은 60만원부터",
+     "outlet": "여행픽",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YWjFHSEk2NTd5TnZMcVRNZnAzMXBJVU9YeF9fTlhMN2NIWF9kZGFESlRrcjV1X290bFRHVEVuTnk0QTllVFA5VDQ1XzRUS0I1NjFISXI0T1hTZmtmbkhFcnh1YUJrdUtPaFAtYg?oc=5",
+     "published": "2026-12-21"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-other-74a4a8ddc6",
    "airline_id": "h-other",
    "airline": "브랜드 미확인",
@@ -4819,6 +4810,179 @@
      "outlet": "세계비즈",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11WG4zV2VwYjZnbnRwbUpTWnFEZ21VOF9KUkhGMzc2Nm1kWU9rQmppS0JLVUFKSVJuWXRJVTU4dkdrTzZtbjRuQ0V4dVFOZUlpV2JaaENfQQ?oc=5",
      "published": "2026-12-21"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-lotte-2723b9273b",
+   "airline_id": "h-lotte",
+   "airline": "롯데호텔",
+   "airlines_mentioned": [
+    "롯데호텔"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "롯데리조트, 새해맞이 할인 행사…객실 최대 28%·그린피 73% 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "롯데리조트, 새해맞이 할인 행사…객실 최대 28%·그린피 73% 할인",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCTmFyMDF1aDV5RWRrOUppRUVMMVh5enV5bmVvLVd6c0JrSnFhdm5yUmNfVDVVblBpemtPWVB2NFF4Vm90aFYzdk10SV9FWmMxbmNzZWo5MEdCVVUwWnVkczlrZUdlWVliUEMtcVFGaGx6RHPSAXdBVV95cUxOOEs0bG9kVXhIa29IbExtY21PNDkyVU1weDEzV0kzMkhjRy1YY0s0dFRCM0ZJZk9Zb1pLSkNuVUo2RUlDeEh3T0lsZVpGRE52aGpGNkp4Nkxyc0VoSjRTOXp1bE94MXJrNEJ5Ul8zZWJIRzVFb0FYRQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 28%",
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-22T09:14:10+09:00",
+   "last_seen": "2026-12-22T09:14:10+09:00",
+   "articles": [
+    {
+     "title": "롯데리조트, 새해맞이 할인 행사…객실 최대 28%·그린피 73% 할인",
+     "outlet": "핀포인트뉴스",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCTmFyMDF1aDV5RWRrOUppRUVMMVh5enV5bmVvLVd6c0JrSnFhdm5yUmNfVDVVblBpemtPWVB2NFF4Vm90aFYzdk10SV9FWmMxbmNzZWo5MEdCVVUwWnVkczlrZUdlWVliUEMtcVFGaGx6RHPSAXdBVV95cUxOOEs0bG9kVXhIa29IbExtY21PNDkyVU1weDEzV0kzMkhjRy1YY0s0dFRCM0ZJZk9Zb1pLSkNuVUo2RUlDeEh3T0lsZVpGRE52aGpGNkp4Nkxyc0VoSjRTOXp1bE94MXJrNEJ5Ul8zZWJIRzVFb0FYRQ?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-yeogi-4a13dbacce",
+   "airline_id": "h-yeogi",
+   "airline": "여기어때",
+   "airlines_mentioned": [
+    "여기어때"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": "https://www.yeogi.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "여기어때 \"오카야마 숙소 예약하면 최대 6만4000원 할인\"",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "오사카"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-21",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-21T09:14:27+09:00",
+   "last_seen": "2026-12-22T09:14:10+09:00",
+   "articles": [
+    {
+     "title": "여기어때 \"오카야마 숙소 예약하면 최대 6만4000원 할인\"",
+     "outlet": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pSThMdk5ta2hYcEQtZFo2UXhBN2c3Y1hLdXhFampBdFNFaG03YUl6VUhLTC1lXzhGNnBPSDcwYWR1VkJzZ3lKVg?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "엔저에 소도시 공략 가속…여기어때, 오카야마 항공·숙소 할인",
+     "outlet": "데일리안",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQjlGa2RRVjI3b0dxMzRSV0JHTlh6YUJmQnR6cHNjQlI2M0F6RW1YdFpfU09DY0xmbGlmLTNUSEJYbVg4M0FwUTloTmZReThvNENNREgyWjJTLU52NFZjSUl6RVJGZ1ZUSkZYUG1jQXozellmdVlVYWc4OENDUGJwMHJzekwzaE1QRTVoVHRuQjBtZmJjamZyb1F6ZVNYMkh5UVhva1hKOVRZby1VX3RQektqLUd6VENVOU1OUl9PczdwMXN5OHBkTVVfeDBJMTJWaEcwSzE5Rm5sbElWSjJxaVZSUzRPNzhEYW93UHJSYmlBbTdJbWViNEhsR09BeC1LY3ZlME5vQ1JvRHJqMjdwcjhBYng0UzZNVmFqRzFDOG9Dazg?oc=5",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "여기어때, 엔저 겨냥 오카야마 프로모션…숙소 최대 6만4,000원 할인",
+     "outlet": "공감신문",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91czdyNk9MUlNQMW1ZbW9qcHY2U3ZyRjRTZnQ1b0tiQXlxYWQwb05lY0oyZnBzZXFVS2pHRDRlc2ZRRmI5eEx2dE5SVXJyMUZ4dEtXN2swUjUyNmdwZ0ZWTlBBa1VPVWZP?oc=5",
+     "published": "2026-12-21"
+    },
+    {
+     "title": "\"오사카에서 오카야마로\"…여기어때, 소도시 여행 할인",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qbnpFUzl3NkJ1dG5vY1BNdnROZ29RY1ktZ2VDdDM5enM4WHNPaWhSYVlzV0xiS1ptRG8ta1lMUEtxd0tJOHZqcFdhS0Z4SktWOWxBUVBrSmtKOUJndmhCOQ?oc=5",
+     "published": "2026-12-21"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-4723ed6e0a",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "‘Deal of the year’: 66% off ‘luxe’ Bangkok stay",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "방콕"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "‘Deal of the year’: 66% off ‘luxe’ Bangkok stay",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzhUaTVYSDRJbXZHeV9JOHNkZi1WbXcwWlBlWl9fVUxGVjNzWGd0Y0lyUVotbVdUVVhvUWJpU244WmJ4ZVBueW1kVTNpUjJVU1VSTzU5eWJKV3JQa1VoTGRfY2tPa191dWhuVEt1b0NYdTdtdHVXWVdTQW5RbmZlTW1Ray0yM3kwb2hpak1pVjJXZG9qOFVoTzV5MkloOVBhN1ZPX0Q5ZlJGcWl4UmVBMGU4TmFSUFdqX19BN3Bn0gHDAUFVX3lxTE4tTWx2OUVFOTl6VWFVVzR3b1BjOWd6dUE1UG5Fc2M3QTB0Unl5Q1Vta3ZuNWpBcXBnMnpvOEtueDh5WF9ZdGlWMjk1Z2ZvWE5KQ1RBQWxUTDhERzB1YU5YOE5IQy1ZSGN3ZS1FcDM4eTUxY0gwX2xpOE5KSHp0MmUyX3Q5Nmk4UnlXdHNUTDRTNTViVEt2Y3NpelhDc0Y5bEdUN01TZXprbl9iZHVDdU9SNWFUMlpxUUt4ZTktdXEybkxuQQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "66% 할인",
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-22T09:14:10+09:00",
+   "last_seen": "2026-12-22T09:14:10+09:00",
+   "articles": [
+    {
+     "title": "‘Deal of the year’: 66% off ‘luxe’ Bangkok stay",
+     "outlet": "Escape Australia",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVzhUaTVYSDRJbXZHeV9JOHNkZi1WbXcwWlBlWl9fVUxGVjNzWGd0Y0lyUVotbVdUVVhvUWJpU244WmJ4ZVBueW1kVTNpUjJVU1VSTzU5eWJKV3JQa1VoTGRfY2tPa191dWhuVEt1b0NYdTdtdHVXWVdTQW5RbmZlTW1Ray0yM3kwb2hpak1pVjJXZG9qOFVoTzV5MkloOVBhN1ZPX0Q5ZlJGcWl4UmVBMGU4TmFSUFdqX19BN3Bn0gHDAUFVX3lxTE4tTWx2OUVFOTl6VWFVVzR3b1BjOWd6dUE1UG5Fc2M3QTB0Unl5Q1Vta3ZuNWpBcXBnMnpvOEtueDh5WF9ZdGlWMjk1Z2ZvWE5KQ1RBQWxUTDhERzB1YU5YOE5IQy1ZSGN3ZS1FcDM4eTUxY0gwX2xpOE5KSHp0MmUyX3Q5Nmk4UnlXdHNUTDRTNTViVEt2Y3NpelhDc0Y5bEdUN01TZXprbl9iZHVDdU9SNWFUMlpxUUt4ZTktdXEybkxuQQ?oc=5",
+     "published": "2026-12-22"
     }
    ],
    "status": "undated"
