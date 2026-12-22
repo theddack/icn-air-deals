@@ -7654,26 +7654,6 @@
     "new": "2026-12-21"
    }
   },
-  "h-hilton-76f38819c8": {
-   "info": {
-    "airline": "h-hilton",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-22",
-    "dests": [],
-    "last": "2026-11-27",
-    "urls": [
-     "76f38819c8",
-     "9980053e35",
-     "c6f7900de8",
-     "fdc35279e7"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-13",
-    "closing_tomorrow": "2026-12-21"
-   }
-  },
   "h-lotte-92b1b2a42e": {
    "info": {
     "airline": "h-lotte",
@@ -7721,13 +7701,78 @@
    "kinds": {
     "new": "2026-12-21"
    }
+  },
+  "h-hilton-76f38819c8": {
+   "info": {
+    "airline": "h-hilton",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-22",
+    "dests": [],
+    "last": "2026-11-27",
+    "urls": [
+     "76f38819c8",
+     "9980053e35",
+     "c6f7900de8",
+     "fdc35279e7"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-13",
+    "closing_tomorrow": "2026-12-21",
+    "closing_today": "2026-12-22"
+   }
+  },
+  "trinity-2a8616da9d": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-21",
+    "urls": [
+     "2a8616da9d"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
+  },
+  "h-lotte-2723b9273b": {
+   "info": {
+    "airline": "h-lotte",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "2723b9273b"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
+  },
+  "h-other-4723ed6e0a": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "4723ed6e0a"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-22"
+   }
   }
  },
  "slots": {
-  "2026-12-14": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-15": {
    "morning": "sent",
    "evening": "sent"
@@ -7755,10 +7800,13 @@
   "2026-12-21": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-22": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-21T18:21:17+09:00",
- "drops_day": "2026-12-21",
+ "saved_at": "2026-12-22T09:22:14+09:00",
+ "drops_day": "2026-12-22",
  "drops": {
   "SGN": {
    "price": 379000,
@@ -7801,8 +7849,8 @@
    "date": "2026-12-09"
   },
   "KLO": {
-   "price": 416000,
-   "date": "2026-12-14"
+   "price": 410000,
+   "date": "2026-12-22"
   },
   "BKK": {
    "price": 454400,
