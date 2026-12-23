@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:17:38+09:00",
+ "generated_at": "2026-12-23T22:26:00+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2708,
+  "rss_items": 2722,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2107,
+  "outlet_items": 2106,
   "outlet_new_articles": 0,
-  "outlet_enriched": 0,
+  "outlet_enriched": 1,
   "mail_articles": 13,
   "mail_new_articles": 0,
-  "articles_with_summary": 86,
-  "articles": 1014,
-  "new_articles": 3,
-  "deals": 150
+  "articles_with_summary": 87,
+  "articles": 1015,
+  "new_articles": 1,
+  "deals": 151
  },
  "deals": [
   {
@@ -1595,8 +1595,8 @@
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6SjRPbnhfSGRXTlp5NF92YWZUb051aWN4Z19xeHNDV29NQ3dqNlQ4cjZTamlIcXdzckdDUVl1dUw1NVV2dVl6M2NwenhsUmtUNWpyZnRMTjRrZE8yNGVoZHp1czlMU3ZwOXJyYk90WkRvTEFY?oc=5"
     },
     "travel": {
-     "title": "핀포인트뉴스 요약문: 탑승 기간은 12월 23일부터 2027년 3월 16일까지다.",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517009"
+     "title": "트래블데일리 요약문: …0만9900원 ▲동남아 14만9900원부터 판매되며, 탑승 기간은 12월 23일부터 내년 3월 16일까지다.…",
+     "url": "https://www.traveldaily.co.kr/news/articleView.html?idxno=73130"
     },
     "discount": {
      "title": "에어부산, 연말 국제선 특가… 일본 편도 9만2900원부터",
@@ -2564,6 +2564,58 @@
      "title": "People are swiping up this hotel and golf resort offer with 52% off",
      "outlet": "Her.ie",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzA0Y3FDNTFSc2tkMEZib3QwVzJYY0VEdjQ4OHBOcTRTdThIMmdid3kyY094d3k1ZE9ueUZfLVI1cDZqdnZ1N3pXWk9weFNvcU1IQ2ZXR1J0bTlIZk9ZZWxlaUtVd1U4V3p6RV9KblhjTUxSdG9RbTNCRkNyNVNyMjFadmtackMwazlyWQ?oc=5",
+     "published": "2026-12-09"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-38fd64b777",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Make Your Home Smell Like a Five-Star Hotel With This Luxe Diffuser, Up to 40% Off",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Make Your Home Smell Like a Five-Star Hotel With This Luxe Diffuser, Up to 40% Off",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0pUdUNQWEgtVHdLQS1XUEZBYjE4WjZPYXozWTU1QkRqRDFVcTVNQ05PWTFadU1sazRkMVpNTzZvYm5YcTFxbTF0NVRlUlJRY2tGY1JObWwzWDllbFk1U09aWUdGcW5YVnJfWDB0LS1FaF9ncXJPSEp5NkNMd2R1dGFBRm5XczJuYWZsUlhxU2RPcFU?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 40%",
+   "verification": "news",
+   "first_published": "2026-12-09",
+   "last_published": "2026-12-09",
+   "first_seen": "2026-12-23T22:26:00+09:00",
+   "last_seen": "2026-12-23T22:26:00+09:00",
+   "articles": [
+    {
+     "title": "Make Your Home Smell Like a Five-Star Hotel With This Luxe Diffuser, Up to 40% Off",
+     "outlet": "The Daily Beast",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0pUdUNQWEgtVHdLQS1XUEZBYjE4WjZPYXozWTU1QkRqRDFVcTVNQ05PWTFadU1sazRkMVpNTzZvYm5YcTFxbTF0NVRlUlJRY2tGY1JObWwzWDllbFk1U09aWUdGcW5YVnJfWDB0LS1FaF9ncXJPSEp5NkNMd2R1dGFBRm5XczJuYWZsUlhxU2RPcFU?oc=5",
      "published": "2026-12-09"
     }
    ],
