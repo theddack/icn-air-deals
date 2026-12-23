@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:23:01+09:00",
+ "generated_at": "2026-12-23T22:17:38+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,21 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2744,
+  "rss_items": 2708,
   "outlet_feeds": 29,
-  "outlet_failed": 1,
-  "outlet_failed_feeds": [
-   "문화체육관광부: URLError"
-  ],
-  "outlet_items": 2276,
+  "outlet_failed": 0,
+  "outlet_failed_feeds": [],
+  "outlet_items": 2107,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 86,
-  "articles": 1011,
-  "new_articles": 0,
-  "deals": 149
+  "articles": 1014,
+  "new_articles": 3,
+  "deals": 150
  },
  "deals": [
   {
@@ -5584,6 +5582,61 @@
    "status": "undated"
   },
   {
+   "id": "vietjet-ed4c037c88",
+   "airline_id": "vietjet",
+   "airline": "비엣젯항공",
+   "airlines_mentioned": [
+    "비엣젯항공"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.vietjetair.com/ko",
+   "iata": [
+    "VJ",
+    "VZ"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "비엣젯 베트남 편도 12만9천원부터…짐 부친다면 디럭스 15% 할인도 따져보세요",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "비엣젯 베트남 편도 12만9천원부터…짐 부친다면 디럭스 15% 할인도 따져보세요",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5NWEyOVlxdDdFVVlGclFrQ1dmc295WmU1R3E1MHg5d3dZVXZ5ZWxGSWRKZ1Y1blE5T2dFbzlEXzQyRm9lMktZczJaYXBrVkl6Tkk1dmU4S1NTRTVFMk5MRFpWLWUzUVJ5NTlRcA?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "15% 할인",
+   "verification": "news",
+   "first_published": "2026-12-23",
+   "last_published": "2026-12-23",
+   "first_seen": "2026-12-23T22:17:38+09:00",
+   "last_seen": "2026-12-23T22:17:38+09:00",
+   "articles": [
+    {
+     "title": "비엣젯 베트남 편도 12만9천원부터…짐 부친다면 디럭스 15% 할인도 따져보세요",
+     "outlet": "여행픽",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5NWEyOVlxdDdFVVlGclFrQ1dmc295WmU1R3E1MHg5d3dZVXZ5ZWxGSWRKZ1Y1blE5T2dFbzlEXzQyRm9lMktZczJaYXBrVkl6Tkk1dmU4S1NTRTVFMk5MRFpWLWUzUVJ5NTlRcA?oc=5",
+     "published": "2026-12-23"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "airbusan-34d1284fd5",
    "airline_id": "airbusan",
    "airline": "에어부산",
@@ -5610,7 +5663,12 @@
    "sale_end": null,
    "travel_start": null,
    "travel_end": null,
-   "routes": [],
+   "routes": [
+    {
+     "origin": null,
+     "destination": "일본"
+    }
+   ],
    "regions": [],
    "conditions": [],
    "conflicts": [],
@@ -5618,6 +5676,10 @@
     "discount": {
      "title": "에어부산, 국제선 29개 노선 연말 특가…일본 9만원대부터",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jcTFZbnAxeWVWTmdjc1VvblRZcl96VVFNNzI3LVhBS0JKNWlCdDNjamtVSnNIN1k4cTZKcThpT1lMd0F5NHAxZkhVZVEyazV5TEJUR1VmOFF0RGl2RTR1czVsUGVIdHZWVTlpbkdoWjQ?oc=5"
+    },
+    "route": {
+     "title": "에어부산, 연말 항공권 특가… 일본 노선 9만원대부터",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZMmhfckpHVjlHVTRoMzFvb1hyUHFJdE5hdURXaG00bDl1aUE1REt2eUlLMENoSXVtRTRZeGZSb1FWamFZeUloVm5pbmFLa3F3bEFUM2NqcjBxdEFnZHZsTg?oc=5"
     }
    },
    "from_icn": "unknown",
@@ -5626,12 +5688,24 @@
    "first_published": "2026-12-23",
    "last_published": "2026-12-23",
    "first_seen": "2026-12-23T09:20:18+09:00",
-   "last_seen": "2026-12-23T18:12:03+09:00",
+   "last_seen": "2026-12-23T22:17:38+09:00",
    "articles": [
     {
      "title": "에어부산, 국제선 29개 노선 연말 특가…일본 9만원대부터",
      "outlet": "코리아데일리",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jcTFZbnAxeWVWTmdjc1VvblRZcl96VVFNNzI3LVhBS0JKNWlCdDNjamtVSnNIN1k4cTZKcThpT1lMd0F5NHAxZkhVZVEyazV5TEJUR1VmOFF0RGl2RTR1czVsUGVIdHZWVTlpbkdoWjQ?oc=5",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "에어부산, 국제선 29개 전 노선 ‘2026 FINAL CALL!’ 연말 특가 돌입",
+     "outlet": "경남일보",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hWTEyZTFEeFFPTWd2SDJBUDQxYmp3Y0VvSXJNbXVyVWFjaEEydm10aVVSd1VHTHAwRmV3bjJlQmI4a2ZzUGlCUFhOZnhYak5BYkNpUmFFbktaWDJ4YnZrUW44a1lRQ2JDcERr?oc=5",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "에어부산, 연말 항공권 특가… 일본 노선 9만원대부터",
+     "outlet": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZMmhfckpHVjlHVTRoMzFvb1hyUHFJdE5hdURXaG00bDl1aUE1REt2eUlLMENoSXVtRTRZeGZSb1FWamFZeUloVm5pbmFLa3F3bEFUM2NqcjBxdEFnZHZsTg?oc=5",
      "published": "2026-12-23"
     },
     {
