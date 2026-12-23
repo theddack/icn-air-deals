@@ -3275,28 +3275,6 @@
     "new": "2026-11-16"
    }
   },
-  "h-modetour-3d19fada33": {
-   "info": {
-    "airline": "h-modetour",
-    "name": "메가세일",
-    "sale_start": "2026-11-16",
-    "sale_end": "2026-12-24",
-    "dests": [],
-    "last": "2026-11-16",
-    "urls": [
-     "2d8b6ec25b",
-     "31533db364",
-     "3af7fdeed4",
-     "3d19fada33",
-     "cc5c9b7246",
-     "f6ed50fb16"
-    ]
-   },
-   "kinds": {
-    "start_today": "2026-11-16",
-    "new": "2026-11-16"
-   }
-  },
   "h-nol-f1a48abbf0": {
    "info": {
     "airline": "h-nol",
@@ -7977,7 +7955,7 @@
     "new": "2026-12-23"
    }
   },
-  "airbusan-c380a340ba": {
+  "airbusan-2e0dd6a143": {
    "info": {
     "airline": "airbusan",
     "name": "",
@@ -7989,15 +7967,129 @@
     "last": "2026-12-23",
     "urls": [
      "26fe33db19",
+     "2e0dd6a143",
+     "37ea3e6f5e",
      "4954ea405e",
      "4c7b67178a",
+     "566faf460d",
+     "59a4fa4106",
+     "644c75c14f",
+     "6d043204dc",
      "92e5e1e259",
+     "9d05fc2352",
      "be081e12cf",
-     "c380a340ba"
+     "c67c9a59b6",
+     "e932d2704a",
+     "eddaa37b2e"
     ]
    },
    "kinds": {
     "start_today": "2026-12-23",
+    "new": "2026-12-23"
+   }
+  },
+  "h-modetour-3d19fada33": {
+   "info": {
+    "airline": "h-modetour",
+    "name": "메가세일",
+    "sale_start": "2026-11-16",
+    "sale_end": "2026-12-24",
+    "dests": [],
+    "last": "2026-11-16",
+    "urls": [
+     "2d8b6ec25b",
+     "31533db364",
+     "3af7fdeed4",
+     "3d19fada33",
+     "cc5c9b7246",
+     "f6ed50fb16"
+    ]
+   },
+   "kinds": {
+    "start_today": "2026-11-16",
+    "new": "2026-11-16",
+    "closing_tomorrow": "2026-12-23"
+   }
+  },
+  "h-marriott-f0aac2ceae": {
+   "info": {
+    "airline": "h-marriott",
+    "name": "",
+    "sale_start": "2026-12-25",
+    "sale_end": "2027-01-10",
+    "dests": [],
+    "last": "2026-12-17",
+    "urls": [
+     "f0aac2ceae"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-23"
+   }
+  },
+  "h-other-7f7653f4cf": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-16",
+    "urls": [
+     "7f7653f4cf"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-23"
+   }
+  },
+  "h-other-c8b7061519": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "c8b7061519"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-23"
+   }
+  },
+  "multi-23eda9ce6e": {
+   "info": {
+    "airline": "multi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-23",
+    "urls": [
+     "23eda9ce6e"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-23"
+   }
+  },
+  "airbusan-34d1284fd5": {
+   "info": {
+    "airline": "airbusan",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-23",
+    "urls": [
+     "34d1284fd5",
+     "a01f17c7b4",
+     "c380a340ba"
+    ]
+   },
+   "kinds": {
     "new": "2026-12-23"
    }
   }
@@ -8032,10 +8124,11 @@
    "evening": "sent"
   },
   "2026-12-23": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-23T09:29:40+09:00",
+ "saved_at": "2026-12-23T18:22:44+09:00",
  "drops_day": "2026-12-23",
  "drops": {
   "SGN": {
