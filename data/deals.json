@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:26:29+09:00",
+ "generated_at": "2026-12-23T15:33:06+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2824,
+  "rss_items": 2782,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2252,
+  "outlet_items": 2255,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
   "articles_with_summary": 86,
-  "articles": 1003,
+  "articles": 1007,
   "new_articles": 4,
-  "deals": 147
+  "deals": 148
  },
  "deals": [
   {
@@ -4925,7 +4925,7 @@
    "first_published": "2026-12-22",
    "last_published": "2026-12-22",
    "first_seen": "2026-12-22T13:17:39+09:00",
-   "last_seen": "2026-12-22T13:17:39+09:00",
+   "last_seen": "2026-12-23T15:33:06+09:00",
    "articles": [
     {
      "title": "NOL, 싱가포르 관광기관과 맞손...항공권·현지 체험 등 할인",
@@ -4949,6 +4949,12 @@
      "title": "싱가포르 숙소 최대 6만원 할인…NOL, 현지 3개 관광기관과 협력",
      "outlet": "뉴스탭",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lQk1WR1VCelRNd1JPb0c4aXJPNlh3LThudlV1X2NzZ1JPRGJHVnd6aXNaM1VOdlZCUnI5UWpCZ3RVV1VrMUNxbDNHcTNBcVo2a2VMdHFPd3dIMnlna2Y1WEZrTG1MVjg4YTcyNw?oc=5",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "NOL, 싱가포르 여행 특가전 진행…겨울철 해외여행 수요 공략",
+     "outlet": "뉴스워치",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBX0hscUpTMWlUZDJOczJrTjk1WVZiNm0yY29ZQjRxUm53SGZlSGhNOGNEUDY0WlVnNTM2NTd1NnltdDBQaXY4M2tYaW5XakN0M1NXV3BaSTQ0dlBZN0JZbzluYnBQUVYyV0E?oc=5",
      "published": "2026-12-22"
     },
     {
@@ -5509,7 +5515,7 @@
    "status": "undated"
   },
   {
-   "id": "airbusan-a01f17c7b4",
+   "id": "airbusan-2e0dd6a143",
    "airline_id": "airbusan",
    "airline": "에어부산",
    "airlines_mentioned": [
@@ -5551,12 +5557,24 @@
    "first_published": "2026-12-23",
    "last_published": "2026-12-23",
    "first_seen": "2026-12-23T13:17:36+09:00",
-   "last_seen": "2026-12-23T13:17:36+09:00",
+   "last_seen": "2026-12-23T15:33:06+09:00",
    "articles": [
     {
      "title": "에어부산, 국제선 29개 노선 연말 특가…일본 9만원대부터",
      "outlet": "코리아데일리",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jcTFZbnAxeWVWTmdjc1VvblRZcl96VVFNNzI3LVhBS0JKNWlCdDNjamtVSnNIN1k4cTZKcThpT1lMd0F5NHAxZkhVZVEyazV5TEJUR1VmOFF0RGl2RTR1czVsUGVIdHZWVTlpbkdoWjQ?oc=5",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "에어부산, 국제선 전 노선…일주일간 연말 프로모션",
+     "outlet": "OBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LU3J3UF9KSWo0SFdKdUFqMWplbGVnZS1Mb3ZLbnlJSENRRy1nYVU3RzlybGZJdmZWcHctVGRJYWhlSTRYbF9mQjI1X2gzOWZiYlBENUppOHlsZDlMNElCVWtUMGNqV29zWXc?oc=5",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "에어부산, 국제선 전 노선 대상 연말 프로모션",
+     "outlet": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LdVdLOG9aN2ZaejR6dkhJRlhmeTB1U2diSUE5LWMyMl9mZ2JTUHRWZnVqNEF3aXpYUnpPbXJiS3NnbVA0Y1RWM19pY1hXUm9Ianc?oc=5",
      "published": "2026-12-23"
     }
    ],
@@ -8281,6 +8299,60 @@
      "title": "진에어, 연말 국내선 10개 노선 특가…제주행 2만원대부터",
      "outlet": "https://www.ppss.kr/",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04a0RJZlNUX2dzOG5SVTZ0WG5oZ2UzTHFxM2tOcE5JdXBkb1diVjFGWkFnNk9MbW01QzloaXZSeVByeGJ2X0NCOHlIU0gwRGlZSEJocXYxQmZ3Uk52MWFYdmdKVjk?oc=5",
+     "published": "2026-12-01"
+    }
+   ],
+   "status": "stale"
+  },
+  {
+   "id": "h-ihg-05bfb34759",
+   "airline_id": "h-ihg",
+   "airline": "IHG",
+   "airlines_mentioned": [
+    "IHG"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "IHG One Rewards: 15% Off Reward Nights at New Hotels, Including 8 in Canada",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "캐나다"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "IHG One Rewards: 15% Off Reward Nights at New Hotels, Including 8 in Canada",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0E0VFVhLW9ub3k0dGpNcTB6elduTGlfeEoycnRfNkoyMVZCSEZJWHNJNW96aXEzQXU5Wnloa0lXZ0U0N3plSXUyN1NmLXJWbXVjWnQzcncxRlRJQ3U5aU1kMk5MaThhai0zUERBbDBZZEFQWkgweTB1WDVtanhXSWFPUzlVVmFWeGRpSFRLeTJBUQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "15% 할인",
+   "verification": "news",
+   "first_published": "2026-12-01",
+   "last_published": "2026-12-01",
+   "first_seen": "2026-12-23T15:33:06+09:00",
+   "last_seen": "2026-12-23T15:33:06+09:00",
+   "articles": [
+    {
+     "title": "IHG One Rewards: 15% Off Reward Nights at New Hotels, Including 8 in Canada",
+     "outlet": "Milesopedia",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0E0VFVhLW9ub3k0dGpNcTB6elduTGlfeEoycnRfNkoyMVZCSEZJWHNJNW96aXEzQXU5Wnloa0lXZ0U0N3plSXUyN1NmLXJWbXVjWnQzcncxRlRJQ3U5aU1kMk5MaThhai0zUERBbDBZZEFQWkgweTB1WDVtanhXSWFPUzlVVmFWeGRpSFRLeTJBUQ?oc=5",
      "published": "2026-12-01"
     }
    ],
