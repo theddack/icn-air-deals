@@ -7928,13 +7928,80 @@
    "kinds": {
     "new": "2026-12-22"
    }
+  },
+  "airbusan-26fe33db19": {
+   "info": {
+    "airline": "airbusan",
+    "name": "",
+    "sale_start": "2026-12-23",
+    "sale_end": "2026-12-29",
+    "dests": [
+     "일본"
+    ],
+    "last": "2026-12-23",
+    "urls": [
+     "26fe33db19",
+     "4954ea405e",
+     "4c7b67178a",
+     "92e5e1e259",
+     "be081e12cf"
+    ]
+   },
+   "kinds": {
+    "start_today": "2026-12-23",
+    "new": "2026-12-23"
+   }
+  },
+  "h-other-e78856bb56": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-20",
+    "urls": [
+     "e78856bb56"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-23"
+   }
+  },
+  "h-other-cfa9cc7cab": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "cfa9cc7cab"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-23"
+   }
+  },
+  "h-nol-9a9495179e": {
+   "info": {
+    "airline": "h-nol",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-23",
+    "urls": [
+     "9a9495179e"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-23"
+   }
   }
  },
  "slots": {
-  "2026-12-15": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-16": {
    "morning": "sent",
    "evening": "sent"
@@ -7962,10 +8029,13 @@
   "2026-12-22": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-23": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-22T18:16:50+09:00",
- "drops_day": "2026-12-22",
+ "saved_at": "2026-12-23T09:20:17+09:00",
+ "drops_day": "2026-12-23",
  "drops": {
   "SGN": {
    "price": 379000,
@@ -8016,8 +8086,16 @@
    "date": "2026-12-17"
   },
   "HAN": {
-   "price": 299000,
-   "date": "2026-12-20"
+   "price": 249000,
+   "date": "2026-12-23"
+  },
+  "MDC": {
+   "price": 345000,
+   "date": "2026-12-23"
+  },
+  "BKI": {
+   "price": 419000,
+   "date": "2026-12-23"
   }
  },
  "weekly": "2026-12-20",
