@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:26:00+09:00",
+ "generated_at": "2026-12-24T01:52:27+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2722,
+  "rss_items": 2734,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2106,
+  "outlet_items": 1941,
   "outlet_new_articles": 0,
-  "outlet_enriched": 1,
+  "outlet_enriched": 0,
   "mail_articles": 13,
   "mail_new_articles": 0,
-  "articles_with_summary": 87,
-  "articles": 1015,
-  "new_articles": 1,
-  "deals": 151
+  "articles_with_summary": 85,
+  "articles": 1010,
+  "new_articles": 3,
+  "deals": 148
  },
  "deals": [
   {
@@ -938,151 +938,6 @@
    "status": "live"
   },
   {
-   "id": "h-stayfesta-cf2046f52e",
-   "airline_id": "h-stayfesta",
-   "airline": "숙박세일 페스타",
-   "airlines_mentioned": [
-    "숙박세일 페스타"
-   ],
-   "kind": "campaign",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "domestic",
-   "lang": "ko",
-   "trial": false,
-   "baseline": "hotel",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": "숙박세일페스타",
-   "headline": "추석 맞이 '대한민국 숙박세일 페스타' 개최, 할인권 20만 장 배포",
-   "sale_start": "2026-11-22",
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "가평",
-    "강원"
-   ],
-   "conditions": [
-    "연박"
-   ],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "강원도 22일부터 ‘숙박세일페스타’…연박시 최대 7만원 할인",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xUUo4aHd5R1c1U3JoNmlFWFpaaUREVzZqc0xOTFgxeVpleEthTlhPT19tQ2xxQllXY2pjc3J4bGtOcU80ck5kYzItRW91Vk1FRlozNWxvSkdmTDJlWXpfcllycFdYVFRXSGI0YUoxa2JScFE?oc=5"
-    },
-    "discount": {
-     "title": "강원도 22일부터 ‘숙박세일페스타’…연박시 최대 7만원 할인",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xUUo4aHd5R1c1U3JoNmlFWFpaaUREVzZqc0xOTFgxeVpleEthTlhPT19tQ2xxQllXY2pjc3J4bGtOcU80ck5kYzItRW91Vk1FRlozNWxvSkdmTDJlWXpfcllycFdYVFRXSGI0YUoxa2JScFE?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 7만원 할인",
-   "verification": "news",
-   "first_published": "2026-11-08",
-   "last_published": "2026-12-14",
-   "first_seen": "2026-11-21T09:14:13+09:00",
-   "last_seen": "2026-12-18T09:14:11+09:00",
-   "articles": [
-    {
-     "title": "추석 맞이 '대한민국 숙박세일 페스타' 개최, 할인권 20만 장 배포",
-     "outlet": ":: 위즈경제 ::",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53YldOcFNJTWNxYXQyNHdLdHBJTWxYam5kbVRvdmJBNDhuVVNWR3dGWm5xWXk3TVhCS2ZQMXdsOFFNVVdEb1h3ZEk4bmdlOGIyRlhfaw?oc=5",
-     "published": "2026-12-14"
-    },
-    {
-     "title": "롯데온, ‘여름맞이 숙박세일 페스타’",
-     "outlet": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyMkR5Y1p0dDE2X1RaVkFlNTlwRmYtWkcwNWk0cUNnemkyM1JUaUNQLXBlU09aZTdJYnE5THdnSTJLV1puR2hwMkJWMGU1Wk1RWHdLSjhlS1VFOVJJRFUwWl8zaVdDQlpZ?oc=5",
-     "published": "2026-12-06"
-    },
-    {
-     "title": "가평 숙박세일 페스타, 숙박 소비 16억5천만원 기록",
-     "outlet": "숙박매거진",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NclNkY21oQmd2dkxPLVhpN1ltSU5HMXNYMWFKRHo1ZFlLSTNramtIa2E3T1VzZi16SVRnenRuYTZ1R3BkamdNZGtqcERnNTZ6NWxFeXVKVElLVWt0UHhWYWpjU0lHa2NNeUFYUlBRVWc?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "[가평 소식] ‘2026년 하반기 가평군 숙박세일 페스타’ 큰 성과 외",
-     "outlet": "이뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tUmdXSXp5UXJheGtGcEhWOVZPcTE1WnZSYmNRUWRyMTluMDBCVUV5d3JGVEdfS2FfcTlqN0l5YlFHQWdOTkxlRzVZZlo4MUpVYkZrRGNWRWp2dGk4SXFkWmg4TlJ4aXFrRG1na3ZfbULSAXRBVV95cUxNRGV6Q09WYzBFR0JRRkllbmtNdDFiRDQ1alJQbThaci01SFVIdGJiU1Y1ZzdReW9XWkstYTA2Rk5vNE9TdjlEZWxxODZGek1yaEpuQmFnVGYwZ3JfOUR1RXowMUdIakR1RE91SThGM2F5S2RpVg?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "가평군, 숙박세일 페스타 소비액 16억5천만원 달성",
-     "outlet": "전국매일신문",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BaVZicVZPcTVuc3llTWc5MENNdmpFUTc2WWFlcjNVT0F5QXRkUHdLWVpadzNsd1VuYWU2R3VtU3FNdkpYVkF3V0Y1ZmF6REx3b0NuV1paRzFRbVBrMlRaT1BNdnNYYnpFb1pmdXBB?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "가평군 숙박세일 페스타 큰 성과 이뤄",
-     "outlet": "국제뉴스",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51UFlFd1hwbjJrTjRKemdsNFNRNF9mOFM5MlptT3FUVUdXUzBDU3MxX29uc19nTXZ4akJtNFhkWHgyRUZkOEpsN29aSEJ5RzluVHMyMk9INmFsR2dmcGpyNXdGby1GdTgzZjFQMUR3?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "가평군 숙박세일 페스타 큰 성과",
-     "outlet": "경기도민일보 미디어",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02X0x5UTdOc0hhZTFoVFhVTzVqRUh1cVY2cVJGbUNtUnZMYU1vZ3liVldXeHV5cWdYMlY4NWVwV1gwbGh3LXRoRkQ1MjVsTzc4RC1RV1dTTW9NdFZwOVdTYVc0RVFQdFI2TWc?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "가평군, 하반기 숙박세일 페스타 16억5천만 원 소비 효과",
-     "outlet": "경기인저널",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NeWJxUEdqZ3pScC1CV0VFMTM1NEtMODdkTUdVbmpFUmRKeE13M2tJTFVQT21pMlJwcF9keGg5RkM0QW8zaHBMR1JTMTVURHZER2s4ZGl5aGFDNmtUclNoZkdPRnA?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "가평군 \"하반기 숙박세일 페스타 2만5000여명 이용\"",
-     "outlet": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82RnRtWjNsZW82SDJUcURaZUlmQVgxYzJFNmFhSHIzQVUtWlI3QVlIMXpteUtNTVctQWZrOW01eEswNzRZWlZBUGZCc3VZTExwS1VydzhCLWViZmI0V0EwZdIBeEFVX3lxTE5PcjBBVUM1UVlUbEJuWEJ2ZHlGSDVxV3ItTTl0Vm5NemlnOENXaDFISTZWMkZoTzFQeW50ZnpaRy04cTBZa0N2czhLYlFra05SWHZSM1ZCVHlOVFNqNDlwQTd6T1ZmZm5JWnFsOGRpeGxocHpsV2xhNQ?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "'가평 숙박세일 페스타' 지역경제 활성화 효과 '톡톡'",
-     "outlet": "동행미디어 시대",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvMlZ2UVM2X3Uta2t5WlNWNGFCbTRRdHZqYmpzTWFBai1ZbC1LN2JKMkM4Vi1sTHM2UXVTYThXUDRDMFgzOWk2WmRha2lJQ0gwdVhmLVRHVldUeWtfaVE?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "가평군 숙박세일 페스타, 숙박 소비액 16억 5천만 원…체류형 관광 활성화",
-     "outlet": "뉴스21 통신",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3RlN6YktPZmxLa3kxeUNSeEtTWWFIQlZnYUNJaVpTX3NlLUFSMUlEVF9RTGpDV001Zm5TWnlYTmUyRXprWnVabGRmQmJvUjE0Z1ZZSWd3?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "가평군 숙박세일 페스타, 숙박 소비액 16억5000만원 기록",
-     "outlet": "경기평화신문",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XU201YVFfMXh4YWhYREV3WFJvOE5Ec3VKTnNadE50dy1LWDhKTFRGSDZUOUpWV21NTmozNGNtdmdHREJLMVNWRDJn?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "가평군 숙박세일 페스타, 소비액 16억5000만원…체류형 관광 활성화",
-     "outlet": "아이뉴스24",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VcXRJaXZyLWJPRXY4OEpkV0dQVEp2OWJLeDhibXN5T1Z6TENQQ2puem1zNzRZNFJTWF9peFF4bG5rVmZ2TTlrR01pdw?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "가평군, 숙박세일 페스타로 관광객 유치 성과",
-     "outlet": "뉴스후",
-     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5LQkVMMS1GZFdyWjNtU2FKVnllS1VlZU5rbEZsT2MxTWNqUzMyNHR5dXRqOVRJWGRpc0RLbEZXaXFhX1hx?oc=5",
-     "published": "2026-11-30"
-    },
-    {
-     "title": "강원도 22일부터 ‘숙박세일페스타’…연박시 최대 7만원 할인",
-     "outlet": "동방일보",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xUUo4aHd5R1c1U3JoNmlFWFpaaUREVzZqc0xOTFgxeVpleEthTlhPT19tQ2xxQllXY2pjc3J4bGtOcU80ck5kYzItRW91Vk1FRlozNWxvSkdmTDJlWXpfcllycFdYVFRXSGI0YUoxa2JScFE?oc=5",
-     "published": "2026-11-08"
-    }
-   ],
-   "status": "live"
-  },
-  {
    "id": "h-marriott-94c63880be",
    "airline_id": "h-marriott",
    "airline": "메리어트",
@@ -1448,107 +1303,6 @@
      "outlet": "뉴스탭",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uenR0aWxYRHVwUkk0YUhNZTVjS2hCbnYzcWppVE5FT2VBQXJMUmRCMTZMVEoxTFNsdElpalQ1MndCQ09jYVhZeThIYVB5dmJPNWhKSk00cUxUeFVKTHdIc01Yd29Ec010OUQ1Rg?oc=5",
      "published": "2026-12-10"
-    }
-   ],
-   "status": "live"
-  },
-  {
-   "id": "trinity-897b4df722",
-   "airline_id": "trinity",
-   "airline": "트리니티항공",
-   "airlines_mentioned": [
-    "트리니티항공"
-   ],
-   "kind": "domestic",
-   "category": "flight",
-   "section": "flight",
-   "route": "international",
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.twayair.com/",
-   "iata": [
-    "TW"
-   ],
-   "agencies": [],
-   "event_name": "우리동네 할인",
-   "headline": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
-   "sale_start": null,
-   "sale_end": "2026-12-23",
-   "travel_start": null,
-   "travel_end": "2027-02-28",
-   "routes": [
-    {
-     "origin": "대구(TAE)",
-     "destination": null
-    }
-   ],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SUU5XMnQyV0NZZVIyTzFjSHVnaGp2OFJCbXkzeFptV1B3aUNmVHdJZGNob0x2T181RHZrT0xZbi1HRThmZGVvWEkxdXk3VXJIbFMzaHVGWDJ3SGFJLUJ4Z3RqSVJaRDNmeGc?oc=5"
-    },
-    "travel": {
-     "title": "ER 이코노믹리뷰 요약문: 탑승 기간은 2027년 2월 28일까지이며, 성수기 등 일부 기간은 제외된",
-     "url": "https://www.econovill.com/news/articleView.html?idxno=760862"
-    },
-    "discount": {
-     "title": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SUU5XMnQyV0NZZVIyTzFjSHVnaGp2OFJCbXkzeFptV1B3aUNmVHdJZGNob0x2T181RHZrT0xZbi1HRThmZGVvWEkxdXk3VXJIbFMzaHVGWDJ3SGFJLUJ4Z3RqSVJaRDNmeGc?oc=5"
-    },
-    "route": {
-     "title": "트리니티항공, 대구발 국내·국제선 최대 2만원 할인",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kdVVMUnJ1WVFFc09vanQ4dHNrdWVkSzBQUVFlSVdfamVONkpldFZwbkNwZnNxam9ONHE4cVlXck1WTThTc19GLWhZWExOVUFyRTVkTmFUcnVCdw?oc=5"
-    }
-   },
-   "from_icn": "no",
-   "discount": "최대 2만원 할인",
-   "verification": "news",
-   "first_published": "2026-12-15",
-   "last_published": "2026-12-16",
-   "first_seen": "2026-12-15T09:14:02+09:00",
-   "last_seen": "2026-12-20T18:11:48+09:00",
-   "articles": [
-    {
-     "title": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
-     "outlet": "www.hidomin.com",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SUU5XMnQyV0NZZVIyTzFjSHVnaGp2OFJCbXkzeFptV1B3aUNmVHdJZGNob0x2T181RHZrT0xZbi1HRThmZGVvWEkxdXk3VXJIbFMzaHVGWDJ3SGFJLUJ4Z3RqSVJaRDNmeGc?oc=5",
-     "published": "2026-12-16"
-    },
-    {
-     "title": "트리니티항공, 지역 공항 수요 확보 나서···5개 공항 출발 노선 할인",
-     "outlet": "뉴스프리존",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KN3FSdF9jb1Y0dTRVeUNPMEF2RGd5YnYzcVVXQ3BmTzV3bWUxWmZ1WURYS2RCVUp5alY1OXpJNkFEREVmYWRPNnBILS1DekR1amZHbmg1M1JOLTRYVWNoc3NKcUZIZ01Ya0VpNEd2M0JLeFnSAXdBVV95cUxNSXR4YWpuUzdxUmdPVEUwNWU0VlIwZTJGVWZCYkpWTnlnOGxJUmp4Uzd5alBrM0EyUDJMLUptOTJaejllQk9jcTlmMHNidC1tZWU3N2NwSlhVNk5OWUd2elVxbk9YdFVjYWxUcG1GWGVfZ3JqcXhyaw?oc=5",
-     "published": "2026-12-15"
-    },
-    {
-     "title": "“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인",
-     "outlet": "ER 이코노믹리뷰",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xZ09fVEZwWmhqYlRrYjNIYXk1VEJZeFJ0WVVIYy1KQmpvaHdDS0JpUnA2TWxiUVBzQTZZWm5CT0N2WUtueTEyVVNFVmxTR0lVQkE1M29nX3JBN29TLWVWcDllSktodjZjVHQtdA?oc=5",
-     "published": "2026-12-15"
-    },
-    {
-     "title": "트리니티항공, 지역 공항 출발 항공편 할인 프로모션",
-     "outlet": "BBS",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83VVEtWFlCXzlsNVozT2I5TG1hMVpDWlRiNS1WWDFJNUhVS01NdDhRMUdKVUM0MWxpSTBvVnJQVUFKNjBQaC1rdU9Xdm1KUTh2ZTBOZW52T3pENnlqZlgxWGlYWTFlcHprc2hB?oc=5",
-     "published": "2026-12-15"
-    },
-    {
-     "title": "트리니티항공, ‘우리동네 할인’ 프로모션...지역공항 혜택",
-     "outlet": "싱글리스트",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sU0JZVDVoMHdLV2poWGIwMEdUYTZUX3BEdFpSTE1yaUJiSWd5TzJJV1lhYkdORFR2N2ZjU3AzQzJnRFFLaXNnOXB3T1pkYzhNWl9CVzlLd09ySlJvallRbmNsc29DZw?oc=5",
-     "published": "2026-12-15"
-    },
-    {
-     "title": "트리니티항공, 대구발 국내·국제선 최대 2만원 할인",
-     "outlet": "경북매일",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kdVVMUnJ1WVFFc09vanQ4dHNrdWVkSzBQUVFlSVdfamVONkpldFZwbkNwZnNxam9ONHE4cVlXck1WTThTc19GLWhZWExOVUFyRTVkTmFUcnVCdw?oc=5",
-     "published": "2026-12-15"
     }
    ],
    "status": "live"
@@ -2469,157 +2223,6 @@
     }
    ],
    "status": "live"
-  },
-  {
-   "id": "h-yeogi-0625e2b7e3",
-   "airline_id": "h-yeogi",
-   "airline": "여기어때",
-   "airlines_mentioned": [
-    "여기어때"
-   ],
-   "kind": "platform",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "hotel",
-   "official_url": "https://www.yeogi.com/",
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "여기어때 패키지 첫 구매 할인, 국내 숙소 먼저 결제했다면 못 쓴다",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {},
-   "from_icn": null,
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-12-09",
-   "last_published": "2026-12-09",
-   "first_seen": "2026-12-09T13:17:39+09:00",
-   "last_seen": "2026-12-09T13:17:39+09:00",
-   "articles": [
-    {
-     "title": "여기어때 패키지 첫 구매 할인, 국내 숙소 먼저 결제했다면 못 쓴다",
-     "outlet": "여행픽",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14NEJGM3FDSkJCa0N5ODRzdUtnUS01WFNiNEwyNGNlcGNpRUpIUVhTUEEwYnpHSXVzOFpLZEdhZDVRck1fdDFtQmtZM1pNSWswcEpiZmdfMHc0QkRIMk1fbW5jLVRxdnpRYk43bQ?oc=5",
-     "published": "2026-12-09"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "h-other-b06a412704",
-   "airline_id": "h-other",
-   "airline": "브랜드 미확인",
-   "airlines_mentioned": [
-    "브랜드 미확인"
-   ],
-   "kind": "other",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "People are swiping up this hotel and golf resort offer with 52% off",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "People are swiping up this hotel and golf resort offer with 52% off",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzA0Y3FDNTFSc2tkMEZib3QwVzJYY0VEdjQ4OHBOcTRTdThIMmdid3kyY094d3k1ZE9ueUZfLVI1cDZqdnZ1N3pXWk9weFNvcU1IQ2ZXR1J0bTlIZk9ZZWxlaUtVd1U4V3p6RV9KblhjTUxSdG9RbTNCRkNyNVNyMjFadmtackMwazlyWQ?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "52% 할인",
-   "verification": "news",
-   "first_published": "2026-12-09",
-   "last_published": "2026-12-09",
-   "first_seen": "2026-12-09T09:14:08+09:00",
-   "last_seen": "2026-12-09T09:14:08+09:00",
-   "articles": [
-    {
-     "title": "People are swiping up this hotel and golf resort offer with 52% off",
-     "outlet": "Her.ie",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzA0Y3FDNTFSc2tkMEZib3QwVzJYY0VEdjQ4OHBOcTRTdThIMmdid3kyY094d3k1ZE9ueUZfLVI1cDZqdnZ1N3pXWk9weFNvcU1IQ2ZXR1J0bTlIZk9ZZWxlaUtVd1U4V3p6RV9KblhjTUxSdG9RbTNCRkNyNVNyMjFadmtackMwazlyWQ?oc=5",
-     "published": "2026-12-09"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "h-other-38fd64b777",
-   "airline_id": "h-other",
-   "airline": "브랜드 미확인",
-   "airlines_mentioned": [
-    "브랜드 미확인"
-   ],
-   "kind": "other",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "Make Your Home Smell Like a Five-Star Hotel With This Luxe Diffuser, Up to 40% Off",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "Make Your Home Smell Like a Five-Star Hotel With This Luxe Diffuser, Up to 40% Off",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0pUdUNQWEgtVHdLQS1XUEZBYjE4WjZPYXozWTU1QkRqRDFVcTVNQ05PWTFadU1sazRkMVpNTzZvYm5YcTFxbTF0NVRlUlJRY2tGY1JObWwzWDllbFk1U09aWUdGcW5YVnJfWDB0LS1FaF9ncXJPSEp5NkNMd2R1dGFBRm5XczJuYWZsUlhxU2RPcFU?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 40%",
-   "verification": "news",
-   "first_published": "2026-12-09",
-   "last_published": "2026-12-09",
-   "first_seen": "2026-12-23T22:26:00+09:00",
-   "last_seen": "2026-12-23T22:26:00+09:00",
-   "articles": [
-    {
-     "title": "Make Your Home Smell Like a Five-Star Hotel With This Luxe Diffuser, Up to 40% Off",
-     "outlet": "The Daily Beast",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0pUdUNQWEgtVHdLQS1XUEZBYjE4WjZPYXozWTU1QkRqRDFVcTVNQ05PWTFadU1sazRkMVpNTzZvYm5YcTFxbTF0NVRlUlJRY2tGY1JObWwzWDllbFk1U09aWUdGcW5YVnJfWDB0LS1FaF9ncXJPSEp5NkNMd2R1dGFBRm5XczJuYWZsUlhxU2RPcFU?oc=5",
-     "published": "2026-12-09"
-    }
-   ],
-   "status": "undated"
   },
   {
    "id": "h-hilton-9bb49faa15",
@@ -3589,6 +3192,53 @@
      "title": "여기어때, 일본 돗토리현 여행객에 최대 22만원 쿠폰팩 지급",
      "outlet": "브레이크뉴스",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9XNjJUanU4Y0tzbnNPMnVsbXV3aE1UaEl4TlotbVFyeUhWTld6ci1ydzM3ckNXbzJrZm8yUjhaa2FGUQ?oc=5",
+     "published": "2026-12-14"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-stayfesta-d2c6ce684e",
+   "airline_id": "h-stayfesta",
+   "airline": "숙박세일 페스타",
+   "airlines_mentioned": [
+    "숙박세일 페스타"
+   ],
+   "kind": "campaign",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": "대한민국 숙박세일 페스타",
+   "headline": "추석 맞이 '대한민국 숙박세일 페스타' 개최, 할인권 20만 장 배포",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-14",
+   "last_published": "2026-12-14",
+   "first_seen": "2026-12-18T09:14:11+09:00",
+   "last_seen": "2026-12-18T09:14:11+09:00",
+   "articles": [
+    {
+     "title": "추석 맞이 '대한민국 숙박세일 페스타' 개최, 할인권 20만 장 배포",
+     "outlet": ":: 위즈경제 ::",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53YldOcFNJTWNxYXQyNHdLdHBJTWxYam5kbVRvdmJBNDhuVVNWR3dGWm5xWXk3TVhCS2ZQMXdsOFFNVVdEb1h3ZEk4bmdlOGIyRlhfaw?oc=5",
      "published": "2026-12-14"
     }
    ],
@@ -5656,7 +5306,7 @@
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "비엣젯 베트남 편도 12만9천원부터…짐 부친다면 디럭스 15% 할인도 따져보세요",
+   "headline": "창립 15주년을 기념하여 비엣젯 항공이 다양한 매력적인 프로모션과 함께 단 0 VND의 항공권을 제공합니다.",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -5677,8 +5327,14 @@
    "first_published": "2026-12-23",
    "last_published": "2026-12-23",
    "first_seen": "2026-12-23T22:17:38+09:00",
-   "last_seen": "2026-12-23T22:17:38+09:00",
+   "last_seen": "2026-12-24T01:52:27+09:00",
    "articles": [
+    {
+     "title": "창립 15주년을 기념하여 비엣젯 항공이 다양한 매력적인 프로모션과 함께 단 0 VND의 항공권을 제공합니다.",
+     "outlet": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ3RwZkpGdmlSSm5TVklqZHZmdTQ2S3lXWW8xYXJFZF9yWGVXWDF1d3d3bjBQYlNYc0tQSVhPdEd2MHJoUGhPRE5SM00tUGRVMFd2RUFZWWVLY0dZcXZOOG5hU2c3NkhtU0NWakpCN1VSZEUxbDlxX3M2S3NWMFpvOWhDNGhvRmNEcmVBSm1zSXVIX2JyaHIwUVVJTlY3WGdIYnRRWll0R3Y?oc=5",
+     "published": "2026-12-23"
+    },
     {
      "title": "비엣젯 베트남 편도 12만9천원부터…짐 부친다면 디럭스 15% 할인도 따져보세요",
      "outlet": "여행픽",
@@ -5689,7 +5345,7 @@
    "status": "undated"
   },
   {
-   "id": "airbusan-34d1284fd5",
+   "id": "airbusan-cc5fdbcd18",
    "airline_id": "airbusan",
    "airline": "에어부산",
    "airlines_mentioned": [
@@ -5739,7 +5395,7 @@
    "verification": "news",
    "first_published": "2026-12-23",
    "last_published": "2026-12-23",
-   "first_seen": "2026-12-23T09:20:18+09:00",
+   "first_seen": "2026-12-23T13:17:36+09:00",
    "last_seen": "2026-12-23T22:17:38+09:00",
    "articles": [
     {
@@ -5749,27 +5405,9 @@
      "published": "2026-12-23"
     },
     {
-     "title": "에어부산, 국제선 29개 전 노선 ‘2026 FINAL CALL!’ 연말 특가 돌입",
-     "outlet": "경남일보",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hWTEyZTFEeFFPTWd2SDJBUDQxYmp3Y0VvSXJNbXVyVWFjaEEydm10aVVSd1VHTHAwRmV3bjJlQmI4a2ZzUGlCUFhOZnhYak5BYkNpUmFFbktaWDJ4YnZrUW44a1lRQ2JDcERr?oc=5",
-     "published": "2026-12-23"
-    },
-    {
      "title": "에어부산, 연말 항공권 특가… 일본 노선 9만원대부터",
      "outlet": "아시아경제",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZMmhfckpHVjlHVTRoMzFvb1hyUHFJdE5hdURXaG00bDl1aUE1REt2eUlLMENoSXVtRTRZeGZSb1FWamFZeUloVm5pbmFLa3F3bEFUM2NqcjBxdEFnZHZsTg?oc=5",
-     "published": "2026-12-23"
-    },
-    {
-     "title": "에어부산, 국제선 전 노선 연말 특가 ‘2026 FINAL CALL’ 진행",
-     "outlet": "서울경제",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BcWdON3RSc0NRNEduZjRWaE41SHJyRjJFcE10TG1GS3MzTHRfQzdMM1V0QU1rVWxYejVsbGZTX2t4MGYzVk1QR3dUaGNTSHNLZlHSAVNBVV95cUxQNnNWc1U4LUdJT1dfUmM3RC1Qc0l0YTFEbEZNZlBBYUlVRzVGXzhQQTM4cHZBcmxFd0d1YXNIU01yYktubXQ4VEJVUTBKMlpDMmxnMA?oc=5",
-     "published": "2026-12-23"
-    },
-    {
-     "title": "“2026 FINAL CALL!” 에어부산, 연말 국제선 전 노선 대상 프로모션 실시",
-     "outlet": "인디포커스",
-     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE43WXpBOGUzT2JWSmtkUm1NVHdWVGRnSm03Z0cyTFNCVzd0ZWFyeEZKWmR1cTRZRXJ2VlpmZVlCSlJRdTA?oc=5",
      "published": "2026-12-23"
     }
    ],
@@ -5849,69 +5487,11 @@
    "status": "undated"
   },
   {
-   "id": "h-hanatour-037de37291",
-   "airline_id": "h-hanatour",
-   "airline": "하나투어",
+   "id": "airbusan-34d1284fd5",
+   "airline_id": "airbusan",
+   "airline": "에어부산",
    "airlines_mentioned": [
-    "하나투어"
-   ],
-   "kind": "platform",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "ko",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": "https://www.hanatour.com/",
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "“연말연시, 할인받아 마카오 여행 가볼까?”…하나투어x멜코, ‘하우스 오브 댄싱 워터’ 특가",
-   "sale_start": "2026-11-23",
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "마카오"
-   ],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "투어코리아 요약문: …ainment)와 손잡고 11월 23일부터 3주간 ‘하우스 오브 댄싱 워터’ 티켓 특가 프로모션을 진행한다.…",
-     "url": "https://www.tournews21.com/news/articleView.html?idxno=149110"
-    },
-    "discount": {
-     "title": "투어코리아 요약문: …하는 인기 수중 공연 ‘하우스 오브 댄싱 워터’를 최대 35% 할인된 가격에 즐길 수 있는 기회가 마련됐다.…",
-     "url": "https://www.tournews21.com/news/articleView.html?idxno=149110"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 35%",
-   "verification": "news",
-   "first_published": "2026-11-23",
-   "last_published": "2026-11-23",
-   "first_seen": "2026-11-23T17:14:35+09:00",
-   "last_seen": "2026-11-23T17:14:35+09:00",
-   "articles": [
-    {
-     "title": "“연말연시, 할인받아 마카오 여행 가볼까?”…하나투어x멜코, ‘하우스 오브 댄싱 워터’ 특가",
-     "outlet": "투어코리아",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90QVpsMzdfUFFrTG53S1R0RWU5cG5wbXhFbGtxNGhVcWUzYk13UDhJcmR6R2VnTWx0MzhQdmlucDNtMEZaMnRGamxQZGdJNnVSdXJGcEFMLWZKVEczZUF0aGhaeHppbjFEV1JMeFNn?oc=5",
-     "published": "2026-11-23"
-    }
-   ],
-   "status": "stale"
-  },
-  {
-   "id": "parataair-54c0cace3b",
-   "airline_id": "parataair",
-   "airline": "파라타항공",
-   "airlines_mentioned": [
-    "파라타항공"
+    "에어부산"
    ],
    "kind": "domestic",
    "category": "flight",
@@ -5922,124 +5502,13 @@
    "lang": "ko",
    "trial": false,
    "baseline": "flight",
-   "official_url": "https://www.parataair.com/",
+   "official_url": "https://www.airbusan.com/",
    "iata": [
-    "WE"
-   ],
-   "agencies": [
-    {
-     "name": "마이리얼트립",
-     "url": "https://www.myrealtrip.com/"
-    }
-   ],
-   "event_name": null,
-   "headline": "파라타항공, 첫 미주 노선 취항 앞두고 특가 프로모션",
-   "sale_start": "2026-11-24",
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "sale": {
-     "title": "파라타항공, LA노선 예매 시작…24일부터 특가 프로모션",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1Z29ORUI1bmtOTVFpSXJZajJCcldnR1l1dm5BMkpoejh4anhFaUgwdEpfVFItSi1sLWU2YktZVVhkUWs2bGgxLTMzeXgzYVRZUGJRQ1BXYUd4TGRyclRtZFlB?oc=5"
-    },
-    "discount": {
-     "title": "파라타항공, 인천-LA 신규 취항 기념 특가… 왕복 99만원대부터",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9adE8yZ2lvN2VDR2U2WTVxQ0luUWRnZFBPRExiVEpaTXB0VkJLQ1FkRmdxZldPTUhZWGE0a2JRXzlqTGh4TVhyMVlOX0ZJTGJsS3MzeXRYZ3BMdw?oc=5"
-    }
-   },
-   "from_icn": "yes",
-   "discount": "99만원대부터",
-   "verification": "news",
-   "first_published": "2026-11-17",
-   "last_published": "2026-11-23",
-   "first_seen": "2026-11-17T17:29:48+09:00",
-   "last_seen": "2026-11-23T17:14:35+09:00",
-   "articles": [
-    {
-     "title": "파라타항공, 첫 미주 노선 취항 앞두고 특가 프로모션",
-     "outlet": "ER 이코노믹리뷰",
-     "url": "https://www.econovill.com/news/articleView.html?idxno=758123",
-     "published": "2026-11-23"
-    },
-    {
-     "title": "첫 미주 노선 시동 걸었다···파라타항공 ‘인천~LA’ 취항 기념 특가",
-     "outlet": "이뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tR05PS3paQXFwZ0tmMzcxQThMQlBpUFJEcEhwZE0waWgtal9hUF80SndCa3hIcU8tV0NXNV96dTVVc3ktRzZIQlRZY0tFRHRpNVIzYjhnRkRKYlBlUnQzTkZwX1cxY2ptSG9WUlFvVC3SAXRBVV95cUxOaTQyN2tLeG1MY1B1eExBNzJBNFg3bnBWV09XRWJRM09yb0tOcjFaR2pXTEdGMlQxT182aURIekx2ek9rcWhkXzdhT2s5YTdMODdhOHVJR2FXZktBc1l3YW9VOTBMZ1A1dWNwanhLR0hxUXZXaw?oc=5",
-     "published": "2026-11-23"
-    },
-    {
-     "title": "파라타항공, LA 노선 취항 기념 특가 프로모션 실시",
-     "outlet": "핀포인트뉴스",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fQXlNME9OQnFDRnJTaHpZRGFvazM2OThORkpZRGxIZERoSnhubV9PTGh3YzNEVU5CWVpleDh6UUJsN0hNbjJtVGYzc3A4QmhQclVOLVloZ0dSUUItR3EzQ1ZvVF92SjQyanVYYlQ5aktPU1HSAXdBVV95cUxQTmRxX1Y2TW5KdGR1NUp0WjVMTW5OaXpmbmpJY05STUpiLTI4TW10QmxBdk5fdGFJRm1Pbk1Fdm9mT3ZkcFNmRFVpeGltakYzb3hTb0huVUJDOUExb3hLSXp6YWJfTnFCSDAySTdkYjlzZXB1T0NPNA?oc=5",
-     "published": "2026-11-23"
-    },
-    {
-     "title": "파라타항공, 인천-LA 신규 취항 기념 특가… 왕복 99만원대부터",
-     "outlet": "브릿지경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9adE8yZ2lvN2VDR2U2WTVxQ0luUWRnZFBPRExiVEpaTXB0VkJLQ1FkRmdxZldPTUhZWGE0a2JRXzlqTGh4TVhyMVlOX0ZJTGJsS3MzeXRYZ3BMdw?oc=5",
-     "published": "2026-11-23"
-    },
-    {
-     "title": "파라타항공, LA 취항 기념 특가 프로모션…마이리얼트립·e심 할인도",
-     "outlet": "문화일보",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOUEFJcEtuLWdKbGVSaGxtN2tMNGFPb21xeWdYOXdvbjBWT2V3SmxnSkpacGZ5MVFVMFFSakhZSGxINkl3d0VGY25lRmpkdHNi?oc=5",
-     "published": "2026-11-23"
-    },
-    {
-     "title": "파라타항공, LA노선 예매 시작…24일부터 특가 프로모션",
-     "outlet": "미주중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1Z29ORUI1bmtOTVFpSXJZajJCcldnR1l1dm5BMkpoejh4anhFaUgwdEpfVFItSi1sLWU2YktZVVhkUWs2bGgxLTMzeXgzYVRZUGJRQ1BXYUd4TGRyclRtZFlB?oc=5",
-     "published": "2026-11-19"
-    },
-    {
-     "title": "인천~LA 취항 앞둔 파라타항공..항공권 예매 돌입, 국제선 특가 실시",
-     "outlet": "데일리카",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOUlVjbEtkRy1paVdZZjdmTVNzSlNXcW9VVDJ3NE1HNlE3dkVXVDRNZkFjaHFrOUg3d1FPUl9mcGgxY19CaXRXN0ZHMWxlb0NWVHN5WW9iMnd5Tkczd0tub1hXeHAxV2VSQ3FyMFo2WUNJc0lIZWc?oc=5",
-     "published": "2026-11-17"
-    },
-    {
-     "title": "파라타항공 ‘인천~LA’ 첫 미주 노선 판매 개시···블랙프라이데이 특가 진행",
-     "outlet": "이뉴스투데이",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUbjBtQUh3bEY0UHRtd2lsbTZiLTNqQ2xTQzYxV3JxQXk1SEpXOUdJTzllcjFNcVRUcTFzREtwc0E5eXZ3cUk0SDM5aEJ4MlhIT19rNksxbk9MYjl1UGRDY2g1NmRwNmJZNGk5RHRSZknSAXRBVV95cUxNNU9EUkVyWTBJSEh6VlhhZlphZHVnMzZnZllHRElOZFJtV1VNOFlCS2RENkZHb2ZhMm5ScHlvZ242UFFaRTZlZ0xfUmNoM21iWkRadjZ0b0Fmb0s1bkQtekNHSWQxQUhnbmxmSFJEOE8zX2lPQQ?oc=5",
-     "published": "2026-11-17"
-    },
-    {
-     "title": "파라타항공 미주 노선 LA 항공권 판매…블랙프라이데이 특가 프로모션",
-     "outlet": "프레시안",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Ua1hCbXdUaVk4Y2t0amM0SUJSZXRkbG9FYjNYbU9RdV9FWklFRHZpNTk4a05GNmRWcER0MlpNS3FqeDEyNjlDZU01SVM2bHVlQUdCMmVBZnFwb0JwZVJ5cEtFY01ScDEtMHpv?oc=5",
-     "published": "2026-11-17"
-    }
-   ],
-   "status": "stale"
-  },
-  {
-   "id": "pal-34184a27f3",
-   "airline_id": "pal",
-   "airline": "필리핀항공",
-   "airlines_mentioned": [
-    "필리핀항공"
-   ],
-   "kind": "foreign",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.philippineairlines.com/",
-   "iata": [
-    "PR"
+    "BX"
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "필리핀항공, 필리핀관광진흥청과 공동 프로모션 실시...3인 예약 시 항공권 50% 할인",
+   "headline": "에어부산, 국제선 29개 노선 연말 특가…일본 9만2900원·동남아 14만9900원부터",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -6050,140 +5519,44 @@
    "conflicts": [],
    "evidence": {
     "discount": {
-     "title": "필리핀항공, 필리핀관광진흥청과 공동 프로모션 실시...3인 예약 시 항공권 50% 할인",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YZERnQ3Y3RlFoNlQwdUdlUkpfemN3TjVDenpTa1doVzc5OVB6RWE3UUduaDFaU0hjVmNZX2NqbDBRTFFPejljQjlDTm9Sc1J0ekc3X2NkdFU?oc=5"
+     "title": "에어부산, 국제선 29개 노선 연말 특가…일본 9만2900원·동남아 14만9900원부터",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwR0lEOTZ5ZXU1SF9IWFNDWGh2Tm5NQjBWZE5ubzNVR2tEXy1iUEYydzhJUG9wU2Vib2RHenZlTWs2a05rOER3eXhaZUJLbENlVXJwWUpn?oc=5"
     }
    },
    "from_icn": "unknown",
-   "discount": "50% 할인",
+   "discount": "14만9900원부터",
    "verification": "news",
-   "first_published": "2026-11-22",
-   "last_published": "2026-11-23",
-   "first_seen": "2026-11-22T09:14:05+09:00",
-   "last_seen": "2026-11-23T13:18:16+09:00",
+   "first_published": "2026-12-23",
+   "last_published": "2026-12-24",
+   "first_seen": "2026-12-23T09:20:18+09:00",
+   "last_seen": "2026-12-24T01:52:27+09:00",
    "articles": [
     {
-     "title": "필리핀항공, 필리핀관광진흥청과 공동 프로모션 실시...3인 예약 시 항공권 50% 할인",
-     "outlet": "스포츠서울",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YZERnQ3Y3RlFoNlQwdUdlUkpfemN3TjVDenpTa1doVzc5OVB6RWE3UUduaDFaU0hjVmNZX2NqbDBRTFFPejljQjlDTm9Sc1J0ekc3X2NkdFU?oc=5",
-     "published": "2026-11-23"
+     "title": "에어부산, 국제선 29개 노선 연말 특가…일본 9만2900원·동남아 14만9900원부터",
+     "outlet": "와우투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwR0lEOTZ5ZXU1SF9IWFNDWGh2Tm5NQjBWZE5ubzNVR2tEXy1iUEYydzhJUG9wU2Vib2RHenZlTWs2a05rOER3eXhaZUJLbENlVXJwWUpn?oc=5",
+     "published": "2026-12-24"
     },
     {
-     "title": "필리핀항공, 필리핀관광진흥청과 항공권 프로모션 진행",
-     "outlet": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONDlaSS1OMjVtdzZIZ2VMRm1MNGtZN3Q5VjgyZmU4MWFXc1oyN2M0c1RHYXQ0cnJsWlN6Q05LSWdvb0cwTXo4aHZNN0JnenJiaktwUDZUMkhVSHNZRXRCUTd5ODZteHBEM0xqaVdabWJDNmEwek11WUFuYUo4V1NqOENyZHNoVVVhYk9GStIBoAFBVV95cUxQVEs1U2xYaHBIazFUNk14dHRFak9jdFJRNlRkS0tOcUVsajRDMUxDQ3hEQWgzU1lncmljZWRXd1dSUHFmWlJ4Ylg1eVBLc3RLVk9pOHBoTVQtNnBpNk1UMWpBa2M3MTdLVVlMTUtHTTU3d2N5cDJfb19RbG8xTVZyalNWMXBKS040YVdZM2xaaEtrTU1JOG1SR2RHSldLOHFP?oc=5",
-     "published": "2026-11-22"
-    }
-   ],
-   "status": "stale"
-  },
-  {
-   "id": "h-accor-bd4e00ceff",
-   "airline_id": "h-accor",
-   "airline": "아코르",
-   "airlines_mentioned": [
-    "아코르"
-   ],
-   "kind": "hotel",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "en",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "ALL Accor Black Friday: Up to 35% Off Hotels in Canada",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "캐나다"
-   ],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "ALL Accor Black Friday: Up to 35% Off Hotels in Canada",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVHFyX0JwUW9JRHJ3MHl3ckdycjdyeUh4S1kwRHRrclI4QnhsbTBac29fRGpnOG42Rjg5Q3ZJYW1hMjRWR1NUOUZkRmw4V2dnR1E4RzQyNi1ZVkVVM2hsN0locE13ZjBUcXVDZHdtelAzeVQxTEFDckZ0NHJwUTcxeU13?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 35%",
-   "verification": "news",
-   "first_published": "2026-11-23",
-   "last_published": "2026-11-23",
-   "first_seen": "2026-11-24T09:14:07+09:00",
-   "last_seen": "2026-11-24T09:14:07+09:00",
-   "articles": [
+     "title": "에어부산, 국제선 29개 전 노선 ‘2026 FINAL CALL!’ 연말 특가 돌입",
+     "outlet": "경남일보",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hWTEyZTFEeFFPTWd2SDJBUDQxYmp3Y0VvSXJNbXVyVWFjaEEydm10aVVSd1VHTHAwRmV3bjJlQmI4a2ZzUGlCUFhOZnhYak5BYkNpUmFFbktaWDJ4YnZrUW44a1lRQ2JDcERr?oc=5",
+     "published": "2026-12-23"
+    },
     {
-     "title": "ALL Accor Black Friday: Up to 35% Off Hotels in Canada",
-     "outlet": "Milesopedia",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVHFyX0JwUW9JRHJ3MHl3ckdycjdyeUh4S1kwRHRrclI4QnhsbTBac29fRGpnOG42Rjg5Q3ZJYW1hMjRWR1NUOUZkRmw4V2dnR1E4RzQyNi1ZVkVVM2hsN0locE13ZjBUcXVDZHdtelAzeVQxTEFDckZ0NHJwUTcxeU13?oc=5",
-     "published": "2026-11-23"
-    }
-   ],
-   "status": "stale"
-  },
-  {
-   "id": "h-other-db9c1063b7",
-   "airline_id": "h-other",
-   "airline": "브랜드 미확인",
-   "airlines_mentioned": [
-    "브랜드 미확인"
-   ],
-   "kind": "other",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": "overseas",
-   "lang": "ko",
-   "trial": true,
-   "baseline": "hotel_trial",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "'괌' 겨울 여행, 항공권·환율 부담 줄어…5개 호텔 ‘가을 페이백’ 최대 79% 할인",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [
-    "괌"
-   ],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "'괌' 겨울 여행, 항공권·환율 부담 줄어…5개 호텔 ‘가을 페이백’ 최대 79% 할인",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RYy1nRnlIcXU3UXdJUnFjV093cW1wRmNtbndua01BRlM3Z21VeUNDWDM2WUl6ZnZtZVFiOG1OdGM1SmR4STYzSlprbDMtVGViVldjX2Zhb0NPeGlFTWFNZWV6bXMxcmhQZ3BR?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 79%",
-   "verification": "news",
-   "first_published": "2026-11-23",
-   "last_published": "2026-11-23",
-   "first_seen": "2026-11-23T17:14:35+09:00",
-   "last_seen": "2026-11-23T17:14:35+09:00",
-   "articles": [
+     "title": "에어부산, 국제선 전 노선 연말 특가 ‘2026 FINAL CALL’ 진행",
+     "outlet": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BcWdON3RSc0NRNEduZjRWaE41SHJyRjJFcE10TG1GS3MzTHRfQzdMM1V0QU1rVWxYejVsbGZTX2t4MGYzVk1QR3dUaGNTSHNLZlHSAVNBVV95cUxQNnNWc1U4LUdJT1dfUmM3RC1Qc0l0YTFEbEZNZlBBYUlVRzVGXzhQQTM4cHZBcmxFd0d1YXNIU01yYktubXQ4VEJVUTBKMlpDMmxnMA?oc=5",
+     "published": "2026-12-23"
+    },
     {
-     "title": "'괌' 겨울 여행, 항공권·환율 부담 줄어…5개 호텔 ‘가을 페이백’ 최대 79% 할인",
-     "outlet": "서울뉴스통신",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RYy1nRnlIcXU3UXdJUnFjV093cW1wRmNtbndua01BRlM3Z21VeUNDWDM2WUl6ZnZtZVFiOG1OdGM1SmR4STYzSlprbDMtVGViVldjX2Zhb0NPeGlFTWFNZWV6bXMxcmhQZ3BR?oc=5",
-     "published": "2026-11-23"
+     "title": "“2026 FINAL CALL!” 에어부산, 연말 국제선 전 노선 대상 프로모션 실시",
+     "outlet": "인디포커스",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE43WXpBOGUzT2JWSmtkUm1NVHdWVGRnSm03Z0cyTFNCVzd0ZWFyeEZKWmR1cTRZRXJ2VlpmZVlCSlJRdTA?oc=5",
+     "published": "2026-12-23"
     }
    ],
-   "status": "stale"
+   "status": "undated"
   },
   {
    "id": "h-booking-d6ee9977e2",
@@ -8554,6 +7927,109 @@
    "status": "stale"
   },
   {
+   "id": "h-stayfesta-ed4b3f342a",
+   "airline_id": "h-stayfesta",
+   "airline": "숙박세일 페스타",
+   "airlines_mentioned": [
+    "숙박세일 페스타"
+   ],
+   "kind": "campaign",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "domestic",
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": "하반기 숙박세일 페스타 2만5000여명 이용",
+   "headline": "“가평군서 자고, 먹고, 즐겼다”… 숙박세일 페스타 큰 성과",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "가평"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-11-30",
+   "last_published": "2026-12-01",
+   "first_seen": "2026-11-30T13:18:13+09:00",
+   "last_seen": "2026-12-14T09:21:12+09:00",
+   "articles": [
+    {
+     "title": "“가평군서 자고, 먹고, 즐겼다”… 숙박세일 페스타 큰 성과",
+     "outlet": "일간투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WZHgxUDJhT2Vqd3Njeko0SEo1Z2xha01WbDQxVHpxUmNocnhiekdfV2JDSTRmd1AtVlYzVjhlcEMyN0RaOTJ6dUliRWZITHBOcUtrVFlMOHU0XzZNVG9paFlRT3dMdzhlX19j?oc=5",
+     "published": "2026-12-01"
+    },
+    {
+     "title": "“가평서 자고, 먹고, 즐겼다”… 숙박세일 페스타 큰 성과",
+     "outlet": "경인종합일보",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrd1ozMU1lN2dlUm5lcHRLbE1QTXhUVU14WVNjbjdzeTI1R2llNEJ2eHQtUDdWdnlMY0U3Z004Y1ZSV09SZGpQd1pPdlRvYi1PNDdja0JJSXlYNzJpbzljNWRrbnBLLVJsM3RkdVUxa1JoUdIBckFVX3lxTFBrd1ozMU1lN2dlUm5lcHRLbE1QTXhUVU14WVNjbjdzeTI1R2llNEJ2eHQtUDdWdnlMY0U3Z004Y1ZSV09SZGpQd1pPdlRvYi1PNDdja0JJSXlYNzJpbzljNWRrbnBLLVJsM3RkdVUxa1JoUQ?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "“가평서 자고, 먹고, 즐겼다”… 숙박세일 페스타 '순항'",
+     "outlet": "시민의소리",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4SVNxTFluT0FfVjJ5czVjUFlOajJSQm81MXFQZUQxT2ozTVd1Z242dGRGU2NjYUFSOXREaGxtRkRHd2VZT0Y2aGM4dmIzX0tueXJhU3AwVUxnZHVEZU9iOHloOTJzWkZYdElwSTNwdC3SAXBBVV95cUxQeElTcUxZbk9BX1YyeXM1Y1BZTmoyUkJvNTFxUGVEMU9qM01XdWduNnRkRlNjY2FBUjl0RGhsbUZER3dlWU9GNmhjOHZiM19LbnlyYVNwMFVMZ2R1RGVPYjh5aDkyc1pGWHRJcEkzcHQt?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "가평 숙박세일 페스타, 숙박 소비 16억5천만원 기록",
+     "outlet": "숙박매거진",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NclNkY21oQmd2dkxPLVhpN1ltSU5HMXNYMWFKRHo1ZFlLSTNramtIa2E3T1VzZi16SVRnenRuYTZ1R3BkamdNZGtqcERnNTZ6NWxFeXVKVElLVWt0UHhWYWpjU0lHa2NNeUFYUlBRVWc?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "“가평서 자고, 먹고, 즐겼다” 숙박세일 페스타 큰 성과",
+     "outlet": "검경일보",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsT3BnalE5bUphQ3IwTEN0alBSTmdMQ1U4MVdXam11X2lkd0NIdkx1N0xoeWxucl9fN3FIcTVYdGVDTjRmY3JMU0Y1MlQwSWQ2TURMWVhHU19xQ2FtT3pZMm0zZklYZw?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "가평군, 하반기 숙박세일 페스타 16억5천만 원 소비 효과",
+     "outlet": "경기인저널",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NeWJxUEdqZ3pScC1CV0VFMTM1NEtMODdkTUdVbmpFUmRKeE13M2tJTFVQT21pMlJwcF9keGg5RkM0QW8zaHBMR1JTMTVURHZER2s4ZGl5aGFDNmtUclNoZkdPRnA?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "가평군 \"하반기 숙박세일 페스타 2만5000여명 이용\"",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82RnRtWjNsZW82SDJUcURaZUlmQVgxYzJFNmFhSHIzQVUtWlI3QVlIMXpteUtNTVctQWZrOW01eEswNzRZWlZBUGZCc3VZTExwS1VydzhCLWViZmI0V0EwZdIBeEFVX3lxTE5PcjBBVUM1UVlUbEJuWEJ2ZHlGSDVxV3ItTTl0Vm5NemlnOENXaDFISTZWMkZoTzFQeW50ZnpaRy04cTBZa0N2czhLYlFra05SWHZSM1ZCVHlOVFNqNDlwQTd6T1ZmZm5JWnFsOGRpeGxocHpsV2xhNQ?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "'가평 숙박세일 페스타' 지역경제 활성화 효과 '톡톡'",
+     "outlet": "동행미디어 시대",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvMlZ2UVM2X3Uta2t5WlNWNGFCbTRRdHZqYmpzTWFBai1ZbC1LN2JKMkM4Vi1sTHM2UXVTYThXUDRDMFgzOWk2WmRha2lJQ0gwdVhmLVRHVldUeWtfaVE?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "“가평서 자고, 먹고, 즐겼다”… 숙박세일 페스타 성과 커",
+     "outlet": "문화일보",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4dU1MVWpNM2xkM3AxN29pYUE3eGxGaEx0ODZHN3hwRzNrQTNJV0RvTzdlVHBIN19LT3BlSHZ0UjFHZXdvYk5aQnpZeUxHTzNp?oc=5",
+     "published": "2026-11-30"
+    },
+    {
+     "title": "\"가평서 자고, 먹고, 즐겼다\" 숙박세일 페스타 큰 성과",
+     "outlet": "https://www.k1ilbo.com/",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzR0Z2REpSTllRMEphR2d3d21aWUZ1dnpKcGJOVHE5X2RPY2tLQ1ZhUXZYTHJ3R0lUbm5QWFM4b2xUSlk?oc=5",
+     "published": "2026-11-30"
+    }
+   ],
+   "status": "stale"
+  },
+  {
    "id": "h-other-29b632989d",
    "airline_id": "h-other",
    "airline": "브랜드 미확인",
@@ -9584,6 +9060,53 @@
    "status": "stale"
   },
   {
+   "id": "h-stayfesta-1a4ec01ee4",
+   "airline_id": "h-stayfesta",
+   "airline": "숙박세일 페스타",
+   "airlines_mentioned": [
+    "숙박세일 페스타"
+   ],
+   "kind": "campaign",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": "여름맞이 숙박세일 페스타",
+   "headline": "롯데온, ‘여름맞이 숙박세일 페스타’",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-06",
+   "last_published": "2026-12-06",
+   "first_seen": "2026-12-06T18:11:43+09:00",
+   "last_seen": "2026-12-06T18:11:43+09:00",
+   "articles": [
+    {
+     "title": "롯데온, ‘여름맞이 숙박세일 페스타’",
+     "outlet": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyMkR5Y1p0dDE2X1RaVkFlNTlwRmYtWkcwNWk0cUNnemkyM1JUaUNQLXBlU09aZTdJYnE5THdnSTJLV1puR2hwMkJWMGU1Wk1RWHdLSjhlS1VFOVJJRFUwWl8zaVdDQlpZ?oc=5",
+     "published": "2026-12-06"
+    }
+   ],
+   "status": "stale"
+  },
+  {
    "id": "scoot-b8d577d7cf",
    "airline_id": "scoot",
    "airline": "스쿠트항공",
@@ -9806,6 +9329,110 @@
      "outlet": "Upgraded Points",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hRnBZLXJTZzRaRE1FekRmbjI5bnpaX3dfX1lUeXhxUkhPXzk5ZjZVbGxLdVdWbDBWWTEwV2FwbGZTNkVwQnFXOTYwYWpPejdWTzZaeElDY2FKWmpsYk0xZURkS0VETnJPdmdMdUF0NkxNSFk?oc=5",
      "published": "2026-12-08"
+    }
+   ],
+   "status": "stale"
+  },
+  {
+   "id": "h-other-b06a412704",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "People are swiping up this hotel and golf resort offer with 52% off",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "People are swiping up this hotel and golf resort offer with 52% off",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzA0Y3FDNTFSc2tkMEZib3QwVzJYY0VEdjQ4OHBOcTRTdThIMmdid3kyY094d3k1ZE9ueUZfLVI1cDZqdnZ1N3pXWk9weFNvcU1IQ2ZXR1J0bTlIZk9ZZWxlaUtVd1U4V3p6RV9KblhjTUxSdG9RbTNCRkNyNVNyMjFadmtackMwazlyWQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "52% 할인",
+   "verification": "news",
+   "first_published": "2026-12-09",
+   "last_published": "2026-12-09",
+   "first_seen": "2026-12-09T09:14:08+09:00",
+   "last_seen": "2026-12-09T09:14:08+09:00",
+   "articles": [
+    {
+     "title": "People are swiping up this hotel and golf resort offer with 52% off",
+     "outlet": "Her.ie",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzA0Y3FDNTFSc2tkMEZib3QwVzJYY0VEdjQ4OHBOcTRTdThIMmdid3kyY094d3k1ZE9ueUZfLVI1cDZqdnZ1N3pXWk9weFNvcU1IQ2ZXR1J0bTlIZk9ZZWxlaUtVd1U4V3p6RV9KblhjTUxSdG9RbTNCRkNyNVNyMjFadmtackMwazlyWQ?oc=5",
+     "published": "2026-12-09"
+    }
+   ],
+   "status": "stale"
+  },
+  {
+   "id": "h-other-38fd64b777",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Make Your Home Smell Like a Five-Star Hotel With This Luxe Diffuser, Up to 40% Off",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Make Your Home Smell Like a Five-Star Hotel With This Luxe Diffuser, Up to 40% Off",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0pUdUNQWEgtVHdLQS1XUEZBYjE4WjZPYXozWTU1QkRqRDFVcTVNQ05PWTFadU1sazRkMVpNTzZvYm5YcTFxbTF0NVRlUlJRY2tGY1JObWwzWDllbFk1U09aWUdGcW5YVnJfWDB0LS1FaF9ncXJPSEp5NkNMd2R1dGFBRm5XczJuYWZsUlhxU2RPcFU?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 40%",
+   "verification": "news",
+   "first_published": "2026-12-09",
+   "last_published": "2026-12-09",
+   "first_seen": "2026-12-23T22:26:00+09:00",
+   "last_seen": "2026-12-23T22:26:00+09:00",
+   "articles": [
+    {
+     "title": "Make Your Home Smell Like a Five-Star Hotel With This Luxe Diffuser, Up to 40% Off",
+     "outlet": "The Daily Beast",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc0pUdUNQWEgtVHdLQS1XUEZBYjE4WjZPYXozWTU1QkRqRDFVcTVNQ05PWTFadU1sazRkMVpNTzZvYm5YcTFxbTF0NVRlUlJRY2tGY1JObWwzWDllbFk1U09aWUdGcW5YVnJfWDB0LS1FaF9ncXJPSEp5NkNMd2R1dGFBRm5XczJuYWZsUlhxU2RPcFU?oc=5",
+     "published": "2026-12-09"
     }
    ],
    "status": "stale"
@@ -10277,6 +9904,107 @@
      "outlet": "Upgraded Points",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50V3pPX3hyNk1vT0xYTHNLSUlCVnlmQWNhRlR2VWFpQ0otY0Fqdi1GQ21OalFBZ0o5WWVESnE0bGtlbk52V2xnMXZES0FpWWlIQWxtNHVJUTJjX3pXMF9v?oc=5",
      "published": "2026-11-13"
+    }
+   ],
+   "status": "ended"
+  },
+  {
+   "id": "trinity-897b4df722",
+   "airline_id": "trinity",
+   "airline": "트리니티항공",
+   "airlines_mentioned": [
+    "트리니티항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": "international",
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.twayair.com/",
+   "iata": [
+    "TW"
+   ],
+   "agencies": [],
+   "event_name": "우리동네 할인",
+   "headline": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
+   "sale_start": null,
+   "sale_end": "2026-12-23",
+   "travel_start": null,
+   "travel_end": "2027-02-28",
+   "routes": [
+    {
+     "origin": "대구(TAE)",
+     "destination": null
+    }
+   ],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SUU5XMnQyV0NZZVIyTzFjSHVnaGp2OFJCbXkzeFptV1B3aUNmVHdJZGNob0x2T181RHZrT0xZbi1HRThmZGVvWEkxdXk3VXJIbFMzaHVGWDJ3SGFJLUJ4Z3RqSVJaRDNmeGc?oc=5"
+    },
+    "travel": {
+     "title": "ER 이코노믹리뷰 요약문: 탑승 기간은 2027년 2월 28일까지이며, 성수기 등 일부 기간은 제외된",
+     "url": "https://www.econovill.com/news/articleView.html?idxno=760862"
+    },
+    "discount": {
+     "title": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SUU5XMnQyV0NZZVIyTzFjSHVnaGp2OFJCbXkzeFptV1B3aUNmVHdJZGNob0x2T181RHZrT0xZbi1HRThmZGVvWEkxdXk3VXJIbFMzaHVGWDJ3SGFJLUJ4Z3RqSVJaRDNmeGc?oc=5"
+    },
+    "route": {
+     "title": "트리니티항공, 대구발 국내·국제선 최대 2만원 할인",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kdVVMUnJ1WVFFc09vanQ4dHNrdWVkSzBQUVFlSVdfamVONkpldFZwbkNwZnNxam9ONHE4cVlXck1WTThTc19GLWhZWExOVUFyRTVkTmFUcnVCdw?oc=5"
+    }
+   },
+   "from_icn": "no",
+   "discount": "최대 2만원 할인",
+   "verification": "news",
+   "first_published": "2026-12-15",
+   "last_published": "2026-12-16",
+   "first_seen": "2026-12-15T09:14:02+09:00",
+   "last_seen": "2026-12-20T18:11:48+09:00",
+   "articles": [
+    {
+     "title": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
+     "outlet": "www.hidomin.com",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SUU5XMnQyV0NZZVIyTzFjSHVnaGp2OFJCbXkzeFptV1B3aUNmVHdJZGNob0x2T181RHZrT0xZbi1HRThmZGVvWEkxdXk3VXJIbFMzaHVGWDJ3SGFJLUJ4Z3RqSVJaRDNmeGc?oc=5",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "트리니티항공, 지역 공항 수요 확보 나서···5개 공항 출발 노선 할인",
+     "outlet": "뉴스프리존",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KN3FSdF9jb1Y0dTRVeUNPMEF2RGd5YnYzcVVXQ3BmTzV3bWUxWmZ1WURYS2RCVUp5alY1OXpJNkFEREVmYWRPNnBILS1DekR1amZHbmg1M1JOLTRYVWNoc3NKcUZIZ01Ya0VpNEd2M0JLeFnSAXdBVV95cUxNSXR4YWpuUzdxUmdPVEUwNWU0VlIwZTJGVWZCYkpWTnlnOGxJUmp4Uzd5alBrM0EyUDJMLUptOTJaejllQk9jcTlmMHNidC1tZWU3N2NwSlhVNk5OWUd2elVxbk9YdFVjYWxUcG1GWGVfZ3JqcXhyaw?oc=5",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "“우리 동네에서 떠나자” 트리니티항공, 지역 공항 출발편 할인",
+     "outlet": "ER 이코노믹리뷰",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xZ09fVEZwWmhqYlRrYjNIYXk1VEJZeFJ0WVVIYy1KQmpvaHdDS0JpUnA2TWxiUVBzQTZZWm5CT0N2WUtueTEyVVNFVmxTR0lVQkE1M29nX3JBN29TLWVWcDllSktodjZjVHQtdA?oc=5",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "트리니티항공, 지역 공항 출발 항공편 할인 프로모션",
+     "outlet": "BBS",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83VVEtWFlCXzlsNVozT2I5TG1hMVpDWlRiNS1WWDFJNUhVS01NdDhRMUdKVUM0MWxpSTBvVnJQVUFKNjBQaC1rdU9Xdm1KUTh2ZTBOZW52T3pENnlqZlgxWGlYWTFlcHprc2hB?oc=5",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "트리니티항공, ‘우리동네 할인’ 프로모션...지역공항 혜택",
+     "outlet": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sU0JZVDVoMHdLV2poWGIwMEdUYTZUX3BEdFpSTE1yaUJiSWd5TzJJV1lhYkdORFR2N2ZjU3AzQzJnRFFLaXNnOXB3T1pkYzhNWl9CVzlLd09ySlJvallRbmNsc29DZw?oc=5",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "트리니티항공, 대구발 국내·국제선 최대 2만원 할인",
+     "outlet": "경북매일",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kdVVMUnJ1WVFFc09vanQ4dHNrdWVkSzBQUVFlSVdfamVONkpldFZwbkNwZnNxam9ONHE4cVlXck1WTThTc19GLWhZWExOVUFyRTVkTmFUcnVCdw?oc=5",
+     "published": "2026-12-15"
     }
    ],
    "status": "ended"
