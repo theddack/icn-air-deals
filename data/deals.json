@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:19:13+09:00",
+ "generated_at": "2026-12-24T22:17:36+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2663,
+  "rss_items": 2639,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2214,
+  "outlet_items": 2026,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 87,
-  "articles": 1018,
-  "new_articles": 0,
-  "deals": 150
+  "articles": 1019,
+  "new_articles": 1,
+  "deals": 151
  },
  "deals": [
   {
@@ -5715,6 +5715,55 @@
      "outlet": "인디포커스",
      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE43WXpBOGUzT2JWSmtkUm1NVHdWVGRnSm03Z0cyTFNCVzd0ZWFyeEZKWmR1cTRZRXJ2VlpmZVlCSlJRdTA?oc=5",
      "published": "2026-12-23"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "turkish-7a2a8be767",
+   "airline_id": "turkish",
+   "airline": "터키항공",
+   "airlines_mentioned": [
+    "터키항공"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "domestic",
+   "route": "domestic",
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "domestic",
+   "official_url": "https://www.turkishairlines.com/",
+   "iata": [
+    "TK"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "12월 특가[터키항공직항] 튀르키예일주 10일 괴베클리테페국내선2회전문인솔자210유로 상당 옵션",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": "no",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-24",
+   "last_published": "2026-12-24",
+   "first_seen": "2026-12-24T22:17:36+09:00",
+   "last_seen": "2026-12-24T22:17:36+09:00",
+   "articles": [
+    {
+     "title": "12월 특가[터키항공직항] 튀르키예일주 10일 괴베클리테페국내선2회전문인솔자210유로 상당 옵션",
+     "outlet": "판다랭크",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NdE1uQ0REaDRrUUJhY0VZV2RVQXZMT2ZVb0IzV3FqYWxOa0VoVmxra2NVNndqc2dNRWRIWmFOXzRNMlBsUTdv?oc=5",
+     "published": "2026-12-24"
     }
    ],
    "status": "undated"
