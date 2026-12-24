@@ -7955,22 +7955,6 @@
     "new": "2026-12-23"
    }
   },
-  "h-marriott-f0aac2ceae": {
-   "info": {
-    "airline": "h-marriott",
-    "name": "",
-    "sale_start": "2026-12-25",
-    "sale_end": "2027-01-10",
-    "dests": [],
-    "last": "2026-12-17",
-    "urls": [
-     "f0aac2ceae"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-23"
-   }
-  },
   "h-other-7f7653f4cf": {
    "info": {
     "airline": "h-other",
@@ -8148,6 +8132,40 @@
    "kinds": {
     "new": "2026-12-24"
    }
+  },
+  "h-marriott-f0aac2ceae": {
+   "info": {
+    "airline": "h-marriott",
+    "name": "",
+    "sale_start": "2026-12-25",
+    "sale_end": "2027-01-10",
+    "dests": [],
+    "last": "2026-12-17",
+    "urls": [
+     "f0aac2ceae"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-23",
+    "upcoming_d1": "2026-12-24"
+   }
+  },
+  "vietjet-ed4c037c88": {
+   "info": {
+    "airline": "vietjet",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-24",
+    "urls": [
+     "cdea701ff6",
+     "ed4c037c88"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-24"
+   }
   }
  },
  "slots": {
@@ -8180,10 +8198,11 @@
    "evening": "sent"
   },
   "2026-12-24": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-24T15:52:12+09:00",
+ "saved_at": "2026-12-24T18:19:10+09:00",
  "drops_day": "2026-12-24",
  "drops": {
   "SGN": {
