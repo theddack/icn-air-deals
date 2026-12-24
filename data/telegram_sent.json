@@ -7955,29 +7955,6 @@
     "new": "2026-12-23"
    }
   },
-  "h-modetour-3d19fada33": {
-   "info": {
-    "airline": "h-modetour",
-    "name": "메가세일",
-    "sale_start": "2026-11-16",
-    "sale_end": "2026-12-24",
-    "dests": [],
-    "last": "2026-11-16",
-    "urls": [
-     "2d8b6ec25b",
-     "31533db364",
-     "3af7fdeed4",
-     "3d19fada33",
-     "cc5c9b7246",
-     "f6ed50fb16"
-    ]
-   },
-   "kinds": {
-    "start_today": "2026-11-16",
-    "new": "2026-11-16",
-    "closing_tomorrow": "2026-12-23"
-   }
-  },
   "h-marriott-f0aac2ceae": {
    "info": {
     "airline": "h-marriott",
@@ -8089,13 +8066,87 @@
     "upcoming_d1": "2026-11-21",
     "start_today": "2026-11-22"
    }
+  },
+  "h-modetour-3d19fada33": {
+   "info": {
+    "airline": "h-modetour",
+    "name": "메가세일",
+    "sale_start": "2026-11-16",
+    "sale_end": "2026-12-24",
+    "dests": [],
+    "last": "2026-11-16",
+    "urls": [
+     "2d8b6ec25b",
+     "31533db364",
+     "3af7fdeed4",
+     "3d19fada33",
+     "cc5c9b7246",
+     "f6ed50fb16"
+    ]
+   },
+   "kinds": {
+    "start_today": "2026-11-16",
+    "new": "2026-11-16",
+    "closing_tomorrow": "2026-12-23",
+    "closing_today": "2026-12-24"
+   }
+  },
+  "jejuair-fe3d09852e": {
+   "info": {
+    "airline": "jejuair",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [
+     "타이베이"
+    ],
+    "last": "2026-12-24",
+    "urls": [
+     "fe3d09852e"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-24"
+   }
+  },
+  "vietjet-ed4c037c88": {
+   "info": {
+    "airline": "vietjet",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-23",
+    "urls": [
+     "ed4c037c88",
+     "fab2afd336"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-24"
+   }
+  },
+  "airbusan-34d1284fd5": {
+   "info": {
+    "airline": "airbusan",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-24",
+    "urls": [
+     "34d1284fd5",
+     "3f45c1ba1f",
+     "bf463a41f9",
+     "c380a340ba"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-24"
+   }
   }
  },
  "slots": {
-  "2026-12-16": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-17": {
    "morning": "sent",
    "evening": "sent"
@@ -8123,10 +8174,13 @@
   "2026-12-23": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-24": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-24T01:58:03+09:00",
- "drops_day": "2026-12-23",
+ "saved_at": "2026-12-24T09:21:27+09:00",
+ "drops_day": "2026-12-24",
  "drops": {
   "SGN": {
    "price": 379000,
@@ -8157,8 +8211,8 @@
    "date": "2026-12-05"
   },
   "CNX": {
-   "price": 355500,
-   "date": "2026-12-03"
+   "price": 349000,
+   "date": "2026-12-24"
   },
   "HKG:oneway": {
    "price": 129000,
@@ -8185,8 +8239,12 @@
    "date": "2026-12-23"
   },
   "BKI": {
-   "price": 419000,
-   "date": "2026-12-23"
+   "price": 385200,
+   "date": "2026-12-24"
+  },
+  "SIN": {
+   "price": 399000,
+   "date": "2026-12-24"
   }
  },
  "weekly": "2026-12-20",
