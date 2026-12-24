@@ -8109,23 +8109,6 @@
     "new": "2026-12-24"
    }
   },
-  "vietjet-ed4c037c88": {
-   "info": {
-    "airline": "vietjet",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-12-23",
-    "urls": [
-     "ed4c037c88",
-     "fab2afd336"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-24"
-   }
-  },
   "airbusan-34d1284fd5": {
    "info": {
     "airline": "airbusan",
@@ -8139,6 +8122,27 @@
      "3f45c1ba1f",
      "bf463a41f9",
      "c380a340ba"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-24"
+   }
+  },
+  "vietjet-fab2afd336": {
+   "info": {
+    "airline": "vietjet",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [
+     "베트남"
+    ],
+    "last": "2026-12-24",
+    "urls": [
+     "68ca5cd70c",
+     "926c8da3e7",
+     "cd77d8350e",
+     "fab2afd336"
     ]
    },
    "kinds": {
@@ -8179,7 +8183,7 @@
    "morning": "sent"
   }
  },
- "saved_at": "2026-12-24T09:21:27+09:00",
+ "saved_at": "2026-12-24T15:52:12+09:00",
  "drops_day": "2026-12-24",
  "drops": {
   "SGN": {
