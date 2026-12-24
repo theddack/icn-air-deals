@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:21:28+09:00",
+ "generated_at": "2026-12-24T13:17:53+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,20 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2713,
+  "rss_items": 2711,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 2106,
+  "outlet_failed": 1,
+  "outlet_failed_feeds": [
+   "문화체육관광부: URLError"
+  ],
+  "outlet_items": 2180,
   "outlet_new_articles": 0,
-  "outlet_enriched": 0,
+  "outlet_enriched": 1,
   "mail_articles": 14,
   "mail_new_articles": 0,
-  "articles_with_summary": 86,
-  "articles": 1012,
-  "new_articles": 0,
+  "articles_with_summary": 87,
+  "articles": 1015,
+  "new_articles": 3,
   "deals": 149
  },
  "deals": [
@@ -1329,7 +1331,7 @@
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "에어부산, 연말 국제선 특가… 일본 편도 9만2900원부터",
+   "headline": "에어부산 국제선 29개 노선 특가 항공권 판매",
    "sale_start": "2026-12-23",
    "sale_end": "2026-12-29",
    "travel_start": "2026-12-23",
@@ -1365,10 +1367,16 @@
    "discount": "9만2900원부터",
    "verification": "news",
    "first_published": "2026-12-23",
-   "last_published": "2026-12-23",
+   "last_published": "2026-12-24",
    "first_seen": "2026-12-23T09:14:09+09:00",
-   "last_seen": "2026-12-23T18:12:03+09:00",
+   "last_seen": "2026-12-24T13:17:53+09:00",
    "articles": [
+    {
+     "title": "에어부산 국제선 29개 노선 특가 항공권 판매",
+     "outlet": "기독일보",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1heGJyQTMxbk55aGQ4aWpvRE5oVlNUTGhJcWpOV1doQXQwVndSSE80Ni1XMUc2N3VTZzI4S0xGNkFrNWFvTVAyY29zY0JLcGh4Tzk2UXRUZ9IBXEFVX3lxTFBzREdFaFJXUkFocUhTX1dyb0FvNmNvQnBQaEhDSjI0UXFxdEtjMUIzemx4RGlHenRIOHdyRUVWU2Q1Nm1KMWJ5R2RTeVFJUDJzVHNrblY5ZnRFM1ZV?oc=5",
+     "published": "2026-12-24"
+    },
     {
      "title": "에어부산, 연말 국제선 특가… 일본 편도 9만2900원부터",
      "outlet": "국제신문",
@@ -5290,67 +5298,6 @@
    "status": "undated"
   },
   {
-   "id": "vietjet-ed4c037c88",
-   "airline_id": "vietjet",
-   "airline": "비엣젯항공",
-   "airlines_mentioned": [
-    "비엣젯항공"
-   ],
-   "kind": "foreign",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.vietjetair.com/ko",
-   "iata": [
-    "VJ",
-    "VZ"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "창립 15주년을 기념하여 비엣젯 항공이 다양한 매력적인 프로모션과 함께 단 0 VND의 항공권을 제공합니다.",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "비엣젯 베트남 편도 12만9천원부터…짐 부친다면 디럭스 15% 할인도 따져보세요",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5NWEyOVlxdDdFVVlGclFrQ1dmc295WmU1R3E1MHg5d3dZVXZ5ZWxGSWRKZ1Y1blE5T2dFbzlEXzQyRm9lMktZczJaYXBrVkl6Tkk1dmU4S1NTRTVFMk5MRFpWLWUzUVJ5NTlRcA?oc=5"
-    }
-   },
-   "from_icn": "unknown",
-   "discount": "15% 할인",
-   "verification": "news",
-   "first_published": "2026-12-23",
-   "last_published": "2026-12-23",
-   "first_seen": "2026-12-23T22:17:38+09:00",
-   "last_seen": "2026-12-24T01:52:27+09:00",
-   "articles": [
-    {
-     "title": "창립 15주년을 기념하여 비엣젯 항공이 다양한 매력적인 프로모션과 함께 단 0 VND의 항공권을 제공합니다.",
-     "outlet": "Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ3RwZkpGdmlSSm5TVklqZHZmdTQ2S3lXWW8xYXJFZF9yWGVXWDF1d3d3bjBQYlNYc0tQSVhPdEd2MHJoUGhPRE5SM00tUGRVMFd2RUFZWWVLY0dZcXZOOG5hU2c3NkhtU0NWakpCN1VSZEUxbDlxX3M2S3NWMFpvOWhDNGhvRmNEcmVBSm1zSXVIX2JyaHIwUVVJTlY3WGdIYnRRWll0R3Y?oc=5",
-     "published": "2026-12-23"
-    },
-    {
-     "title": "비엣젯 베트남 편도 12만9천원부터…짐 부친다면 디럭스 15% 할인도 따져보세요",
-     "outlet": "여행픽",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5NWEyOVlxdDdFVVlGclFrQ1dmc295WmU1R3E1MHg5d3dZVXZ5ZWxGSWRKZ1Y1blE5T2dFbzlEXzQyRm9lMktZczJaYXBrVkl6Tkk1dmU4S1NTRTVFMk5MRFpWLWUzUVJ5NTlRcA?oc=5",
-     "published": "2026-12-23"
-    }
-   ],
-   "status": "undated"
-  },
-  {
    "id": "airbusan-cc5fdbcd18",
    "airline_id": "airbusan",
    "airline": "에어부산",
@@ -5551,6 +5498,92 @@
      "outlet": "제주항공 메일",
      "url": "https://www.jejuair.net/#mail-9c1491b1c1267aa9",
      "published": "2026-12-24"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "vietjet-ed4c037c88",
+   "airline_id": "vietjet",
+   "airline": "비엣젯항공",
+   "airlines_mentioned": [
+    "비엣젯항공"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.vietjetair.com/ko",
+   "iata": [
+    "VJ",
+    "VZ"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "비엣젯항공, 취항 15주년 특가 프로모션→베트남항공, ‘세계 최고 문화 항공사’ 선정",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": "2027-01-04",
+   "travel_end": null,
+   "routes": [
+    {
+     "origin": "한국",
+     "destination": "베트남"
+    }
+   ],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "travel": {
+     "title": "싱글리스트 요약문: …젯항공의 기타 국제선과 베트남 국내선에도 적용되며 탑승 기간은 2027년 1월 4일부터 10월 31일까지다.…",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=792224"
+    },
+    "discount": {
+     "title": "싱글리스트 요약문: … 9천 원부터(공항세 및 유류할증료 포함) 판매하며 디럭스 클래스 기본 운임에 15% 할인 혜택을 제공한다.…",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=792224"
+    },
+    "route": {
+     "title": "비엣젯항공, 취항 15주년 맞아 한국~베트남 전 노선 할인",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PQXQtOEwxdENfWEpXZkFkZ0FRSHc4amo1OVpmRDNhVnROZDZjNkNEcUNBOHdkMnQyNGVLb0Z4cF9jbFVKRXZaS3dPdW81Vkt6UFhNbW9ab1NoWlZHQXBUeGoxU3A0Zw?oc=5"
+    }
+   },
+   "from_icn": "unknown",
+   "discount": "15% 할인",
+   "verification": "news",
+   "first_published": "2026-12-23",
+   "last_published": "2026-12-24",
+   "first_seen": "2026-12-23T22:17:38+09:00",
+   "last_seen": "2026-12-24T13:17:53+09:00",
+   "articles": [
+    {
+     "title": "비엣젯항공, 취항 15주년 특가 프로모션→베트남항공, ‘세계 최고 문화 항공사’ 선정",
+     "outlet": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVZmRhelBTcWlLWWdfMjJJTGlvR1B5YUNXcjI2UHhWNS1mYkNIMHVybUFmZ1hHR3drQ1Y5RnNtTFAwTHp3Rm4ycVdwcU5xMlpPNTVoaEludW4wVWxDWWxwaURkUWZXZw?oc=5",
+     "published": "2026-12-24"
+    },
+    {
+     "title": "비엣젯항공, 취항 15주년 맞아 한국~베트남 전 노선 할인",
+     "outlet": "비건뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PQXQtOEwxdENfWEpXZkFkZ0FRSHc4amo1OVpmRDNhVnROZDZjNkNEcUNBOHdkMnQyNGVLb0Z4cF9jbFVKRXZaS3dPdW81Vkt6UFhNbW9ab1NoWlZHQXBUeGoxU3A0Zw?oc=5",
+     "published": "2026-12-24"
+    },
+    {
+     "title": "창립 15주년을 기념하여 비엣젯 항공이 다양한 매력적인 프로모션과 함께 단 0 VND의 항공권을 제공합니다.",
+     "outlet": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ3RwZkpGdmlSSm5TVklqZHZmdTQ2S3lXWW8xYXJFZF9yWGVXWDF1d3d3bjBQYlNYc0tQSVhPdEd2MHJoUGhPRE5SM00tUGRVMFd2RUFZWWVLY0dZcXZOOG5hU2c3NkhtU0NWakpCN1VSZEUxbDlxX3M2S3NWMFpvOWhDNGhvRmNEcmVBSm1zSXVIX2JyaHIwUVVJTlY3WGdIYnRRWll0R3Y?oc=5",
+     "published": "2026-12-23"
+    },
+    {
+     "title": "비엣젯 베트남 편도 12만9천원부터…짐 부친다면 디럭스 15% 할인도 따져보세요",
+     "outlet": "여행픽",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5NWEyOVlxdDdFVVlGclFrQ1dmc295WmU1R3E1MHg5d3dZVXZ5ZWxGSWRKZ1Y1blE5T2dFbzlEXzQyRm9lMktZczJaYXBrVkl6Tkk1dmU4S1NTRTVFMk5MRFpWLWUzUVJ5NTlRcA?oc=5",
+     "published": "2026-12-23"
     }
    ],
    "status": "undated"
