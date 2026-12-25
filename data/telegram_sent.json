@@ -8178,23 +8178,6 @@
     "new": "2026-12-25"
    }
   },
-  "airbusan-3ca5b237cf": {
-   "info": {
-    "airline": "airbusan",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-12-24",
-    "urls": [
-     "3ca5b237cf",
-     "3f45c1ba1f"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-24"
-   }
-  },
   "airbusan-cc5fdbcd18": {
    "info": {
     "airline": "airbusan",
@@ -8228,6 +8211,28 @@
    },
    "kinds": {
     "new": "2026-12-25"
+   }
+  },
+  "airbusan-34d1284fd5": {
+   "info": {
+    "airline": "airbusan",
+    "name": "",
+    "sale_start": "2026-12-23",
+    "sale_end": "2026-12-29",
+    "dests": [
+     "일본"
+    ],
+    "last": "2026-12-25",
+    "urls": [
+     "34d1284fd5",
+     "3f45c1ba1f",
+     "719450db2d",
+     "bf463a41f9",
+     "c380a340ba"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-24"
    }
   }
  },
@@ -8265,7 +8270,7 @@
    "evening": "sent"
   }
  },
- "saved_at": "2026-12-25T18:17:21+09:00",
+ "saved_at": "2026-12-25T18:22:49+09:00",
  "drops_day": "2026-12-25",
  "drops": {
   "SGN": {
