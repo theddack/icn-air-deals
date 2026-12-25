@@ -8195,7 +8195,7 @@
     "new": "2026-12-24"
    }
   },
-  "airbusan-34d1284fd5": {
+  "airbusan-cc5fdbcd18": {
    "info": {
     "airline": "airbusan",
     "name": "",
@@ -8204,18 +8204,30 @@
     "dests": [
      "일본"
     ],
-    "last": "2026-12-25",
+    "last": "2026-12-23",
     "urls": [
-     "34d1284fd5",
-     "719450db2d",
      "a01f17c7b4",
-     "bf463a41f9",
-     "c380a340ba",
      "cc5fdbcd18"
     ]
    },
    "kinds": {
     "new": "2026-12-23"
+   }
+  },
+  "h-yeogi-5ccc865d19": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-25",
+    "urls": [
+     "5ccc865d19"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-25"
    }
   }
  },
@@ -8249,10 +8261,11 @@
    "evening": "sent"
   },
   "2026-12-25": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-25T16:03:42+09:00",
+ "saved_at": "2026-12-25T18:17:21+09:00",
  "drops_day": "2026-12-25",
  "drops": {
   "SGN": {
