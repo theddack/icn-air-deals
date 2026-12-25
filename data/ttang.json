@@ -1,6 +1,6 @@
 {
- "fetched_on": "2026-12-25",
- "fetched_at": "2026-12-25T01:57+09:00",
+ "fetched_on": "2026-12-26",
+ "fetched_at": "2026-12-26T01:59+09:00",
  "source": "https://www.ttang.com/ttangair/search/ttang/list.do?arr0=A2ALL&dep0=ICN&orderBy=LOW_COST",
  "items": [
   {
@@ -13,17 +13,6 @@
    "depart_from": "2027-01-07",
    "depart_to": "2027-03-24",
    "price": 199000
-  },
-  {
-   "destination": "푸꾸옥",
-   "dest_code": "PQC",
-   "airline": "트리니티항공",
-   "airline_code": "TW",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2026-12-30",
-   "depart_to": "2027-01-30",
-   "price": 239000
   },
   {
    "destination": "하노이",
@@ -59,17 +48,6 @@
    "price": 279000
   },
   {
-   "destination": "나트랑(깜란)",
-   "dest_code": "CXR",
-   "airline": "트리니티항공",
-   "airline_code": "TW",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-03",
-   "depart_to": "2027-02-28",
-   "price": 299000
-  },
-  {
    "destination": "푸꾸옥",
    "dest_code": "PQC",
    "airline": "트리니티항공",
@@ -101,17 +79,6 @@
    "depart_from": "2027-01-11",
    "depart_to": "2027-03-25",
    "price": 339300
-  },
-  {
-   "destination": "마나도(인도네시아)",
-   "dest_code": "MDC",
-   "airline": "이스타항공",
-   "airline_code": "ZE",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-02",
-   "depart_to": "2027-03-26",
-   "price": 345000
   },
   {
    "destination": "비엔티엔",
@@ -149,23 +116,23 @@
   {
    "destination": "나트랑(깜란)",
    "dest_code": "CXR",
+   "airline": "트리니티항공",
+   "airline_code": "TW",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-04",
+   "depart_to": "2027-03-22",
+   "price": 349000
+  },
+  {
+   "destination": "나트랑(깜란)",
+   "dest_code": "CXR",
    "airline": "이스타항공",
    "airline_code": "ZE",
    "direct": true,
    "trip": "roundtrip",
    "depart_from": "2027-01-02",
    "depart_to": "2027-02-28",
-   "price": 349000
-  },
-  {
-   "destination": "치앙마이",
-   "dest_code": "CNX",
-   "airline": "트리니티항공",
-   "airline_code": "TW",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-06",
-   "depart_to": "2027-03-24",
    "price": 349000
   },
   {
@@ -180,26 +147,15 @@
    "price": 349000
   },
   {
-   "destination": "홍콩",
-   "dest_code": "HKG",
-   "airline": "제주항공",
-   "airline_code": "7C",
+   "destination": "치앙마이",
+   "dest_code": "CNX",
+   "airline": "트리니티항공",
+   "airline_code": "TW",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-15",
-   "depart_to": "2027-03-25",
-   "price": 359300
-  },
-  {
-   "destination": "마카오",
-   "dest_code": "MFM",
-   "airline": "제주항공",
-   "airline_code": "7C",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-24",
-   "depart_to": "2027-03-22",
-   "price": 361600
+   "depart_from": "2027-01-09",
+   "depart_to": "2027-03-24",
+   "price": 355500
   },
   {
    "destination": "하노이",
@@ -263,17 +219,6 @@
    "airline_code": "7C",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-17",
-   "depart_to": "2027-03-23",
-   "price": 378400
-  },
-  {
-   "destination": "다낭",
-   "dest_code": "DAD",
-   "airline": "제주항공",
-   "airline_code": "7C",
-   "direct": true,
-   "trip": "roundtrip",
    "depart_from": "2027-03-07",
    "depart_to": "2027-03-22",
    "price": 378400
@@ -285,7 +230,7 @@
    "airline_code": "VJ",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-04",
+   "depart_from": "2027-01-05",
    "depart_to": "2027-03-27",
    "price": 380000
   },
@@ -321,6 +266,17 @@
    "depart_from": "2027-01-28",
    "depart_to": "2027-03-23",
    "price": 380000
+  },
+  {
+   "destination": "마카오",
+   "dest_code": "MFM",
+   "airline": "제주항공",
+   "airline_code": "7C",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-23",
+   "depart_to": "2027-03-22",
+   "price": 381600
   },
   {
    "destination": "코타키나발루",
@@ -384,7 +340,7 @@
    "airline_code": "RS",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-07",
+   "depart_from": "2027-01-12",
    "depart_to": "2027-03-12",
    "price": 393100
   },
@@ -446,17 +402,6 @@
   {
    "destination": "나트랑(깜란)",
    "dest_code": "CXR",
-   "airline": "진에어",
-   "airline_code": "LJ",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-02",
-   "depart_to": "2027-02-27",
-   "price": 399000
-  },
-  {
-   "destination": "나트랑(깜란)",
-   "dest_code": "CXR",
    "airline": "이스타항공",
    "airline_code": "ZE",
    "direct": true,
@@ -472,7 +417,7 @@
    "airline_code": "7C",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-03",
+   "depart_from": "2027-01-04",
    "depart_to": "2027-02-27",
    "price": 399000
   },
@@ -483,19 +428,19 @@
    "airline_code": "TW",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-04",
-   "depart_to": "2027-03-24",
+   "depart_from": "2027-01-11",
+   "depart_to": "2027-02-28",
    "price": 399000
   },
   {
-   "destination": "싱가포르",
-   "dest_code": "SIN",
-   "airline": "트리니티항공",
-   "airline_code": "TW",
+   "destination": "나트랑(깜란)",
+   "dest_code": "CXR",
+   "airline": "진에어",
+   "airline_code": "LJ",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-03",
-   "depart_to": "2027-01-16",
+   "depart_from": "2027-01-02",
+   "depart_to": "2027-02-27",
    "price": 399000
   },
   {
@@ -510,14 +455,25 @@
    "price": 399000
   },
   {
-   "destination": "코타키나발루",
-   "dest_code": "BKI",
-   "airline": "제주항공",
-   "airline_code": "7C",
+   "destination": "싱가포르",
+   "dest_code": "SIN",
+   "airline": "트리니티항공",
+   "airline_code": "TW",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-03",
+   "depart_to": "2027-01-16",
+   "price": 399000
+  },
+  {
+   "destination": "씨엠립(앙코르와트)",
+   "dest_code": "SAI",
+   "airline": "트리니티항공",
+   "airline_code": "TW",
    "direct": true,
    "trip": "roundtrip",
    "depart_from": "2027-01-04",
-   "depart_to": "2027-02-27",
+   "depart_to": "2027-02-28",
    "price": 399000
   },
   {
@@ -528,7 +484,7 @@
    "direct": true,
    "trip": "roundtrip",
    "depart_from": "2027-01-04",
-   "depart_to": "2027-02-28",
+   "depart_to": "2027-02-22",
    "price": 399000
   },
   {
@@ -540,6 +496,17 @@
    "trip": "roundtrip",
    "depart_from": "2027-01-08",
    "depart_to": "2027-01-15",
+   "price": 399000
+  },
+  {
+   "destination": "푸꾸옥",
+   "dest_code": "PQC",
+   "airline": "트리니티항공",
+   "airline_code": "TW",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-02",
+   "depart_to": "2027-01-30",
    "price": 399000
   },
   {
@@ -585,17 +552,6 @@
    "depart_from": "2027-01-12",
    "depart_to": "2027-03-24",
    "price": 400900
-  },
-  {
-   "destination": "나트랑(깜란)",
-   "dest_code": "CXR",
-   "airline": "제주항공",
-   "airline_code": "7C",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-21",
-   "depart_to": "2027-03-23",
-   "price": 403500
   },
   {
    "destination": "타이중(대만)",
@@ -653,6 +609,17 @@
    "price": 414800
   },
   {
+   "destination": "마나도(인도네시아)",
+   "dest_code": "MDC",
+   "airline": "이스타항공",
+   "airline_code": "ZE",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-02",
+   "depart_to": "2027-03-26",
+   "price": 415000
+  },
+  {
    "destination": "보라카이(깔리보)",
    "dest_code": "KLO",
    "airline": "트리니티항공",
@@ -670,7 +637,7 @@
    "airline_code": "TW",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-13",
+   "depart_from": "2027-01-20",
    "depart_to": "2027-03-31",
    "price": 416000
   },
@@ -692,9 +659,31 @@
    "airline_code": "LJ",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-05",
+   "depart_from": "2027-01-06",
    "depart_to": "2027-03-24",
    "price": 418400
+  },
+  {
+   "destination": "보홀(필리핀)",
+   "dest_code": "TAG",
+   "airline": "진에어",
+   "airline_code": "LJ",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-05",
+   "depart_to": "2027-01-28",
+   "price": 418500
+  },
+  {
+   "destination": "클락(앙헬레스)",
+   "dest_code": "CRK",
+   "airline": "진에어",
+   "airline_code": "LJ",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-09",
+   "depart_to": "2027-02-28",
+   "price": 419000
   },
   {
    "destination": "타이중(대만)",
@@ -758,7 +747,7 @@
    "airline_code": "TW",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-06",
+   "depart_from": "2027-01-17",
    "depart_to": "2027-03-24",
    "price": 423300
   },
@@ -783,28 +772,6 @@
    "depart_from": "2027-01-11",
    "depart_to": "2027-03-24",
    "price": 425480
-  },
-  {
-   "destination": "하노이",
-   "dest_code": "HAN",
-   "airline": "제주항공",
-   "airline_code": "7C",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-02-28",
-   "depart_to": "2027-03-24",
-   "price": 426200
-  },
-  {
-   "destination": "하노이",
-   "dest_code": "HAN",
-   "airline": "파라타항공",
-   "airline_code": "WE",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-09",
-   "depart_to": "2027-03-24",
-   "price": 426500
   },
   {
    "destination": "호치민",
@@ -835,7 +802,7 @@
    "airline_code": "RS",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-07",
+   "depart_from": "2027-01-31",
    "depart_to": "2027-03-12",
    "price": 429400
   },
@@ -862,6 +829,17 @@
    "price": 431700
   },
   {
+   "destination": "푸꾸옥",
+   "dest_code": "PQC",
+   "airline": "진에어",
+   "airline_code": "LJ",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-06",
+   "depart_to": "2027-02-28",
+   "price": 439000
+  },
+  {
    "destination": "클락(앙헬레스)",
    "dest_code": "CRK",
    "airline": "제주항공",
@@ -871,17 +849,6 @@
    "depart_from": "2027-01-11",
    "depart_to": "2027-03-24",
    "price": 443480
-  },
-  {
-   "destination": "다낭",
-   "dest_code": "DAD",
-   "airline": "파라타항공",
-   "airline_code": "WE",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-09",
-   "depart_to": "2027-02-09",
-   "price": 443600
   },
   {
    "destination": "카오슝(대만)",
@@ -923,7 +890,7 @@
    "airline_code": "YP",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-09",
+   "depart_from": "2027-01-16",
    "depart_to": "2027-03-25",
    "price": 447800
   },
@@ -956,7 +923,7 @@
    "airline_code": "LJ",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-01",
+   "depart_from": "2027-01-02",
    "depart_to": "2027-03-26",
    "price": 457500
   },
@@ -978,7 +945,7 @@
    "airline_code": "7C",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-03-07",
+   "depart_from": "2027-03-06",
    "depart_to": "2027-03-21",
    "price": 461300
   },
@@ -1110,20 +1077,9 @@
    "airline_code": "LJ",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-01",
+   "depart_from": "2027-01-02",
    "depart_to": "2027-03-24",
    "price": 477500
-  },
-  {
-   "destination": "보라카이(깔리보)",
-   "dest_code": "KLO",
-   "airline": "트리니티항공",
-   "airline_code": "TW",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-19",
-   "depart_to": "2027-03-24",
-   "price": 478000
   },
   {
    "destination": "나트랑(깜란)",
@@ -1181,17 +1137,6 @@
    "price": 480800
   },
   {
-   "destination": "치앙마이",
-   "dest_code": "CNX",
-   "airline": "제주항공",
-   "airline_code": "7C",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-14",
-   "depart_to": "2027-03-24",
-   "price": 481300
-  },
-  {
    "destination": "다낭",
    "dest_code": "DAD",
    "airline": "제주항공",
@@ -1201,6 +1146,17 @@
    "depart_from": "2027-02-28",
    "depart_to": "2027-03-22",
    "price": 482480
+  },
+  {
+   "destination": "다낭",
+   "dest_code": "DAD",
+   "airline": "파라타항공",
+   "airline_code": "WE",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-20",
+   "depart_to": "2027-02-09",
+   "price": 483600
   },
   {
    "destination": "다낭",
@@ -1258,17 +1214,6 @@
    "price": 491200
   },
   {
-   "destination": "방콕",
-   "dest_code": "BKK",
-   "airline": "트리니티항공",
-   "airline_code": "TW",
-   "direct": true,
-   "trip": "roundtrip",
-   "depart_from": "2027-01-03",
-   "depart_to": "2027-01-04",
-   "price": 494400
-  },
-  {
    "destination": "비엔티엔",
    "dest_code": "VTE",
    "airline": "제주항공",
@@ -1302,14 +1247,14 @@
    "price": 498980
   },
   {
-   "destination": "씨엠립(앙코르와트)",
-   "dest_code": "SAI",
-   "airline": "트리니티항공",
-   "airline_code": "TW",
+   "destination": "세부",
+   "dest_code": "CEB",
+   "airline": "진에어",
+   "airline_code": "LJ",
    "direct": true,
    "trip": "roundtrip",
-   "depart_from": "2027-01-09",
-   "depart_to": "2027-02-28",
+   "depart_from": "2027-01-06",
+   "depart_to": "2027-02-23",
    "price": 499000
   },
   {
@@ -1355,6 +1300,94 @@
    "depart_from": "2027-01-20",
    "depart_to": "2027-02-06",
    "price": 500000
+  },
+  {
+   "destination": "싱가포르",
+   "dest_code": "SIN",
+   "airline": "스쿠트항공",
+   "airline_code": "TR",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-09",
+   "depart_to": "2027-01-09",
+   "price": 500000
+  },
+  {
+   "destination": "타이페이",
+   "dest_code": "TPE",
+   "airline": "제주항공",
+   "airline_code": "7C",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-25",
+   "depart_to": "2027-03-11",
+   "price": 500900
+  },
+  {
+   "destination": "타이페이",
+   "dest_code": "TPE",
+   "airline": "제주항공",
+   "airline_code": "7C",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-12",
+   "depart_to": "2027-03-11",
+   "price": 501800
+  },
+  {
+   "destination": "다낭",
+   "dest_code": "DAD",
+   "airline": "제주항공",
+   "airline_code": "7C",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-12",
+   "depart_to": "2027-03-19",
+   "price": 502480
+  },
+  {
+   "destination": "보홀(필리핀)",
+   "dest_code": "TAG",
+   "airline": "제주항공",
+   "airline_code": "7C",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-11",
+   "depart_to": "2027-03-23",
+   "price": 507600
+  },
+  {
+   "destination": "씨엠립(앙코르와트)",
+   "dest_code": "SAI",
+   "airline": "트리니티항공",
+   "airline_code": "TW",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2026-12-29",
+   "depart_to": "2027-02-28",
+   "price": 509000
+  },
+  {
+   "destination": "치앙마이",
+   "dest_code": "CNX",
+   "airline": "에어부산",
+   "airline_code": "BX",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-27",
+   "depart_to": "2027-02-24",
+   "price": 509400
+  },
+  {
+   "destination": "치앙마이",
+   "dest_code": "CNX",
+   "airline": "에어부산",
+   "airline_code": "BX",
+   "direct": true,
+   "trip": "roundtrip",
+   "depart_from": "2027-01-16",
+   "depart_to": "2027-02-21",
+   "price": 509400
   }
  ]
 }
