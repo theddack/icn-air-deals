@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:51:51+09:00",
+ "generated_at": "2026-12-25T09:14:08+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,21 +10,21 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2643,
+  "rss_items": 2626,
   "outlet_feeds": 29,
   "outlet_failed": 1,
   "outlet_failed_feeds": [
-   "문화체육관광부: URLError"
+   "이투데이: HTTPError 403"
   ],
-  "outlet_items": 1905,
+  "outlet_items": 1871,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 86,
-  "articles": 979,
-  "new_articles": 2,
-  "deals": 147
+  "articles": 982,
+  "new_articles": 3,
+  "deals": 150
  },
  "deals": [
   {
@@ -5486,6 +5486,53 @@
    "status": "undated"
   },
   {
+   "id": "h-tripcom-3b26fb6f5c",
+   "airline_id": "h-tripcom",
+   "airline": "트립닷컴",
+   "airlines_mentioned": [
+    "트립닷컴"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://kr.trip.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": "트립닷컴 호텔·항공권 할인코드",
+   "headline": "딱 12월까지만…'트립닷컴 호텔·항공권 할인코드' 즉시 받는 법",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-25",
+   "last_published": "2026-12-25",
+   "first_seen": "2026-12-25T09:14:08+09:00",
+   "last_seen": "2026-12-25T09:14:08+09:00",
+   "articles": [
+    {
+     "title": "딱 12월까지만…'트립닷컴 호텔·항공권 할인코드' 즉시 받는 법",
+     "outlet": "위키트리",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KWml6M1BMa2pBZFFEZDVaeGVvLWRnYl9KanFGVnNOd0VueVl6Q1ZMX3BFbHk4am9uaWZCNHhxWGxiM0pGT2FlbW1oSHY1UFdFZkowU0d3?oc=5",
+     "published": "2026-12-25"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-yeogi-5786b1b723",
    "airline_id": "h-yeogi",
    "airline": "여기어때",
@@ -7689,6 +7736,58 @@
    "status": "stale"
   },
   {
+   "id": "h-clubmed-3e347de208",
+   "airline_id": "h-clubmed",
+   "airline": "클럽메드",
+   "airlines_mentioned": [
+    "클럽메드"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Save 15% on luxury resorts, with this Club Med discount code",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Save 15% on luxury resorts, with this Club Med discount code",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZNGZ3N0JrQmxwRUtxcGpRcHRFYnVOR0U1Nl9Za1Z0d0dHcVRpN3hnLXc4OF91cmIxcWVWVGpKSmU2Rk1Yemd2Rjk4bmZjQTU1LUZvX1VCcDYtRHZCWjJxSzlJbTluRU1mUmoxemxDdGFibTFwN1pMOWVUeEo?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "15% 할인",
+   "verification": "news",
+   "first_published": "2026-12-01",
+   "last_published": "2026-12-01",
+   "first_seen": "2026-12-25T09:14:08+09:00",
+   "last_seen": "2026-12-25T09:14:08+09:00",
+   "articles": [
+    {
+     "title": "Save 15% on luxury resorts, with this Club Med discount code",
+     "outlet": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZNGZ3N0JrQmxwRUtxcGpRcHRFYnVOR0U1Nl9Za1Z0d0dHcVRpN3hnLXc4OF91cmIxcWVWVGpKSmU2Rk1Yemd2Rjk4bmZjQTU1LUZvX1VCcDYtRHZCWjJxSzlJbTluRU1mUmoxemxDdGFibTFwN1pMOWVUeEo?oc=5",
+     "published": "2026-12-01"
+    }
+   ],
+   "status": "stale"
+  },
+  {
    "id": "h-stayfesta-ed4b3f342a",
    "airline_id": "h-stayfesta",
    "airline": "숙박세일 페스타",
@@ -9772,6 +9871,62 @@
      "outlet": "KBS 뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUnBibi1XUGVqOHNuOWd3VjFIWjZxcmI1aWJ6Z2cxZ0c5RTRROXNZUkFSUVVLMUdSRjBpaFRuX1dJT09aampSV09fVjBxdl81R3l3MldoMk1jXzQ?oc=5",
      "published": "2026-12-07"
+    }
+   ],
+   "status": "ended"
+  },
+  {
+   "id": "h-marriott-dab875097a",
+   "airline_id": "h-marriott",
+   "airline": "메리어트",
+   "airlines_mentioned": [
+    "메리어트"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "[Expired] Marriott Bonvoy Escapes: Save up to 20% on Hotel Stays [Book by December 20]",
+   "sale_start": null,
+   "sale_end": "2026-12-20",
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "[Expired] Marriott Bonvoy Escapes: Save up to 20% on Hotel Stays [Book by December 20]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UZTRGNWN2R3VtV0lCVTJWODYtN1RiZlpUS0QxUG9SUlZQSVpaUWxfcnFGcWVaREZ2R01fR2hfenpReGpKc0hqRGYtU2UwX2JsMHNWMHlvR2FqQWJIcENLRE9DZWp5NVE?oc=5"
+    },
+    "discount": {
+     "title": "[Expired] Marriott Bonvoy Escapes: Save up to 20% on Hotel Stays [Book by December 20]",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UZTRGNWN2R3VtV0lCVTJWODYtN1RiZlpUS0QxUG9SUlZQSVpaUWxfcnFGcWVaREZ2R01fR2hfenpReGpKc0hqRGYtU2UwX2JsMHNWMHlvR2FqQWJIcENLRE9DZWp5NVE?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 20%",
+   "verification": "news",
+   "first_published": "2026-12-21",
+   "last_published": "2026-12-21",
+   "first_seen": "2026-12-25T09:14:08+09:00",
+   "last_seen": "2026-12-25T09:14:08+09:00",
+   "articles": [
+    {
+     "title": "[Expired] Marriott Bonvoy Escapes: Save up to 20% on Hotel Stays [Book by December 20]",
+     "outlet": "Upgraded Points",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UZTRGNWN2R3VtV0lCVTJWODYtN1RiZlpUS0QxUG9SUlZQSVpaUWxfcnFGcWVaREZ2R01fR2hfenpReGpKc0hqRGYtU2UwX2JsMHNWMHlvR2FqQWJIcENLRE9DZWp5NVE?oc=5",
+     "published": "2026-12-21"
     }
    ],
    "status": "ended"
