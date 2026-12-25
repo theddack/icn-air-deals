@@ -8133,23 +8133,6 @@
     "new": "2026-12-24"
    }
   },
-  "h-marriott-f0aac2ceae": {
-   "info": {
-    "airline": "h-marriott",
-    "name": "",
-    "sale_start": "2026-12-25",
-    "sale_end": "2027-01-10",
-    "dests": [],
-    "last": "2026-12-17",
-    "urls": [
-     "f0aac2ceae"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-23",
-    "upcoming_d1": "2026-12-24"
-   }
-  },
   "vietjet-ed4c037c88": {
    "info": {
     "airline": "vietjet",
@@ -8166,13 +8149,75 @@
    "kinds": {
     "new": "2026-12-24"
    }
+  },
+  "h-marriott-f0aac2ceae": {
+   "info": {
+    "airline": "h-marriott",
+    "name": "",
+    "sale_start": "2026-12-25",
+    "sale_end": "2027-01-10",
+    "dests": [],
+    "last": "2026-12-17",
+    "urls": [
+     "f0aac2ceae"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-23",
+    "upcoming_d1": "2026-12-24",
+    "start_today": "2026-12-25"
+   }
+  },
+  "h-other-ec640b33b9": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-16",
+    "urls": [
+     "ec640b33b9"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-25"
+   }
+  },
+  "h-tripcom-3b26fb6f5c": {
+   "info": {
+    "airline": "h-tripcom",
+    "name": "트립닷컴호텔항공권할인코드",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-25",
+    "urls": [
+     "3b26fb6f5c"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-25"
+   }
+  },
+  "h-yeogi-5786b1b723": {
+   "info": {
+    "airline": "h-yeogi",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-25",
+    "urls": [
+     "5786b1b723"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-25"
+   }
   }
  },
  "slots": {
-  "2026-12-17": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-18": {
    "morning": "empty",
    "evening": "sent"
@@ -8200,10 +8245,13 @@
   "2026-12-24": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-25": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-24T18:19:10+09:00",
- "drops_day": "2026-12-24",
+ "saved_at": "2026-12-25T09:21:33+09:00",
+ "drops_day": "2026-12-25",
  "drops": {
   "SGN": {
    "price": 379000,
@@ -8268,6 +8316,14 @@
   "SIN": {
    "price": 399000,
    "date": "2026-12-24"
+  },
+  "CXR": {
+   "price": 299000,
+   "date": "2026-12-25"
+  },
+  "PQC": {
+   "price": 239000,
+   "date": "2026-12-25"
   }
  },
  "weekly": "2026-12-20",
