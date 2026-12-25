@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:14:08+09:00",
+ "generated_at": "2026-12-25T09:21:14+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,20 +10,21 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2626,
+  "rss_items": 2630,
   "outlet_feeds": 29,
-  "outlet_failed": 1,
+  "outlet_failed": 2,
   "outlet_failed_feeds": [
-   "이투데이: HTTPError 403"
+   "매일경제 기업: URLError",
+   "문화체육관광부: URLError"
   ],
-  "outlet_items": 1871,
+  "outlet_items": 1844,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 86,
   "articles": 982,
-  "new_articles": 3,
+  "new_articles": 0,
   "deals": 150
  },
  "deals": [
