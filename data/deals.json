@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:19:34+09:00",
+ "generated_at": "2026-12-26T13:17:35+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2508,
+  "rss_items": 2498,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1656,
+  "outlet_items": 1648,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 14,
   "mail_new_articles": 0,
   "articles_with_summary": 82,
-  "articles": 935,
+  "articles": 936,
   "new_articles": 1,
-  "deals": 145
+  "deals": 146
  },
  "deals": [
   {
@@ -3691,6 +3691,58 @@
      "title": "롯데리조트·한화호텔앤드리조트·이랜드파크, 객실 할인·미식으로 겨울 여행객 공략",
      "outlet": "토요경제",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XcUhoamlmWFBGUmM5LTYwa043Z2duOE1oOThnUEdwOUdwTkR1T2U1TldJeWl2R0x3RkJFeEdPWEtzMXprdm1CUUxwbjd0dUFJclp3MXZHNWdaNGJQVmhBT9IBb0FVX3lxTE9FTWxZRmNXekw1SE80X1RldFczY3l2YlNUY3UxU1pSUmtITWthbjNfVzdGV25KLWE0akJrQU9VSDJJdHJsbWlQRFlPZUcwRy1uRGpCZ2hzOUJ1bWkybnJzMTk3dzd0QjJTcVU1a0RQcw?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-hilton-7c68b207f4",
+   "airline_id": "h-hilton",
+   "airline": "힐튼",
+   "airlines_mentioned": [
+    "힐튼"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Hilton Holiday Sale: Hilton Honors Members Save 20% on US Stays Through Early April",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Hilton Holiday Sale: Hilton Honors Members Save 20% on US Stays Through Early April",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa0pLSmtGR2JZaGFoTkdYMEdvYkFvVURPNXpiVlJBenpCeUR1d1R2R19aTmYwMEpVdWNJRGFlQ3UxNFAxZnFyVjlTc3o5bEQ0OUpRQVJHLXlfYjVkWFpZbU0xMTRpNEtKZTZtS2h2ZFFQaXVtNGRXTThUOXFNUHpZOEQxRm9UZVdMaWJERlBRemFFTUpuMndxdFZiV1RPZDJZN1lSZ29pS1dLNFAxb2VxX1FyMFFrUjZlWWdKa0hSUHM5VzhNRXgwQzdvMmI5dFVHeEtrd3Fra2NlN0p6V0E?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "20% 할인",
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-26T13:17:35+09:00",
+   "last_seen": "2026-12-26T13:17:35+09:00",
+   "articles": [
+    {
+     "title": "Hilton Holiday Sale: Hilton Honors Members Save 20% on US Stays Through Early April",
+     "outlet": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa0pLSmtGR2JZaGFoTkdYMEdvYkFvVURPNXpiVlJBenpCeUR1d1R2R19aTmYwMEpVdWNJRGFlQ3UxNFAxZnFyVjlTc3o5bEQ0OUpRQVJHLXlfYjVkWFpZbU0xMTRpNEtKZTZtS2h2ZFFQaXVtNGRXTThUOXFNUHpZOEQxRm9UZVdMaWJERlBRemFFTUpuMndxdFZiV1RPZDJZN1lSZ29pS1dLNFAxb2VxX1FyMFFrUjZlWWdKa0hSUHM5VzhNRXgwQzdvMmI5dFVHeEtrd3Fra2NlN0p6V0E?oc=5",
      "published": "2026-12-22"
     }
    ],
