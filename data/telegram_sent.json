@@ -5726,25 +5726,6 @@
     "new": "2026-12-10"
    }
   },
-  "vietjet-2efb4cd2f9": {
-   "info": {
-    "airline": "vietjet",
-    "name": "더블데이",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [
-     "하노이"
-    ],
-    "last": "2026-12-11",
-    "urls": [
-     "2efb4cd2f9",
-     "90e5cdf15e"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-11"
-   }
-  },
   "h-tripcom-96a40039e2": {
    "info": {
     "airline": "h-tripcom",
@@ -7221,6 +7202,34 @@
    "kinds": {
     "new": "2026-12-26"
    }
+  },
+  "vietjet-facd3ad85a": {
+   "info": {
+    "airline": "vietjet",
+    "name": "더블데이",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [
+     "베트남",
+     "하노이"
+    ],
+    "last": "2026-12-11",
+    "urls": [
+     "035b3760fa",
+     "10c2e2e428",
+     "141fe695e4",
+     "2efb4cd2f9",
+     "58db51e219",
+     "6bbb5894ff",
+     "90e5cdf15e",
+     "b619dbdb4e",
+     "bcaa6b0996",
+     "facd3ad85a"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-11"
+   }
   }
  },
  "slots": {
@@ -7257,7 +7266,7 @@
    "evening": "sent"
   }
  },
- "saved_at": "2026-12-26T18:16:41+09:00",
+ "saved_at": "2026-12-27T00:59:05+09:00",
  "drops_day": "2026-12-26",
  "drops": {
   "SGN": {
