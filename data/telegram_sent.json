@@ -4565,26 +4565,6 @@
     "new": "2026-11-30"
    }
   },
-  "jinair-8c897dbd9c": {
-   "info": {
-    "airline": "jinair",
-    "name": "",
-    "sale_start": "2026-12-01",
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-30",
-    "urls": [
-     "323665bb5b",
-     "8c897dbd9c",
-     "f63da2c469"
-    ]
-   },
-   "kinds": {
-    "upcoming_d1": "2026-11-30",
-    "new": "2026-11-30",
-    "start_today": "2026-12-01"
-   }
-  },
   "airpremia-0040e87e89": {
    "info": {
     "airline": "airpremia",
@@ -7185,6 +7165,62 @@
    "kinds": {
     "new": "2026-12-26"
    }
+  },
+  "jinair-8c897dbd9c": {
+   "info": {
+    "airline": "jinair",
+    "name": "",
+    "sale_start": "2026-12-01",
+    "sale_end": "2026-12-27",
+    "dests": [],
+    "last": "2026-12-01",
+    "urls": [
+     "323665bb5b",
+     "4619b04ac0",
+     "620f2e187e",
+     "8c897dbd9c",
+     "f63da2c469",
+     "fce2a83a22"
+    ]
+   },
+   "kinds": {
+    "upcoming_d1": "2026-11-30",
+    "new": "2026-11-30",
+    "start_today": "2026-12-01",
+    "closing_tomorrow": "2026-12-26"
+   }
+  },
+  "h-hilton-7c68b207f4": {
+   "info": {
+    "airline": "h-hilton",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "7c68b207f4"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-26"
+   }
+  },
+  "h-nol-d8e0a5bb2d": {
+   "info": {
+    "airline": "h-nol",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-25",
+    "urls": [
+     "d8e0a5bb2d"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-26"
+   }
   }
  },
  "slots": {
@@ -7217,10 +7253,11 @@
    "evening": "sent"
   },
   "2026-12-26": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-26T09:19:18+09:00",
+ "saved_at": "2026-12-26T18:16:41+09:00",
  "drops_day": "2026-12-26",
  "drops": {
   "SGN": {
