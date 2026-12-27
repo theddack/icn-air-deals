@@ -1436,42 +1436,6 @@
     "new": "2026-11-12"
    }
   },
-  "h-hoshino-92b487fd5d": {
-   "info": {
-    "airline": "h-hoshino",
-    "name": "2박이상반값할인",
-    "sale_start": null,
-    "sale_end": "2027-03-27",
-    "dests": [],
-    "last": "2026-11-12",
-    "urls": [
-     "92b487fd5d",
-     "de9a26ace6"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-12"
-   }
-  },
-  "trinity-86641eb932": {
-   "info": {
-    "airline": "trinity",
-    "name": "",
-    "sale_start": "2026-11-12",
-    "sale_end": "2027-01-31",
-    "dests": [],
-    "last": "2026-11-12",
-    "urls": [
-     "86641eb932",
-     "a621300023",
-     "cf1f214a13"
-    ]
-   },
-   "kinds": {
-    "start_today": "2026-11-12",
-    "new": "2026-11-12"
-   }
-  },
   "scoot-11495b581d": {
    "info": {
     "airline": "scoot",
@@ -6314,33 +6278,6 @@
     "new": "2026-12-17"
    }
   },
-  "trinity-ef0228984c": {
-   "info": {
-    "airline": "trinity",
-    "name": "2027학년도수능할인프로모션",
-    "sale_start": "2026-11-12",
-    "sale_end": "2027-01-31",
-    "dests": [],
-    "last": "2026-11-29",
-    "urls": [
-     "0aef7a135e",
-     "1ffd221955",
-     "6d6cce3e73",
-     "7298d3edbb",
-     "7d49ad0a5e",
-     "a8a043119e",
-     "c126d5cae8",
-     "d5db01fbbc",
-     "d5e13551fa",
-     "ef0228984c",
-     "fbcfaf74bd"
-    ]
-   },
-   "kinds": {
-    "start_today": "2026-11-12",
-    "new": "2026-11-12"
-   }
-  },
   "h-other-761651bd0c": {
    "info": {
     "airline": "h-other",
@@ -7147,34 +7084,6 @@
     "new": "2026-12-26"
    }
   },
-  "vietjet-facd3ad85a": {
-   "info": {
-    "airline": "vietjet",
-    "name": "더블데이",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [
-     "베트남",
-     "하노이"
-    ],
-    "last": "2026-12-11",
-    "urls": [
-     "035b3760fa",
-     "10c2e2e428",
-     "141fe695e4",
-     "2efb4cd2f9",
-     "58db51e219",
-     "6bbb5894ff",
-     "90e5cdf15e",
-     "b619dbdb4e",
-     "bcaa6b0996",
-     "facd3ad85a"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-11"
-   }
-  },
   "jinair-8c897dbd9c": {
    "info": {
     "airline": "jinair",
@@ -7231,6 +7140,97 @@
    "kinds": {
     "new": "2026-12-27"
    }
+  },
+  "trinity-cf1f214a13": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": "2026-11-12",
+    "sale_end": "2027-01-31",
+    "dests": [
+     "태국"
+    ],
+    "last": "2026-11-18",
+    "urls": [
+     "0e0a6e71e5",
+     "0fb414eea4",
+     "0ff0492711",
+     "1a92b189a4",
+     "4a8a549a48",
+     "55bc7a3c97",
+     "cf1f214a13",
+     "d0796d335a",
+     "d50daac22b",
+     "d9449af7a8",
+     "ee63e1a0e7"
+    ]
+   },
+   "kinds": {
+    "start_today": "2026-11-12",
+    "new": "2026-11-12"
+   }
+  },
+  "trinity-7d49ad0a5e": {
+   "info": {
+    "airline": "trinity",
+    "name": "2027학년도수능할인프로모션",
+    "sale_start": "2026-11-12",
+    "sale_end": "2027-01-31",
+    "dests": [],
+    "last": "2026-11-29",
+    "urls": [
+     "0aef7a135e",
+     "1ffd221955",
+     "7298d3edbb",
+     "7d49ad0a5e",
+     "a8a043119e",
+     "c126d5cae8",
+     "d5db01fbbc",
+     "fbcfaf74bd"
+    ]
+   },
+   "kinds": {
+    "start_today": "2026-11-12",
+    "new": "2026-11-12"
+   }
+  },
+  "h-hoshino-de9a26ace6": {
+   "info": {
+    "airline": "h-hoshino",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2027-03-27",
+    "dests": [],
+    "last": "2026-11-12",
+    "urls": [
+     "de9a26ace6"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-12"
+   }
+  },
+  "vietjet-2efb4cd2f9": {
+   "info": {
+    "airline": "vietjet",
+    "name": "더블데이",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [
+     "하노이"
+    ],
+    "last": "2026-12-11",
+    "urls": [
+     "10c2e2e428",
+     "2efb4cd2f9",
+     "90e5cdf15e",
+     "b619dbdb4e",
+     "bcaa6b0996"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-11"
+   }
   }
  },
  "slots": {
@@ -7267,7 +7267,7 @@
    "evening": "sent"
   }
  },
- "saved_at": "2026-12-27T18:20:26+09:00",
+ "saved_at": "2026-12-28T01:43:36+09:00",
  "drops_day": "2026-12-27",
  "drops": {
   "SGN": {
