@@ -7215,6 +7215,22 @@
    "kinds": {
     "new": "2026-12-27"
    }
+  },
+  "koreanair-8834105443": {
+   "info": {
+    "airline": "koreanair",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-27",
+    "urls": [
+     "8834105443"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-27"
+   }
   }
  },
  "slots": {
@@ -7247,10 +7263,11 @@
    "evening": "sent"
   },
   "2026-12-27": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-27T09:21:37+09:00",
+ "saved_at": "2026-12-27T18:20:26+09:00",
  "drops_day": "2026-12-27",
  "drops": {
   "SGN": {
@@ -7326,6 +7343,6 @@
    "date": "2026-12-25"
   }
  },
- "weekly": "2026-12-20",
+ "weekly": "2026-12-27",
  "admin_failed": "2026-12-19"
 }
