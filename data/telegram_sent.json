@@ -6641,39 +6641,6 @@
     "new": "2026-12-23"
    }
   },
-  "airbusan-2e0dd6a143": {
-   "info": {
-    "airline": "airbusan",
-    "name": "",
-    "sale_start": "2026-12-23",
-    "sale_end": "2026-12-29",
-    "dests": [
-     "일본"
-    ],
-    "last": "2026-12-23",
-    "urls": [
-     "26fe33db19",
-     "2e0dd6a143",
-     "37ea3e6f5e",
-     "4954ea405e",
-     "4c7b67178a",
-     "566faf460d",
-     "59a4fa4106",
-     "644c75c14f",
-     "6d043204dc",
-     "92e5e1e259",
-     "9d05fc2352",
-     "be081e12cf",
-     "c67c9a59b6",
-     "e932d2704a",
-     "eddaa37b2e"
-    ]
-   },
-   "kinds": {
-    "start_today": "2026-12-23",
-    "new": "2026-12-23"
-   }
-  },
   "h-other-7f7653f4cf": {
    "info": {
     "airline": "h-other",
@@ -6932,28 +6899,6 @@
     "new": "2026-12-25"
    }
   },
-  "airbusan-34d1284fd5": {
-   "info": {
-    "airline": "airbusan",
-    "name": "",
-    "sale_start": "2026-12-23",
-    "sale_end": "2026-12-29",
-    "dests": [
-     "일본"
-    ],
-    "last": "2026-12-25",
-    "urls": [
-     "34d1284fd5",
-     "3f45c1ba1f",
-     "719450db2d",
-     "bf463a41f9",
-     "c380a340ba"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-24"
-   }
-  },
   "h-other-a5d5afa6af": {
    "info": {
     "airline": "h-other",
@@ -7165,6 +7110,115 @@
    "kinds": {
     "new": "2026-12-28"
    }
+  },
+  "airbusan-2e0dd6a143": {
+   "info": {
+    "airline": "airbusan",
+    "name": "",
+    "sale_start": "2026-12-23",
+    "sale_end": "2026-12-29",
+    "dests": [
+     "일본"
+    ],
+    "last": "2026-12-25",
+    "urls": [
+     "07e070d6bd",
+     "26fe33db19",
+     "2e0dd6a143",
+     "37ea3e6f5e",
+     "3ca5b237cf",
+     "4954ea405e",
+     "4c7b67178a",
+     "566faf460d",
+     "59a4fa4106",
+     "644c75c14f",
+     "6d043204dc",
+     "92e5e1e259",
+     "9d05fc2352",
+     "be081e12cf",
+     "c67c9a59b6",
+     "e932d2704a",
+     "eddaa37b2e"
+    ]
+   },
+   "kinds": {
+    "start_today": "2026-12-23",
+    "new": "2026-12-23",
+    "closing_tomorrow": "2026-12-28"
+   }
+  },
+  "airbusan-34d1284fd5": {
+   "info": {
+    "airline": "airbusan",
+    "name": "",
+    "sale_start": "2026-12-23",
+    "sale_end": "2026-12-29",
+    "dests": [
+     "일본"
+    ],
+    "last": "2026-12-25",
+    "urls": [
+     "34d1284fd5",
+     "3f45c1ba1f",
+     "719450db2d",
+     "bf463a41f9",
+     "c380a340ba"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-24",
+    "closing_tomorrow": "2026-12-28"
+   }
+  },
+  "h-other-eb2dd96f27": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-17",
+    "urls": [
+     "eb2dd96f27"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-28"
+   }
+  },
+  "h-tripcom-cf0ebf247f": {
+   "info": {
+    "airline": "h-tripcom",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-28",
+    "urls": [
+     "7207d70f35",
+     "cf0ebf247f",
+     "ea974d9aa9"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-28"
+   }
+  },
+  "airseoul-696c757c63": {
+   "info": {
+    "airline": "airseoul",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-28",
+    "urls": [
+     "696c757c63"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-28"
+   }
   }
  },
  "slots": {
@@ -7197,10 +7251,11 @@
    "evening": "sent"
   },
   "2026-12-28": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-28T09:21:12+09:00",
+ "saved_at": "2026-12-28T18:16:41+09:00",
  "drops_day": "2026-12-28",
  "drops": {
   "SGN": {
