@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:21:08+09:00",
+ "generated_at": "2026-12-28T13:17:34+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,21 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2358,
+  "rss_items": 2389,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 1714,
+  "outlet_failed": 1,
+  "outlet_failed_feeds": [
+   "문화체육관광부: URLError"
+  ],
+  "outlet_items": 1926,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 12,
   "mail_new_articles": 0,
   "articles_with_summary": 78,
-  "articles": 893,
-  "new_articles": 0,
-  "deals": 138
+  "articles": 896,
+  "new_articles": 3,
+  "deals": 140
  },
  "deals": [
   {
@@ -5167,6 +5169,59 @@
    "status": "undated"
   },
   {
+   "id": "h-tripcom-7207d70f35",
+   "airline_id": "h-tripcom",
+   "airline": "트립닷컴",
+   "airlines_mentioned": [
+    "트립닷컴"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://kr.trip.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "트립닷컴, 연말연시 여행 수요 공략…할인 혜택·AI 서비스 강화",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-28",
+   "last_published": "2026-12-28",
+   "first_seen": "2026-12-28T13:17:34+09:00",
+   "last_seen": "2026-12-28T13:17:34+09:00",
+   "articles": [
+    {
+     "title": "트립닷컴, 연말연시 여행 수요 공략…할인 혜택·AI 서비스 강화",
+     "outlet": "스마트경제",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnMTMyNW9fMkVwaE83Qmh0TGdrU0NMUmpHZUVWdldneWJJTERpZlo1TFhZaHF2aXAwYzlsYVlIQ2U3cXFFYjZMTVIxem02TWROMDN2TG05ZnVhUC01ZnJIVTgyU0IxdHFNM05WWEhhSG4?oc=5",
+     "published": "2026-12-28"
+    },
+    {
+     "title": "항공·호텔 결합 할인부터 AI 메뉴판 번역까지…트립닷컴 연말 여행 가이드",
+     "outlet": "뉴스탭",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtODRoYkZGcWt6Wmoxa1NpUVhwZE0ySjliOGJOSkxJMWVSekYwWlVoV3p4d3lHdUNqMGpRN1FkSG5aTExWWnVQZWNCbktkLWJ4SFVVMEJmbUhuVlRoRFJCcTVTeVhMVnZkeTBmbg?oc=5",
+     "published": "2026-12-28"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-sono-11f2d8ad32",
    "airline_id": "h-sono",
    "airline": "소노",
@@ -7762,6 +7817,58 @@
      "title": "롯데온, ‘여름맞이 숙박세일 페스타’",
      "outlet": "이투데이",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyMkR5Y1p0dDE2X1RaVkFlNTlwRmYtWkcwNWk0cUNnemkyM1JUaUNQLXBlU09aZTdJYnE5THdnSTJLV1puR2hwMkJWMGU1Wk1RWHdLSjhlS1VFOVJJRFUwWl8zaVdDQlpZ?oc=5",
+     "published": "2026-12-06"
+    }
+   ],
+   "status": "stale"
+  },
+  {
+   "id": "h-other-4db2cc2aa8",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Save Up to 50% on Select MacArthur Place Room Rates",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Save Up to 50% on Select MacArthur Place Room Rates",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUhWR3FRQ0oyQkJVVlNLOXBWU0dYYUZqN2JuTzd0SHc0UlBWR3lzMkYza29BUldma2ZGSl9WLWExdkt5eUhUUEhIRmJqQlNjY3RiYUhiWmlzQVA0MU0xM25wYkp5cWVvQzNCb09pSi1GRUZ5RHQ2SWVxNTRJenZWNGpVM2hvV2Z4R2thNW1iOXhZb3RicGc?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 50%",
+   "verification": "news",
+   "first_published": "2026-12-06",
+   "last_published": "2026-12-06",
+   "first_seen": "2026-12-28T13:17:34+09:00",
+   "last_seen": "2026-12-28T13:17:34+09:00",
+   "articles": [
+    {
+     "title": "Save Up to 50% on Select MacArthur Place Room Rates",
+     "outlet": "deeparrival.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUhWR3FRQ0oyQkJVVlNLOXBWU0dYYUZqN2JuTzd0SHc0UlBWR3lzMkYza29BUldma2ZGSl9WLWExdkt5eUhUUEhIRmJqQlNjY3RiYUhiWmlzQVA0MU0xM25wYkp5cWVvQzNCb09pSi1GRUZ5RHQ2SWVxNTRJenZWNGpVM2hvV2Z4R2thNW1iOXhZb3RicGc?oc=5",
      "published": "2026-12-06"
     }
    ],
