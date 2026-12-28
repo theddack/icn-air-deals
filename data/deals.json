@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:37:49+09:00",
+ "generated_at": "2026-12-28T09:14:07+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2368,
+  "rss_items": 2361,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 1536,
+  "outlet_items": 1699,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 12,
   "mail_new_articles": 0,
   "articles_with_summary": 78,
-  "articles": 892,
-  "new_articles": 0,
-  "deals": 137
+  "articles": 893,
+  "new_articles": 1,
+  "deals": 138
  },
  "deals": [
   {
@@ -5113,6 +5113,55 @@
      "outlet": "뉴닉",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlSXpzTDIxZkp4aFpnV3hKeXZnQjV3cjZfYUJpVXRZZnJnQnoyVnp2YUxTVGVjdWpVd0U3SkRiejI1Y19EN3JTSy1PSzNjS0VWdGFoUGRn?oc=5",
      "published": "2026-12-27"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-tripcom-1e205647fd",
+   "airline_id": "h-tripcom",
+   "airline": "트립닷컴",
+   "airlines_mentioned": [
+    "트립닷컴"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://kr.trip.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "\"항공권부터 숙소까지\"…트립닷컴, 최대 반값 쿠폰 푼다",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [
+    "쿠폰"
+   ],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-28",
+   "last_published": "2026-12-28",
+   "first_seen": "2026-12-28T09:14:07+09:00",
+   "last_seen": "2026-12-28T09:14:07+09:00",
+   "articles": [
+    {
+     "title": "\"항공권부터 숙소까지\"…트립닷컴, 최대 반값 쿠폰 푼다",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BSlhwejYtZk9CdGc4M3R0VHNkWGgxQzA2TzBrWDFTMTh6OHBaMm5TUmFDejk1TWctam9KWHBkQXBNN3p5N2RxcG1ZSmhZdXNUckJhdTV1SUxtOWluZkpYZA?oc=5",
+     "published": "2026-12-28"
     }
    ],
    "status": "undated"
