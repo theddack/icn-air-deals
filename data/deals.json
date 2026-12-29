@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:17:36+09:00",
+ "generated_at": "2026-12-29T22:17:47+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,20 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2422,
+  "rss_items": 2418,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 2303,
+  "outlet_failed": 1,
+  "outlet_failed_feeds": [
+   "문화체육관광부: URLError"
+  ],
+  "outlet_items": 2001,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 11,
   "mail_new_articles": 0,
   "articles_with_summary": 77,
-  "articles": 909,
-  "new_articles": 0,
+  "articles": 912,
+  "new_articles": 3,
   "deals": 143
  },
  "deals": [
@@ -5212,7 +5214,7 @@
    "status": "undated"
   },
   {
-   "id": "trinity-c8707e8773",
+   "id": "trinity-e8dd0eb91b",
    "airline_id": "trinity",
    "airline": "트리니티항공",
    "airlines_mentioned": [
@@ -5249,7 +5251,7 @@
    "first_published": "2026-12-29",
    "last_published": "2026-12-29",
    "first_seen": "2026-12-29T09:14:13+09:00",
-   "last_seen": "2026-12-29T18:11:49+09:00",
+   "last_seen": "2026-12-29T22:17:47+09:00",
    "articles": [
     {
      "title": "트리니티항공, 소방공무원·가족에 국내외 전 노선 상시 할인",
@@ -5279,6 +5281,12 @@
      "title": "트리니티항공, 소방공무원·가족에 국내외 전 노선 항공운임 할인",
      "outlet": "중앙이코노미뉴스",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JZURlaDB3eFZHbU1FN29nTGxFNmlJUGNmVV9wN1h6dUxHMDVBVjVhc0R4NGxrVjRnRi1FRWEzdUlqOWhSQ0Y2czN2MWN5YUxEVjQ2VEs2RlFMenptb2xJdWsxTTlxLUdObjFEZFV5WnlGdw?oc=5",
+     "published": "2026-12-29"
+    },
+    {
+     "title": "트리니티항공, 소방공무원·직계가족 항공권 할인... 파라타항공, 중국 여행사 강원 답사 [시경Today-항공]",
+     "outlet": "시장경제신문",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSb3pVdkFLVXJVXzBUVkYzaUxOLXNZTnc3TmhhVjdkbnpSaVNGQkxiRGtpOWlpZ3BEbjVWRGNyVmFHNmoyWHRCRjEtcnB3OG9iMlRaTVA0ZlhySHlrcjY1M3p5OWZuXy1mc2ZMSFZPV20?oc=5",
      "published": "2026-12-29"
     },
     {
@@ -5360,6 +5368,12 @@
      "published": "2026-12-29"
     },
     {
+     "title": "트리니티항공, 소방공무원·가족 전 노선 항공권 할인",
+     "outlet": "경북신문",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80UllfMEV3ZU13RTRKOXBwNE5pVm03VHFjQkFCSEdOdjdBWlV3cnZEeGdTYnhXTzRIN1FVNTJZZUVxQlRxRXRpNERUOEdqc2lQT040Rkc0Y2M?oc=5",
+     "published": "2026-12-29"
+    },
+    {
      "title": "트리니티항공, 소방가족에 감사의 날개…전 노선 항공권 상시 할인",
      "outlet": "위메이크뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MX0J1NHIxX1R1YkFJeHhxQTNscmNacVVtc3VzdkhBYWVSZUFScElrOU1vN2p2QWM5cTExLTNOTjA1UVdmUkd3em9BeG40VWo5SVFWSURGUmpZc2c?oc=5",
@@ -5381,6 +5395,12 @@
      "title": "트리니티항공, 소방공무원·직계가족에 전 노선 항공권 상시 할인",
      "outlet": "아이뉴스24",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SX0ZQc2IxOEtRN3FTdEU0eEFpZTFjYlVUWmVqdENfZWNEdVBWa055UHo3cmMxb0EwZ0k5bXVSaXk1YWZGN0ZHaEdYZw?oc=5",
+     "published": "2026-12-29"
+    },
+    {
+     "title": "트리니티항공, 소방공무원·가족에 전 노선 항공권 상시 할인",
+     "outlet": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5UMjBXWEhHVFJOMjcwc2lZUDAtbFBsR19wR2NEUVFIRmUyWkx5cExTVmUtQTFRZnZpY3Z3bjFYUjVKUQ?oc=5",
      "published": "2026-12-29"
     }
    ],
