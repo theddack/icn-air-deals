@@ -7200,6 +7200,22 @@
    "kinds": {
     "new": "2026-12-29"
    }
+  },
+  "chinaeastern-dca8ddfaec": {
+   "info": {
+    "airline": "chinaeastern",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-29",
+    "urls": [
+     "dca8ddfaec"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-29"
+   }
   }
  },
  "slots": {
@@ -7232,10 +7248,11 @@
    "evening": "sent"
   },
   "2026-12-29": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-29T13:26:35+09:00",
+ "saved_at": "2026-12-29T18:17:51+09:00",
  "drops_day": "2026-12-29",
  "drops": {
   "SGN": {
