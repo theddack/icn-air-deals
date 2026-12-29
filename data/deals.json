@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:17:38+09:00",
+ "generated_at": "2026-12-29T16:40:23+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,18 +10,18 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2391,
+  "rss_items": 2433,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2054,
+  "outlet_items": 2262,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 11,
   "mail_new_articles": 0,
   "articles_with_summary": 77,
-  "articles": 901,
-  "new_articles": 13,
+  "articles": 907,
+  "new_articles": 6,
   "deals": 142
  },
  "deals": [
@@ -5249,12 +5249,18 @@
    "first_published": "2026-12-29",
    "last_published": "2026-12-29",
    "first_seen": "2026-12-29T09:14:13+09:00",
-   "last_seen": "2026-12-29T13:17:38+09:00",
+   "last_seen": "2026-12-29T16:40:23+09:00",
    "articles": [
     {
      "title": "트리니티항공, 소방공무원·가족에 국내외 전 노선 상시 할인",
      "outlet": "이투데이",
      "url": "https://www.etoday.co.kr/news/view/2666188",
+     "published": "2026-12-29"
+    },
+    {
+     "title": "트리니티항공, 소방관·직계가족 국내외 전 노선 상시 할인 혜택 제공",
+     "outlet": "뷰티트래블뉴스",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNajZUVUh5ZkhVMldjbkhRMmVLN3p4MTAxSmx1NUVMN2JvbGMzWG1VT2RYUElIT3QyckR3RGEzQmVnaUtzbVpyLTZFZnVTLWZjZFZHVncydE9qOG5CaWFncjk5enBIMk1WNUU2RlczZDFqd3d0WGVwdGlYdHF5eVRmRDJHdDdXYUZhWDVZZ3pR?oc=5",
      "published": "2026-12-29"
     },
     {
@@ -5267,6 +5273,12 @@
      "title": "트리니티항공, 소방청과 협력 확대…소방공무원·가족 전 노선 항공운임 할인",
      "outlet": "로이슈",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CeVBGUzM2MFlRc0NTbUhtakJ6UzJrVllFd2tSX2kwbWh3dGxjVmlRcVZBN0djTkswWldJeHhtQ3I1cXY0bEExaDBMVE5SNGc5QjhfaFd0ZEI0QzAwc1VYNTJYMi1mMHlta1l0V1pScmlNZjE1cmdiVTlR?oc=5",
+     "published": "2026-12-29"
+    },
+    {
+     "title": "트리니티항공, 소방공무원·가족에 국내외 전 노선 항공운임 할인",
+     "outlet": "중앙이코노미뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JZURlaDB3eFZHbU1FN29nTGxFNmlJUGNmVV9wN1h6dUxHMDVBVjVhc0R4NGxrVjRnRi1FRWEzdUlqOWhSQ0Y2czN2MWN5YUxEVjQ2VEs2RlFMenptb2xJdWsxTTlxLUdObjFEZFV5WnlGdw?oc=5",
      "published": "2026-12-29"
     },
     {
@@ -5300,15 +5312,33 @@
      "published": "2026-12-29"
     },
     {
+     "title": "트리니티항공, 소방청과 협력 강화…소방공무원 항공운임 상시 할인",
+     "outlet": "BBS불교방송",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qNjJobkhGVHJMMUlZVUVtZFdkWm5oV0gzQ1BfekR1cjR4RkVUUENyVTlCcDdIUGgyZXdsOGVKOFlPUElpX1VVTEp5a0NnMGEzemFQbzl6MGJLcTRFYkNCZ1RqckJ1UnJENFEw?oc=5",
+     "published": "2026-12-29"
+    },
+    {
      "title": "트리니티항공, 소방가족 운임 할인→에어프레미아, 기내 콘텐츠 강화",
      "outlet": "싱글리스트",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vYThCd3U2Tl8xdWJCX2c0SGc0RHdUc1VkbjBjSWNnX2tMdnUyQXdKNC1zXzBEZ2UyMlo2RTJOSGVKcFM2QVlmOXhmemJCRjVJcEQ4U2lFaXZxbzlwcFZXVGc2Uk9yQQ?oc=5",
      "published": "2026-12-29"
     },
     {
+     "title": "트리니티항공, 소방공무원 복지 지원 강화…전 노선 운임 할인",
+     "outlet": "매일일보",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fbVk3Wk1ZNWFpY0NDOE4zcXNQeXlkeGNaS2R3TVctaklZcnRjNjNZYVRMTXNSTHdnV3VLUE9rTWh4aDZ0TjFhM1hxTE5wNDE4VHc1V3owR09lRk44OTJraGVNbm0?oc=5",
+     "published": "2026-12-29"
+    },
+    {
      "title": "트리니티항공, 소방관·가족 전 노선 항공권 할인…소방청과 맞손",
      "outlet": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IMlZQMVcxMzJCSHFYLUJxUGxtdE1IQVdiZVcteWpPMnZ5N1p2UGJ5SFVSd1hTNjZNOHBHOGNiM0xqT0FaN0Rqb2RiaGFmV081c2trYXVWV0ZZcDBWYW9sRTlzVU8?oc=5",
+     "published": "2026-12-29"
+    },
+    {
+     "title": "트리니티항공, 소방공무원·가족에 전 노선 상시 할인…소방청과 협력 확대",
+     "outlet": "디지털데일리",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnY0ZzOXRGeU56M3ZCeXBTRFJYTTZoaUtrU0N3V25xSW1zM19yaXE1c3Z6VmxER2NKVExLRzlyam5CQkxyYTZyZEt6SFg4WWh0TEhoZ3NldGpUR3k0QlR4UDVn?oc=5",
      "published": "2026-12-29"
     },
     {
@@ -5477,14 +5507,16 @@
    "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "롯데호텔앤리조트, '설 선물세트' 사전예약...15% 할인",
+   "headline": "[뉴스워커_롯데호텔앤리조트] 2027 설 선물세트 155종 판매…회원·구매액별 할인",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
    "travel_end": null,
    "routes": [],
    "regions": [],
-   "conditions": [],
+   "conditions": [
+    "회원 전용"
+   ],
    "conflicts": [],
    "evidence": {
     "discount": {
@@ -5498,8 +5530,14 @@
    "first_published": "2026-12-29",
    "last_published": "2026-12-29",
    "first_seen": "2026-12-29T09:14:13+09:00",
-   "last_seen": "2026-12-29T09:14:13+09:00",
+   "last_seen": "2026-12-29T16:40:23+09:00",
    "articles": [
+    {
+     "title": "[뉴스워커_롯데호텔앤리조트] 2027 설 선물세트 155종 판매…회원·구매액별 할인",
+     "outlet": "뉴스워커",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5meGlmSXFqdnlRcGtFR0tJQXh5LTRDcjlYdjRhamJtSURvd0tVT0lFRl9hOWFmWHE5em1ZUUVXZmlSVTVxRV9QNndxeXdqdjVoNGFIQ2k1RkZ4M0hrWDdNTFI2eHh6TjhyMURBeTZtUUnSAXRBVV95cUxORVBCeXFzZTdmaTVOYkp6WUtiSGs2cUkwajhiNFhVc0YxUWV2cUdYVmVhWjRTSEM0RHZiQ1IwWjFsM3RIT29GQlRrdHRXbHVuT2FwTV9KLTZYWTVXN1UybWh4MXBpdWRYS291ZzF6WmM1aUkzOQ?oc=5",
+     "published": "2026-12-29"
+    },
     {
      "title": "롯데호텔앤리조트, '설 선물세트' 사전예약...15% 할인",
      "outlet": "싱글리스트",
