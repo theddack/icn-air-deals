@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:40:23+09:00",
+ "generated_at": "2026-12-29T18:11:49+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2433,
+  "rss_items": 2420,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2262,
+  "outlet_items": 2301,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 11,
   "mail_new_articles": 0,
   "articles_with_summary": 77,
-  "articles": 907,
-  "new_articles": 6,
-  "deals": 142
+  "articles": 909,
+  "new_articles": 2,
+  "deals": 143
  },
  "deals": [
   {
@@ -5249,7 +5249,7 @@
    "first_published": "2026-12-29",
    "last_published": "2026-12-29",
    "first_seen": "2026-12-29T09:14:13+09:00",
-   "last_seen": "2026-12-29T16:40:23+09:00",
+   "last_seen": "2026-12-29T18:11:49+09:00",
    "articles": [
     {
      "title": "트리니티항공, 소방공무원·가족에 국내외 전 노선 상시 할인",
@@ -5309,6 +5309,12 @@
      "title": "트리니티항공, 소방청과 업무협약…전 노선 상시 항공권 할인",
      "outlet": "컨슈머타임스",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uTTd4NFhLcmczWFQyQkNZRFpoSmlpMVBUbkFfaEJwemRzZnRiTEJLNElJTTdvNF8tSVU0YUQxRTQzRFZrR0NaNTZGdm55UEl1MFZoMzdZdVF3WVM1TjJKcVllb291bWJEZ1E?oc=5",
+     "published": "2026-12-29"
+    },
+    {
+     "title": "트리니티항공, 소방공무원 및 가족에 모든 노선 항공권 상시 할인…7년 동행 확대",
+     "outlet": "www.hidomin.com",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ER2tGYnEzUV9FVENRNzdUejRqeWFIUW53UnZiSlM0NHl2V0ZmYWlaQzRwcjhhWkdCU2h0ZkVycjBzcV9meHVrUFNmUk51SWVWMFRkaF9MSkxyM3A1THZhYzlPODI3dnN3aVE?oc=5",
      "published": "2026-12-29"
     },
     {
@@ -5542,6 +5548,55 @@
      "title": "롯데호텔앤리조트, '설 선물세트' 사전예약...15% 할인",
      "outlet": "싱글리스트",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15alFLRkZfQTJ4MmNrdUppZEtCZWFqOTN1RTNzdFRLRzkybnJlaXBYSTF0MkxGTm9SY0pFc1Zva1VhR3NUaW1hWFhpZGg4a0haTnI4YVd3S0J5MEM1TGprRzFJRDIzQQ?oc=5",
+     "published": "2026-12-29"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "chinaeastern-dca8ddfaec",
+   "airline_id": "chinaeastern",
+   "airline": "중국동방항공",
+   "airlines_mentioned": [
+    "중국동방항공"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://kr.ceair.com/",
+   "iata": [
+    "MU"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "대구·경북 기업, 중국동방항공 전용 카운터 이용하고 항공권 할인받는다",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-29",
+   "last_published": "2026-12-29",
+   "first_seen": "2026-12-29T18:11:49+09:00",
+   "last_seen": "2026-12-29T18:11:49+09:00",
+   "articles": [
+    {
+     "title": "대구·경북 기업, 중국동방항공 전용 카운터 이용하고 항공권 할인받는다",
+     "outlet": "스포츠동아",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zVDA2c1ZWbEp1ZWhZbWVuVXVfTFU2MDhhR0NiU3ZtbG43VTFJWDRfckdFc2w3YnVQdFA0SHBnNHRlQ3lQeG5jTkdEWVJ1cDZscTZIR1NqSmYwTGN5a2pTckZkbThnQVFtVnd6RU9RNURFdw?oc=5",
      "published": "2026-12-29"
     }
    ],
