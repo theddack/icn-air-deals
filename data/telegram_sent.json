@@ -1,106 +1,6 @@
 {
  "started": "2026-10-26",
  "events": {
-  "h-other-c47c29906a": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-10-28",
-    "urls": [
-     "c47c29906a"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-29"
-   }
-  },
-  "multi-e142fdb009": {
-   "info": {
-    "airline": "multi",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [
-     "제주"
-    ],
-    "last": "2026-10-29",
-    "urls": [
-     "e142fdb009"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-29"
-   }
-  },
-  "h-lotte-a66f90a566": {
-   "info": {
-    "airline": "h-lotte",
-    "name": "연말호캉스할인받고즐기자",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-10-29",
-    "urls": [
-     "a66f90a566"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-29"
-   }
-  },
-  "h-agoda-190645e2cd": {
-   "info": {
-    "airline": "h-agoda",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-10-29",
-    "urls": [
-     "190645e2cd",
-     "c733cc2f5e"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-29"
-   }
-  },
-  "h-hyatt-1e97bd2d04": {
-   "info": {
-    "airline": "h-hyatt",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-10-29",
-    "urls": [
-     "1e97bd2d04",
-     "9beddfac75"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-29"
-   }
-  },
-  "h-lotte-5738c1904c": {
-   "info": {
-    "airline": "h-lotte",
-    "name": "브랜드페스타",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-10-29",
-    "urls": [
-     "5738c1904c"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-29"
-   }
-  },
   "trinity-71137dd51c": {
    "info": {
     "airline": "trinity",
@@ -7111,65 +7011,6 @@
     "new": "2026-12-28"
    }
   },
-  "airbusan-2e0dd6a143": {
-   "info": {
-    "airline": "airbusan",
-    "name": "",
-    "sale_start": "2026-12-23",
-    "sale_end": "2026-12-29",
-    "dests": [
-     "일본"
-    ],
-    "last": "2026-12-25",
-    "urls": [
-     "07e070d6bd",
-     "26fe33db19",
-     "2e0dd6a143",
-     "37ea3e6f5e",
-     "3ca5b237cf",
-     "4954ea405e",
-     "4c7b67178a",
-     "566faf460d",
-     "59a4fa4106",
-     "644c75c14f",
-     "6d043204dc",
-     "92e5e1e259",
-     "9d05fc2352",
-     "be081e12cf",
-     "c67c9a59b6",
-     "e932d2704a",
-     "eddaa37b2e"
-    ]
-   },
-   "kinds": {
-    "start_today": "2026-12-23",
-    "new": "2026-12-23",
-    "closing_tomorrow": "2026-12-28"
-   }
-  },
-  "airbusan-34d1284fd5": {
-   "info": {
-    "airline": "airbusan",
-    "name": "",
-    "sale_start": "2026-12-23",
-    "sale_end": "2026-12-29",
-    "dests": [
-     "일본"
-    ],
-    "last": "2026-12-25",
-    "urls": [
-     "34d1284fd5",
-     "3f45c1ba1f",
-     "719450db2d",
-     "bf463a41f9",
-     "c380a340ba"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-24",
-    "closing_tomorrow": "2026-12-28"
-   }
-  },
   "h-other-eb2dd96f27": {
    "info": {
     "airline": "h-other",
@@ -7219,13 +7060,135 @@
    "kinds": {
     "new": "2026-12-28"
    }
+  },
+  "airbusan-2e0dd6a143": {
+   "info": {
+    "airline": "airbusan",
+    "name": "",
+    "sale_start": "2026-12-23",
+    "sale_end": "2026-12-29",
+    "dests": [
+     "일본"
+    ],
+    "last": "2026-12-25",
+    "urls": [
+     "07e070d6bd",
+     "26fe33db19",
+     "2e0dd6a143",
+     "37ea3e6f5e",
+     "3ca5b237cf",
+     "4954ea405e",
+     "4c7b67178a",
+     "566faf460d",
+     "59a4fa4106",
+     "644c75c14f",
+     "6d043204dc",
+     "92e5e1e259",
+     "9d05fc2352",
+     "be081e12cf",
+     "c67c9a59b6",
+     "e932d2704a",
+     "eddaa37b2e"
+    ]
+   },
+   "kinds": {
+    "start_today": "2026-12-23",
+    "new": "2026-12-23",
+    "closing_tomorrow": "2026-12-28",
+    "closing_today": "2026-12-29"
+   }
+  },
+  "airbusan-34d1284fd5": {
+   "info": {
+    "airline": "airbusan",
+    "name": "",
+    "sale_start": "2026-12-23",
+    "sale_end": "2026-12-29",
+    "dests": [
+     "일본"
+    ],
+    "last": "2026-12-25",
+    "urls": [
+     "34d1284fd5",
+     "3f45c1ba1f",
+     "719450db2d",
+     "bf463a41f9",
+     "c380a340ba"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-24",
+    "closing_tomorrow": "2026-12-28",
+    "closing_today": "2026-12-29"
+   }
+  },
+  "h-other-b01a5dfc60": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-22",
+    "urls": [
+     "b01a5dfc60"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-29"
+   }
+  },
+  "trinity-73d99e86f7": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-29",
+    "urls": [
+     "73d99e86f7",
+     "c737ba6696"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-29"
+   }
+  },
+  "h-lotte-11bd0cc3db": {
+   "info": {
+    "airline": "h-lotte",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-29",
+    "urls": [
+     "11bd0cc3db"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-29"
+   }
+  },
+  "h-lotte-73aa933770": {
+   "info": {
+    "airline": "h-lotte",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-29",
+    "urls": [
+     "73aa933770"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-29"
+   }
   }
  },
  "slots": {
-  "2026-12-21": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-22": {
    "morning": "sent",
    "evening": "sent"
@@ -7253,10 +7216,13 @@
   "2026-12-28": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-29": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-28T18:16:41+09:00",
- "drops_day": "2026-12-28",
+ "saved_at": "2026-12-29T09:20:43+09:00",
+ "drops_day": "2026-12-29",
  "drops": {
   "SGN": {
    "price": 379000,
@@ -7315,8 +7281,8 @@
    "date": "2026-12-23"
   },
   "BKI": {
-   "price": 312000,
-   "date": "2026-12-28"
+   "price": 295200,
+   "date": "2026-12-29"
   },
   "SIN": {
    "price": 399000,
@@ -7329,6 +7295,10 @@
   "PQC": {
    "price": 239000,
    "date": "2026-12-25"
+  },
+  "BTH": {
+   "price": 444800,
+   "date": "2026-12-29"
   }
  },
  "weekly": "2026-12-27",
