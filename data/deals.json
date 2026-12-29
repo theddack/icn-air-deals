@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T05:19:44+09:00",
+ "generated_at": "2026-12-29T09:14:13+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,21 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2366,
+  "rss_items": 2349,
   "outlet_feeds": 29,
-  "outlet_failed": 1,
-  "outlet_failed_feeds": [
-   "문화체육관광부: URLError"
-  ],
-  "outlet_items": 1738,
+  "outlet_failed": 0,
+  "outlet_failed_feeds": [],
+  "outlet_items": 1910,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 11,
   "mail_new_articles": 0,
   "articles_with_summary": 77,
-  "articles": 879,
-  "new_articles": 0,
-  "deals": 137
+  "articles": 887,
+  "new_articles": 8,
+  "deals": 142
  },
  "deals": [
   {
@@ -4110,6 +4108,58 @@
    "status": "undated"
   },
   {
+   "id": "h-other-b01a5dfc60",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "5 Las Vegas Hotels with Winter Deals Worth Up to 30% Off",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "5 Las Vegas Hotels with Winter Deals Worth Up to 30% Off",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0Z052ZmhJR3diQ011T3BjM1VJeGJSYUFValFaOXFfcnVtaFNPZnQtWnhFak1IQWZTYm5fbnFud0RfX0EySEEtZ1VOSFdsVmoxMUViekkwVDhJeXdVVUNkQkxLUzhEcGNqbUo0OTk2V09Jc0dRcEt6VDR4REs?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 30%",
+   "verification": "news",
+   "first_published": "2026-12-22",
+   "last_published": "2026-12-22",
+   "first_seen": "2026-12-29T09:14:13+09:00",
+   "last_seen": "2026-12-29T09:14:13+09:00",
+   "articles": [
+    {
+     "title": "5 Las Vegas Hotels with Winter Deals Worth Up to 30% Off",
+     "outlet": "TravelAwaits",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0Z052ZmhJR3diQ011T3BjM1VJeGJSYUFValFaOXFfcnVtaFNPZnQtWnhFak1IQWZTYm5fbnFud0RfX0EySEEtZ1VOSFdsVmoxMUViekkwVDhJeXdVVUNkQkxLUzhEcGNqbUo0OTk2V09Jc0dRcEt6VDR4REs?oc=5",
+     "published": "2026-12-22"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "multi-23eda9ce6e",
    "airline_id": "multi",
    "airline": "여러 항공사",
@@ -4397,6 +4447,58 @@
      "outlet": "Asian Journal News",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTjJjUDlNb1lnMVROTHJET0lnVmZDdExzN3JLOEJHbDY4bU1vVjI3eGZ5eks0TVZreTBFOFhRYmhxUnM3aWZpSjkzWUJWS1BtV3czdzNsQ0JMcVNhTjNkczFibm1iU2VibEtJRDR0UnJXWGdlQnI0eHEzMzZZQTY1Mmw0QnlOTERYWjc0d2stMHpEZ24yc0NvVVMzcF9vZTdNaDdCMGtFbTJ1Q0xyeUNwekRrY1FMdmRIckRnUDBHdm1samlvelhHdXlqMzc1OFU?oc=5",
      "published": "2026-12-23"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-hilton-76f38819c8",
+   "airline_id": "h-hilton",
+   "airline": "힐튼",
+   "airlines_mentioned": [
+    "힐튼"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "[Expired] New Hilton Promotions: Save up to 30% on Stays With 6 Sales",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "[Expired] New Hilton Promotions: Save up to 30% on Stays With 6 Sales",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50V3pPX3hyNk1vT0xYTHNLSUlCVnlmQWNhRlR2VWFpQ0otY0Fqdi1GQ21OalFBZ0o5WWVESnE0bGtlbk52V2xnMXZES0FpWWlIQWxtNHVJUTJjX3pXMF9v?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 30%",
+   "verification": "news",
+   "first_published": "2026-12-24",
+   "last_published": "2026-12-24",
+   "first_seen": "2026-12-29T09:14:13+09:00",
+   "last_seen": "2026-12-29T09:14:13+09:00",
+   "articles": [
+    {
+     "title": "[Expired] New Hilton Promotions: Save up to 30% on Stays With 6 Sales",
+     "outlet": "Upgraded Points",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50V3pPX3hyNk1vT0xYTHNLSUlCVnlmQWNhRlR2VWFpQ0otY0Fqdi1GQ21OalFBZ0o5WWVESnE0bGtlbk52V2xnMXZES0FpWWlIQWxtNHVJUTJjX3pXMF9v?oc=5",
+     "published": "2026-12-24"
     }
    ],
    "status": "undated"
@@ -4853,55 +4955,6 @@
    "status": "undated"
   },
   {
-   "id": "koreanair-8834105443",
-   "airline_id": "koreanair",
-   "airline": "대한항공",
-   "airlines_mentioned": [
-    "대한항공"
-   ],
-   "kind": "domestic",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.koreanair.com/",
-   "iata": [
-    "KE"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "연말 할인 막차부터 새해 여행 준비까지! #bhc #현대백화점 #대한항공 🛍️✈️ [이 주의 할인 행사]",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {},
-   "from_icn": "unknown",
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-12-27",
-   "last_published": "2026-12-27",
-   "first_seen": "2026-12-27T13:17:33+09:00",
-   "last_seen": "2026-12-27T13:17:33+09:00",
-   "articles": [
-    {
-     "title": "연말 할인 막차부터 새해 여행 준비까지! #bhc #현대백화점 #대한항공 🛍️✈️ [이 주의 할인 행사]",
-     "outlet": "뉴닉",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlSXpzTDIxZkp4aFpnV3hKeXZnQjV3cjZfYUJpVXRZZnJnQnoyVnp2YUxTVGVjdWpVd0U3SkRiejI1Y19EN3JTSy1PSzNjS0VWdGFoUGRn?oc=5",
-     "published": "2026-12-27"
-    }
-   ],
-   "status": "undated"
-  },
-  {
    "id": "h-lotte-71e69c79fe",
    "airline_id": "h-lotte",
    "airline": "롯데호텔",
@@ -5154,6 +5207,220 @@
      "outlet": "브레이크뉴스",
      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9BeHZFUy03UDJJbGVJdjNVS1JRa3lPVVp2dk1teVJ0THRZVGJaYTQ0WS1jdXZ2SEVJcWE0UjlIenJIZw?oc=5",
      "published": "2026-12-28"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "trinity-73d99e86f7",
+   "airline_id": "trinity",
+   "airline": "트리니티항공",
+   "airlines_mentioned": [
+    "트리니티항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.twayair.com/",
+   "iata": [
+    "TW"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "트리니티항공, 소방청과 업무협약…전 노선 상시 항공권 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-29",
+   "last_published": "2026-12-29",
+   "first_seen": "2026-12-29T09:14:13+09:00",
+   "last_seen": "2026-12-29T09:14:13+09:00",
+   "articles": [
+    {
+     "title": "트리니티항공, 소방청과 업무협약…전 노선 상시 항공권 할인",
+     "outlet": "컨슈머타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uTTd4NFhLcmczWFQyQkNZRFpoSmlpMVBUbkFfaEJwemRzZnRiTEJLNElJTTdvNF8tSVU0YUQxRTQzRFZrR0NaNTZGdm55UEl1MFZoMzdZdVF3WVM1TjJKcVllb291bWJEZ1E?oc=5",
+     "published": "2026-12-29"
+    },
+    {
+     "title": "트리니티항공, 소방관·가족 전 노선 항공권 할인…소방청과 맞손",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IMlZQMVcxMzJCSHFYLUJxUGxtdE1IQVdiZVcteWpPMnZ5N1p2UGJ5SFVSd1hTNjZNOHBHOGNiM0xqT0FaN0Rqb2RiaGFmV081c2trYXVWV0ZZcDBWYW9sRTlzVU8?oc=5",
+     "published": "2026-12-29"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "koreanair-8834105443",
+   "airline_id": "koreanair",
+   "airline": "대한항공",
+   "airlines_mentioned": [
+    "대한항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.koreanair.com/",
+   "iata": [
+    "KE"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "대한항공 미주 노선 예약할인 티켓 신설…Q등급 평균 29.3% 저렴",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-27",
+   "last_published": "2026-12-29",
+   "first_seen": "2026-12-27T13:17:33+09:00",
+   "last_seen": "2026-12-29T09:14:13+09:00",
+   "articles": [
+    {
+     "title": "대한항공 미주 노선 예약할인 티켓 신설…Q등급 평균 29.3% 저렴",
+     "outlet": "애틀랜타 중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1ZFdMN2tnSEhSR3FWbGtNNW1ybHFKRk5waEpMMDgtUUctOElpNUd3bnFoZXg5Y25SUzFHbnZPMmlNZnYwM1h3WkN1YUFUa2s?oc=5",
+     "published": "2026-12-29"
+    },
+    {
+     "title": "연말 할인 막차부터 새해 여행 준비까지! #bhc #현대백화점 #대한항공 🛍️✈️ [이 주의 할인 행사]",
+     "outlet": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlSXpzTDIxZkp4aFpnV3hKeXZnQjV3cjZfYUJpVXRZZnJnQnoyVnp2YUxTVGVjdWpVd0U3SkRiejI1Y19EN3JTSy1PSzNjS0VWdGFoUGRn?oc=5",
+     "published": "2026-12-27"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-lotte-11bd0cc3db",
+   "airline_id": "h-lotte",
+   "airline": "롯데호텔",
+   "airlines_mentioned": [
+    "롯데호텔"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "롯데호텔, 설 선물세트 사전예약 돌입…최대 15% 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "롯데호텔, 설 선물세트 사전예약 돌입…최대 15% 할인",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91ZlBrZXVpVHVJZW50T1htb1NnQ0xHSmM0U0ZCMnI5U1NSZkh4QzlfZjhvdlZRMXpna25LNXBmNGVrQ3VDWjNpYXhCS1lYOUlyQWFJNGVxVk5YcWhN?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 15%",
+   "verification": "news",
+   "first_published": "2026-12-29",
+   "last_published": "2026-12-29",
+   "first_seen": "2026-12-29T09:14:13+09:00",
+   "last_seen": "2026-12-29T09:14:13+09:00",
+   "articles": [
+    {
+     "title": "롯데호텔, 설 선물세트 사전예약 돌입…최대 15% 할인",
+     "outlet": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91ZlBrZXVpVHVJZW50T1htb1NnQ0xHSmM0U0ZCMnI5U1NSZkh4QzlfZjhvdlZRMXpna25LNXBmNGVrQ3VDWjNpYXhCS1lYOUlyQWFJNGVxVk5YcWhN?oc=5",
+     "published": "2026-12-29"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-lotte-73aa933770",
+   "airline_id": "h-lotte",
+   "airline": "롯데호텔",
+   "airlines_mentioned": [
+    "롯데호텔"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "롯데호텔앤리조트, '설 선물세트' 사전예약...15% 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "롯데호텔앤리조트, '설 선물세트' 사전예약...15% 할인",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15alFLRkZfQTJ4MmNrdUppZEtCZWFqOTN1RTNzdFRLRzkybnJlaXBYSTF0MkxGTm9SY0pFc1Zva1VhR3NUaW1hWFhpZGg4a0haTnI4YVd3S0J5MEM1TGprRzFJRDIzQQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "15% 할인",
+   "verification": "news",
+   "first_published": "2026-12-29",
+   "last_published": "2026-12-29",
+   "first_seen": "2026-12-29T09:14:13+09:00",
+   "last_seen": "2026-12-29T09:14:13+09:00",
+   "articles": [
+    {
+     "title": "롯데호텔앤리조트, '설 선물세트' 사전예약...15% 할인",
+     "outlet": "싱글리스트",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15alFLRkZfQTJ4MmNrdUppZEtCZWFqOTN1RTNzdFRLRzkybnJlaXBYSTF0MkxGTm9SY0pFc1Zva1VhR3NUaW1hWFhpZGg4a0haTnI4YVd3S0J5MEM1TGprRzFJRDIzQQ?oc=5",
+     "published": "2026-12-29"
     }
    ],
    "status": "undated"
