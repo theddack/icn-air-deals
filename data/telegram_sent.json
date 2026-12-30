@@ -4729,24 +4729,6 @@
     "new": "2026-12-03"
    }
   },
-  "trinity-c041c998af": {
-   "info": {
-    "airline": "trinity",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-31",
-    "dests": [],
-    "last": "2026-12-03",
-    "urls": [
-     "9ecb77c73c",
-     "c041c998af",
-     "c9c243539c"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-03"
-   }
-  },
   "h-yeogi-6dd057a032": {
    "info": {
     "airline": "h-yeogi",
@@ -6031,22 +6013,6 @@
     "new": "2026-11-29"
    }
   },
-  "h-agoda-a073b4d0e7": {
-   "info": {
-    "airline": "h-agoda",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-31",
-    "dests": [],
-    "last": "2026-12-18",
-    "urls": [
-     "a073b4d0e7"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-19"
-   }
-  },
   "h-modetour-e7134c775f": {
    "info": {
     "airline": "h-modetour",
@@ -6766,22 +6732,6 @@
     "closing_today": "2026-12-27"
    }
   },
-  "h-myrealtrip-d8a638a5fc": {
-   "info": {
-    "airline": "h-myrealtrip",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-12-31",
-    "dests": [],
-    "last": "2026-12-27",
-    "urls": [
-     "d8a638a5fc"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-27"
-   }
-  },
   "koreanair-8834105443": {
    "info": {
     "airline": "koreanair",
@@ -7136,6 +7086,78 @@
     "new": "2026-11-29",
     "upcoming_d3": "2026-12-30"
    }
+  },
+  "trinity-c041c998af": {
+   "info": {
+    "airline": "trinity",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-31",
+    "dests": [],
+    "last": "2026-12-04",
+    "urls": [
+     "05d12fb647",
+     "2743937b44",
+     "9aab156430",
+     "9ecb77c73c",
+     "c041c998af",
+     "c9c243539c"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-03",
+    "closing_tomorrow": "2026-12-30"
+   }
+  },
+  "h-agoda-a073b4d0e7": {
+   "info": {
+    "airline": "h-agoda",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-31",
+    "dests": [],
+    "last": "2026-12-18",
+    "urls": [
+     "a073b4d0e7"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-19",
+    "closing_tomorrow": "2026-12-30"
+   }
+  },
+  "h-myrealtrip-d8a638a5fc": {
+   "info": {
+    "airline": "h-myrealtrip",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2026-12-31",
+    "dests": [],
+    "last": "2026-12-27",
+    "urls": [
+     "d8a638a5fc"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-27",
+    "closing_tomorrow": "2026-12-30"
+   }
+  },
+  "h-tripbtoz-4589de6a02": {
+   "info": {
+    "airline": "h-tripbtoz",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-30",
+    "urls": [
+     "4589de6a02"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-30"
+   }
   }
  },
  "slots": {
@@ -7168,10 +7190,11 @@
    "evening": "sent"
   },
   "2026-12-30": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-30T09:25:19+09:00",
+ "saved_at": "2026-12-30T18:21:29+09:00",
  "drops_day": "2026-12-30",
  "drops": {
   "SGN": {
