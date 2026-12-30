@@ -1,96 +1,6 @@
 {
  "started": "2026-10-26",
  "events": {
-  "trinity-71137dd51c": {
-   "info": {
-    "airline": "trinity",
-    "name": "",
-    "sale_start": "2026-10-30",
-    "sale_end": null,
-    "dests": [
-     "제주"
-    ],
-    "last": "2026-10-30",
-    "urls": [
-     "1cd8305e4f",
-     "6ebc463673",
-     "71137dd51c",
-     "715eb165b3",
-     "95cb3f43e8",
-     "994746e5f0",
-     "c590d692e8"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-30"
-   }
-  },
-  "h-other-0db3c57e6e": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-10-30",
-    "urls": [
-     "0db3c57e6e"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-30"
-   }
-  },
-  "h-other-11349b1fd3": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-10-30",
-    "urls": [
-     "11349b1fd3"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-30"
-   }
-  },
-  "airpremia-b1d6c87d91": {
-   "info": {
-    "airline": "airpremia",
-    "name": "블랙프라이데이",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-10-30",
-    "urls": [
-     "64c07b4ecc",
-     "88f04af486",
-     "b1d6c87d91"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-30"
-   }
-  },
-  "h-accor-09eedd0a2c": {
-   "info": {
-    "airline": "h-accor",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-10-30",
-    "urls": [
-     "09eedd0a2c"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-30"
-   }
-  },
   "trinity-08820b7077": {
    "info": {
     "airline": "trinity",
@@ -3947,22 +3857,6 @@
     "closing_today": "2026-11-29"
    }
   },
-  "h-other-9b89484379": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": "2027-01-02",
-    "sale_end": "2027-02-11",
-    "dests": [],
-    "last": "2026-11-19",
-    "urls": [
-     "9b89484379"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-29"
-   }
-  },
   "h-other-2cf0f74320": {
    "info": {
     "airline": "h-other",
@@ -7225,13 +7119,26 @@
    "kinds": {
     "new": "2026-12-29"
    }
+  },
+  "h-other-9b89484379": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": "2027-01-02",
+    "sale_end": "2027-02-11",
+    "dests": [],
+    "last": "2026-11-19",
+    "urls": [
+     "9b89484379"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-29",
+    "upcoming_d3": "2026-12-30"
+   }
   }
  },
  "slots": {
-  "2026-12-22": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-23": {
    "morning": "sent",
    "evening": "sent"
@@ -7259,14 +7166,17 @@
   "2026-12-29": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-30": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-29T22:25:55+09:00",
- "drops_day": "2026-12-29",
+ "saved_at": "2026-12-30T09:25:19+09:00",
+ "drops_day": "2026-12-30",
  "drops": {
   "SGN": {
-   "price": 379000,
-   "date": "2026-12-03"
+   "price": 323800,
+   "date": "2026-12-30"
   },
   "VTE": {
    "price": 348480,
@@ -7321,8 +7231,8 @@
    "date": "2026-12-23"
   },
   "BKI": {
-   "price": 295200,
-   "date": "2026-12-29"
+   "price": 282000,
+   "date": "2026-12-30"
   },
   "SIN": {
    "price": 399000,
@@ -7339,6 +7249,10 @@
   "BTH": {
    "price": 444800,
    "date": "2026-12-29"
+  },
+  "RMQ": {
+   "price": 360100,
+   "date": "2026-12-30"
   }
  },
  "weekly": "2026-12-27",
