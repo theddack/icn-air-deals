@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:26:55+09:00",
+ "generated_at": "2026-12-30T16:17:59+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,21 +10,21 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2415,
+  "rss_items": 2425,
   "outlet_feeds": 29,
   "outlet_failed": 1,
   "outlet_failed_feeds": [
-   "매일경제 기업: URLError"
+   "문화체육관광부: URLError"
   ],
-  "outlet_items": 2128,
+  "outlet_items": 2175,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 11,
   "mail_new_articles": 0,
   "articles_with_summary": 77,
-  "articles": 914,
-  "new_articles": 0,
-  "deals": 144
+  "articles": 916,
+  "new_articles": 2,
+  "deals": 145
  },
  "deals": [
   {
@@ -4991,7 +4991,7 @@
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "소방관 가족까지 전 노선 상시 할인…트리니티항공, 소방청과 맞손",
+   "headline": "[비즈뉴스룸] 트리니티항공, 소방청과 업무협약...항공권 할인 등 소방공무원 복지 지원 강화",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -5007,8 +5007,14 @@
    "first_published": "2026-12-29",
    "last_published": "2026-12-30",
    "first_seen": "2026-12-29T09:14:13+09:00",
-   "last_seen": "2026-12-30T09:14:07+09:00",
+   "last_seen": "2026-12-30T16:17:59+09:00",
    "articles": [
+    {
+     "title": "[비즈뉴스룸] 트리니티항공, 소방청과 업무협약...항공권 할인 등 소방공무원 복지 지원 강화",
+     "outlet": "글로벌경제신문",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XZ2lGM0liYTJDN05vSldKSVMya3JYa1gtM0gzT2lCUDFnRjZXdTZwbExnZ3hXbm9ZYnh0MVBvblZlOWF0ZXNSbHJnTHRSdTNYMU94N2NGUldkYWlvQ0JpTHV4WUl0UFlyU01ma9IBcEFVX3lxTE1ZWnZYUnlobDdXeTk5X1NQT3J3UUhwbXNzNjc4X0JIajRJSXA2TzNZWjRaUnktaXBqNnE1alFZYUJIOHhCZkU4MUEtMml4c0FUZGdhdGFQSHh5elgyTWNNR3JMZ1ZSczdnUDBDU3NzMTU?oc=5",
+     "published": "2026-12-30"
+    },
     {
      "title": "소방관 가족까지 전 노선 상시 할인…트리니티항공, 소방청과 맞손",
      "outlet": "뉴스투데이",
@@ -5242,6 +5248,53 @@
      "outlet": "싱글리스트",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15alFLRkZfQTJ4MmNrdUppZEtCZWFqOTN1RTNzdFRLRzkybnJlaXBYSTF0MkxGTm9SY0pFc1Zva1VhR3NUaW1hWFhpZGg4a0haTnI4YVd3S0J5MEM1TGprRzFJRDIzQQ?oc=5",
      "published": "2026-12-29"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-tripbtoz-4589de6a02",
+   "airline_id": "h-tripbtoz",
+   "airline": "트립비토즈",
+   "airlines_mentioned": [
+    "트립비토즈"
+   ],
+   "kind": "platform",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": "https://www.tripbtoz.com/",
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "트립비토즈, 셀럽 공동구매 거래액 57%↑…가족 여행객 수요 정조준",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": null,
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-30",
+   "last_published": "2026-12-30",
+   "first_seen": "2026-12-30T16:17:59+09:00",
+   "last_seen": "2026-12-30T16:17:59+09:00",
+   "articles": [
+    {
+     "title": "트립비토즈, 셀럽 공동구매 거래액 57%↑…가족 여행객 수요 정조준",
+     "outlet": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xU3lGMHVaMHloQTdfVXhVVnM2TkxrQzRHeUZETjZQdzdOVElITlNOeWMxeGdFMk1oUDlRNzJUdG1KWVVteUpiR0dyZ192UQ?oc=5",
+     "published": "2026-12-30"
     }
    ],
    "status": "undated"
