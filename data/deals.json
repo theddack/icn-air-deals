@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:32:37+09:00",
+ "generated_at": "2026-12-30T09:14:07+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,21 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2412,
+  "rss_items": 2427,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 1881,
+  "outlet_failed": 1,
+  "outlet_failed_feeds": [
+   "문화체육관광부: URLError"
+  ],
+  "outlet_items": 2005,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 11,
   "mail_new_articles": 0,
   "articles_with_summary": 77,
-  "articles": 909,
-  "new_articles": 2,
-  "deals": 142
+  "articles": 912,
+  "new_articles": 3,
+  "deals": 143
  },
  "deals": [
   {
@@ -3939,6 +3941,60 @@
    "status": "undated"
   },
   {
+   "id": "h-other-44d599feb8",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Never-before-seen 71% off Maldives stay",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "몰디브"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Never-before-seen 71% off Maldives stay",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSDU1ZHZvLWhRYTdyZ1RraG82cnBfV1FjalVNNlRkWjFyUlA5WV9FY0cyaG9GajFUTC1UQVlwN0JyOFV4aWxTLVZFc2c0eVFyamc2c1hhZnZ6andkeTA1QU9mV2VlV1VmYi1RdUREUVJTVFFzd1JjVlFGMllVYkhiZlRBRV9sMjRFV0dSaDZoZFRXSWN0Q0RXUDM3NGpjdzBZTnBQY2doNjA1eFg3RTRKM0VmR0JZdzB1RkxwX0JBVjE3RHllR0VqYUNfbExQMDhwSlRHZzJWT3l0cDdoZ3E4?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "71% 할인",
+   "verification": "news",
+   "first_published": "2026-12-23",
+   "last_published": "2026-12-23",
+   "first_seen": "2026-12-30T09:14:07+09:00",
+   "last_seen": "2026-12-30T09:14:07+09:00",
+   "articles": [
+    {
+     "title": "Never-before-seen 71% off Maldives stay",
+     "outlet": "News.com.au",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSDU1ZHZvLWhRYTdyZ1RraG82cnBfV1FjalVNNlRkWjFyUlA5WV9FY0cyaG9GajFUTC1UQVlwN0JyOFV4aWxTLVZFc2c0eVFyamc2c1hhZnZ6andkeTA1QU9mV2VlV1VmYi1RdUREUVJTVFFzd1JjVlFGMllVYkhiZlRBRV9sMjRFV0dSaDZoZFRXSWN0Q0RXUDM3NGpjdzBZTnBQY2doNjA1eFg3RTRKM0VmR0JZdzB1RkxwX0JBVjE3RHllR0VqYUNfbExQMDhwSlRHZzJWT3l0cDdoZ3E4?oc=5",
+     "published": "2026-12-23"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "h-hilton-76f38819c8",
    "airline_id": "h-hilton",
    "airline": "힐튼",
@@ -4699,6 +4755,162 @@
    "status": "undated"
   },
   {
+   "id": "koreanair-8834105443",
+   "airline_id": "koreanair",
+   "airline": "대한항공",
+   "airlines_mentioned": [
+    "대한항공"
+   ],
+   "kind": "domestic",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://www.koreanair.com/",
+   "iata": [
+    "KE"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "대한항공 미주 노선 예약할인 티켓 신설…Q등급 평균 29.3% 저렴",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-27",
+   "last_published": "2026-12-29",
+   "first_seen": "2026-12-27T13:17:33+09:00",
+   "last_seen": "2026-12-29T09:14:13+09:00",
+   "articles": [
+    {
+     "title": "대한항공 미주 노선 예약할인 티켓 신설…Q등급 평균 29.3% 저렴",
+     "outlet": "애틀랜타 중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1ZFdMN2tnSEhSR3FWbGtNNW1ybHFKRk5waEpMMDgtUUctOElpNUd3bnFoZXg5Y25SUzFHbnZPMmlNZnYwM1h3WkN1YUFUa2s?oc=5",
+     "published": "2026-12-29"
+    },
+    {
+     "title": "연말 할인 막차부터 새해 여행 준비까지! #bhc #현대백화점 #대한항공 🛍️✈️ [이 주의 할인 행사]",
+     "outlet": "뉴닉",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlSXpzTDIxZkp4aFpnV3hKeXZnQjV3cjZfYUJpVXRZZnJnQnoyVnp2YUxTVGVjdWpVd0U3SkRiejI1Y19EN3JTSy1PSzNjS0VWdGFoUGRn?oc=5",
+     "published": "2026-12-27"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-lotte-11bd0cc3db",
+   "airline_id": "h-lotte",
+   "airline": "롯데호텔",
+   "airlines_mentioned": [
+    "롯데호텔"
+   ],
+   "kind": "hotel",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "hotel",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "롯데호텔, 설 선물세트 사전예약 돌입…최대 15% 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "롯데호텔, 설 선물세트 사전예약 돌입…최대 15% 할인",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91ZlBrZXVpVHVJZW50T1htb1NnQ0xHSmM0U0ZCMnI5U1NSZkh4QzlfZjhvdlZRMXpna25LNXBmNGVrQ3VDWjNpYXhCS1lYOUlyQWFJNGVxVk5YcWhN?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 15%",
+   "verification": "news",
+   "first_published": "2026-12-29",
+   "last_published": "2026-12-29",
+   "first_seen": "2026-12-29T09:14:13+09:00",
+   "last_seen": "2026-12-29T09:14:13+09:00",
+   "articles": [
+    {
+     "title": "롯데호텔, 설 선물세트 사전예약 돌입…최대 15% 할인",
+     "outlet": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91ZlBrZXVpVHVJZW50T1htb1NnQ0xHSmM0U0ZCMnI5U1NSZkh4QzlfZjhvdlZRMXpna25LNXBmNGVrQ3VDWjNpYXhCS1lYOUlyQWFJNGVxVk5YcWhN?oc=5",
+     "published": "2026-12-29"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "chinaeastern-dca8ddfaec",
+   "airline_id": "chinaeastern",
+   "airline": "중국동방항공",
+   "airlines_mentioned": [
+    "중국동방항공"
+   ],
+   "kind": "foreign",
+   "category": "flight",
+   "section": "flight",
+   "route": null,
+   "route_text": null,
+   "scope": null,
+   "lang": "ko",
+   "trial": false,
+   "baseline": "flight",
+   "official_url": "https://kr.ceair.com/",
+   "iata": [
+    "MU"
+   ],
+   "agencies": [],
+   "event_name": null,
+   "headline": "대구·경북 기업, 중국동방항공 전용 카운터 이용하고 항공권 할인받는다",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {},
+   "from_icn": "unknown",
+   "discount": null,
+   "verification": "news",
+   "first_published": "2026-12-29",
+   "last_published": "2026-12-29",
+   "first_seen": "2026-12-29T18:11:49+09:00",
+   "last_seen": "2026-12-29T18:11:49+09:00",
+   "articles": [
+    {
+     "title": "대구·경북 기업, 중국동방항공 전용 카운터 이용하고 항공권 할인받는다",
+     "outlet": "스포츠동아",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zVDA2c1ZWbEp1ZWhZbWVuVXVfTFU2MDhhR0NiU3ZtbG43VTFJWDRfckdFc2w3YnVQdFA0SHBnNHRlQ3lQeG5jTkdEWVJ1cDZscTZIR1NqSmYwTGN5a2pTckZkbThnQVFtVnd6RU9RNURFdw?oc=5",
+     "published": "2026-12-29"
+    }
+   ],
+   "status": "undated"
+  },
+  {
    "id": "trinity-e8dd0eb91b",
    "airline_id": "trinity",
    "airline": "트리니티항공",
@@ -4720,7 +4932,7 @@
    ],
    "agencies": [],
    "event_name": null,
-   "headline": "트리니티항공, 소방공무원·가족에 국내외 전 노선 상시 할인",
+   "headline": "소방관 가족까지 전 노선 상시 할인…트리니티항공, 소방청과 맞손",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -4734,10 +4946,16 @@
    "discount": null,
    "verification": "news",
    "first_published": "2026-12-29",
-   "last_published": "2026-12-29",
+   "last_published": "2026-12-30",
    "first_seen": "2026-12-29T09:14:13+09:00",
-   "last_seen": "2026-12-30T02:32:37+09:00",
+   "last_seen": "2026-12-30T09:14:07+09:00",
    "articles": [
+    {
+     "title": "소방관 가족까지 전 노선 상시 할인…트리니티항공, 소방청과 맞손",
+     "outlet": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UeG9vcWxUMDJ6VmFHZHJSaUpaZENqRTBmNW43Sl95NEFaaTVYRW1RLTk0LXA0QkhDZ2pDREFvWkNWbDBJUVJGSzZWd19TU0tRZFoyaW5DeHFmdEpZeXc?oc=5",
+     "published": "2026-12-30"
+    },
     {
      "title": "트리니티항공, 소방공무원·가족에 국내외 전 노선 상시 할인",
      "outlet": "이투데이",
@@ -4904,113 +5122,6 @@
    "status": "undated"
   },
   {
-   "id": "koreanair-8834105443",
-   "airline_id": "koreanair",
-   "airline": "대한항공",
-   "airlines_mentioned": [
-    "대한항공"
-   ],
-   "kind": "domestic",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://www.koreanair.com/",
-   "iata": [
-    "KE"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "대한항공 미주 노선 예약할인 티켓 신설…Q등급 평균 29.3% 저렴",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {},
-   "from_icn": "unknown",
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-12-27",
-   "last_published": "2026-12-29",
-   "first_seen": "2026-12-27T13:17:33+09:00",
-   "last_seen": "2026-12-29T09:14:13+09:00",
-   "articles": [
-    {
-     "title": "대한항공 미주 노선 예약할인 티켓 신설…Q등급 평균 29.3% 저렴",
-     "outlet": "애틀랜타 중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1ZFdMN2tnSEhSR3FWbGtNNW1ybHFKRk5waEpMMDgtUUctOElpNUd3bnFoZXg5Y25SUzFHbnZPMmlNZnYwM1h3WkN1YUFUa2s?oc=5",
-     "published": "2026-12-29"
-    },
-    {
-     "title": "연말 할인 막차부터 새해 여행 준비까지! #bhc #현대백화점 #대한항공 🛍️✈️ [이 주의 할인 행사]",
-     "outlet": "뉴닉",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlSXpzTDIxZkp4aFpnV3hKeXZnQjV3cjZfYUJpVXRZZnJnQnoyVnp2YUxTVGVjdWpVd0U3SkRiejI1Y19EN3JTSy1PSzNjS0VWdGFoUGRn?oc=5",
-     "published": "2026-12-27"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "h-lotte-11bd0cc3db",
-   "airline_id": "h-lotte",
-   "airline": "롯데호텔",
-   "airlines_mentioned": [
-    "롯데호텔"
-   ],
-   "kind": "hotel",
-   "category": "hotel",
-   "section": "hotel",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "hotel",
-   "official_url": null,
-   "iata": [],
-   "agencies": [],
-   "event_name": null,
-   "headline": "롯데호텔, 설 선물세트 사전예약 돌입…최대 15% 할인",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {
-    "discount": {
-     "title": "롯데호텔, 설 선물세트 사전예약 돌입…최대 15% 할인",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91ZlBrZXVpVHVJZW50T1htb1NnQ0xHSmM0U0ZCMnI5U1NSZkh4QzlfZjhvdlZRMXpna25LNXBmNGVrQ3VDWjNpYXhCS1lYOUlyQWFJNGVxVk5YcWhN?oc=5"
-    }
-   },
-   "from_icn": null,
-   "discount": "최대 15%",
-   "verification": "news",
-   "first_published": "2026-12-29",
-   "last_published": "2026-12-29",
-   "first_seen": "2026-12-29T09:14:13+09:00",
-   "last_seen": "2026-12-29T09:14:13+09:00",
-   "articles": [
-    {
-     "title": "롯데호텔, 설 선물세트 사전예약 돌입…최대 15% 할인",
-     "outlet": "뉴스핌",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91ZlBrZXVpVHVJZW50T1htb1NnQ0xHSmM0U0ZCMnI5U1NSZkh4QzlfZjhvdlZRMXpna25LNXBmNGVrQ3VDWjNpYXhCS1lYOUlyQWFJNGVxVk5YcWhN?oc=5",
-     "published": "2026-12-29"
-    }
-   ],
-   "status": "undated"
-  },
-  {
    "id": "h-lotte-73aa933770",
    "airline_id": "h-lotte",
    "airline": "롯데호텔",
@@ -5030,7 +5141,7 @@
    "iata": [],
    "agencies": [],
    "event_name": null,
-   "headline": "[뉴스워커_롯데호텔앤리조트] 2027 설 선물세트 155종 판매…회원·구매액별 할인",
+   "headline": "롯데호텔앤리조트, 설 선물 155종 선봬...사전 구매 조건 따라 ‘15% 할인’",
    "sale_start": null,
    "sale_end": null,
    "travel_start": null,
@@ -5043,18 +5154,24 @@
    "conflicts": [],
    "evidence": {
     "discount": {
-     "title": "롯데호텔앤리조트, '설 선물세트' 사전예약...15% 할인",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15alFLRkZfQTJ4MmNrdUppZEtCZWFqOTN1RTNzdFRLRzkybnJlaXBYSTF0MkxGTm9SY0pFc1Zva1VhR3NUaW1hWFhpZGg4a0haTnI4YVd3S0J5MEM1TGprRzFJRDIzQQ?oc=5"
+     "title": "롯데호텔앤리조트, 설 선물 155종 선봬...사전 구매 조건 따라 ‘15% 할인’",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjVUxxbl9mcS1LZFNkdXpWUnVuM2Z6OHZMRC16QmtVUkMtX1JUQVBXb1ZPYTA0TWo3VmpETVhjaHMwZ0w3MUJGOFFWS0ItYlkxVzBXODJFR21ycFZOT1h0Y0lzNWlIZnFoR1VZ?oc=5"
     }
    },
    "from_icn": null,
    "discount": "15% 할인",
    "verification": "news",
    "first_published": "2026-12-29",
-   "last_published": "2026-12-29",
+   "last_published": "2026-12-30",
    "first_seen": "2026-12-29T09:14:13+09:00",
-   "last_seen": "2026-12-29T16:40:23+09:00",
+   "last_seen": "2026-12-30T09:14:07+09:00",
    "articles": [
+    {
+     "title": "롯데호텔앤리조트, 설 선물 155종 선봬...사전 구매 조건 따라 ‘15% 할인’",
+     "outlet": "비즈월드",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjVUxxbl9mcS1LZFNkdXpWUnVuM2Z6OHZMRC16QmtVUkMtX1JUQVBXb1ZPYTA0TWo3VmpETVhjaHMwZ0w3MUJGOFFWS0ItYlkxVzBXODJFR21ycFZOT1h0Y0lzNWlIZnFoR1VZ?oc=5",
+     "published": "2026-12-30"
+    },
     {
      "title": "[뉴스워커_롯데호텔앤리조트] 2027 설 선물세트 155종 판매…회원·구매액별 할인",
      "outlet": "뉴스워커",
@@ -5065,55 +5182,6 @@
      "title": "롯데호텔앤리조트, '설 선물세트' 사전예약...15% 할인",
      "outlet": "싱글리스트",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15alFLRkZfQTJ4MmNrdUppZEtCZWFqOTN1RTNzdFRLRzkybnJlaXBYSTF0MkxGTm9SY0pFc1Zva1VhR3NUaW1hWFhpZGg4a0haTnI4YVd3S0J5MEM1TGprRzFJRDIzQQ?oc=5",
-     "published": "2026-12-29"
-    }
-   ],
-   "status": "undated"
-  },
-  {
-   "id": "chinaeastern-dca8ddfaec",
-   "airline_id": "chinaeastern",
-   "airline": "중국동방항공",
-   "airlines_mentioned": [
-    "중국동방항공"
-   ],
-   "kind": "foreign",
-   "category": "flight",
-   "section": "flight",
-   "route": null,
-   "route_text": null,
-   "scope": null,
-   "lang": "ko",
-   "trial": false,
-   "baseline": "flight",
-   "official_url": "https://kr.ceair.com/",
-   "iata": [
-    "MU"
-   ],
-   "agencies": [],
-   "event_name": null,
-   "headline": "대구·경북 기업, 중국동방항공 전용 카운터 이용하고 항공권 할인받는다",
-   "sale_start": null,
-   "sale_end": null,
-   "travel_start": null,
-   "travel_end": null,
-   "routes": [],
-   "regions": [],
-   "conditions": [],
-   "conflicts": [],
-   "evidence": {},
-   "from_icn": "unknown",
-   "discount": null,
-   "verification": "news",
-   "first_published": "2026-12-29",
-   "last_published": "2026-12-29",
-   "first_seen": "2026-12-29T18:11:49+09:00",
-   "last_seen": "2026-12-29T18:11:49+09:00",
-   "articles": [
-    {
-     "title": "대구·경북 기업, 중국동방항공 전용 카운터 이용하고 항공권 할인받는다",
-     "outlet": "스포츠동아",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zVDA2c1ZWbEp1ZWhZbWVuVXVfTFU2MDhhR0NiU3ZtbG43VTFJWDRfckdFc2w3YnVQdFA0SHBnNHRlQ3lQeG5jTkdEWVJ1cDZscTZIR1NqSmYwTGN5a2pTckZkbThnQVFtVnd6RU9RNURFdw?oc=5",
      "published": "2026-12-29"
     }
    ],
