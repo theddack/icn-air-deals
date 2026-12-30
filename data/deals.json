@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T16:17:59+09:00",
+ "generated_at": "2026-12-30T18:11:44+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,20 +10,18 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2425,
+  "rss_items": 2366,
   "outlet_feeds": 29,
-  "outlet_failed": 1,
-  "outlet_failed_feeds": [
-   "문화체육관광부: URLError"
-  ],
-  "outlet_items": 2175,
+  "outlet_failed": 0,
+  "outlet_failed_feeds": [],
+  "outlet_items": 2343,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 11,
   "mail_new_articles": 0,
   "articles_with_summary": 77,
-  "articles": 916,
-  "new_articles": 2,
+  "articles": 917,
+  "new_articles": 1,
   "deals": 145
  },
  "deals": [
@@ -9292,7 +9290,7 @@
    "first_published": "2026-12-15",
    "last_published": "2026-12-16",
    "first_seen": "2026-12-15T09:14:02+09:00",
-   "last_seen": "2026-12-30T13:17:34+09:00",
+   "last_seen": "2026-12-30T18:11:44+09:00",
    "articles": [
     {
      "title": "트리니티항공, 23일까지 ‘우리 동네 할인’ 프로모션…대구 등 5개 지방 공항 출발 국내·외 항공권 최대 2만원 할인",
@@ -9310,6 +9308,12 @@
      "title": "트리니티항공, 지역 공항 이용객 대상 '우리 동네 할인' 프로모션 실시",
      "outlet": "중앙이코노미뉴스",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GVVdQQTJUaHFjdVk2S0F2bTJRS1NsNS0tX1lZZ3hvQUZpUk5rWl8zOE5mV04xdkZtLUNiZGxxeENteUxFM2x1TlhZZmo1TWdXTW9RWC1GdHFmNVBxMktRZGdSSEd5azdoMjM0TklTbk9IZw?oc=5",
+     "published": "2026-12-15"
+    },
+    {
+     "title": "트리니티항공, ‘우리 동네 할인’ 프로모션",
+     "outlet": "트래블데일리",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbUNvWFZzcjhraFdmS1oyUDRNWUtXVFNsS1RwaV9xLW9DLTg2SGlLMzZBSmZ1LXNTclRyOWxDNmZIOTkwTDZrYUNUR3hqQlA3OEMyWlp6N2xoZlpMOHM4YlNVaUZUXzBmQ3BTNmNtc1M?oc=5",
      "published": "2026-12-15"
     },
     {
