@@ -7137,6 +7137,54 @@
     "closing_tomorrow": "2026-12-30",
     "closing_today": "2026-12-31"
    }
+  },
+  "h-other-3f8a45ec74": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-27",
+    "urls": [
+     "3f8a45ec74"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-31"
+   }
+  },
+  "h-other-da357dfcdf": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-30",
+    "urls": [
+     "da357dfcdf"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-31"
+   }
+  },
+  "h-other-46af9efdf4": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-31",
+    "urls": [
+     "46af9efdf4"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-31"
+   }
   }
  },
  "slots": {
@@ -7169,10 +7217,11 @@
    "evening": "sent"
   },
   "2026-12-31": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2026-12-31T09:23:27+09:00",
+ "saved_at": "2026-12-31T18:21:28+09:00",
  "drops_day": "2026-12-31",
  "drops": {
   "SGN": {
