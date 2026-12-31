@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:21:27+09:00",
+ "generated_at": "2026-12-31T22:17:54+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,21 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2305,
+  "rss_items": 2333,
   "outlet_feeds": 29,
-  "outlet_failed": 0,
-  "outlet_failed_feeds": [],
-  "outlet_items": 2025,
+  "outlet_failed": 1,
+  "outlet_failed_feeds": [
+   "문화체육관광부: URLError"
+  ],
+  "outlet_items": 1927,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 11,
   "mail_new_articles": 0,
   "articles_with_summary": 77,
-  "articles": 908,
-  "new_articles": 0,
-  "deals": 136
+  "articles": 910,
+  "new_articles": 2,
+  "deals": 138
  },
  "deals": [
   {
@@ -1522,6 +1524,62 @@
      "outlet": "지디넷코리아",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LdGxRQjVzVy1vQUpHVmZRWkYzWHdhelU5U3F6OTZSWnd6OVhzRjNnV3IwR2k1SkpQTEJWRExVODFnY3JtSHZQVk14ZXE2R1lFR2Jrb0tn?oc=5",
      "published": "2026-12-16"
+    }
+   ],
+   "status": "live"
+  },
+  {
+   "id": "h-other-6db8ea636b",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "NYC Hotel Week begins Jan. 2 with 25% off 155 hotels across all five boroughs through Feb. 11",
+   "sale_start": null,
+   "sale_end": "2027-02-11",
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "sale": {
+     "title": "NYC Hotel Week begins Jan. 2 with 25% off 155 hotels across all five boroughs through Feb. 11",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hdEM5TW56ZXVfLThTdmVkRUltRWVnd2dTUDVaQ3VDOUgyZWlyMmx0bmdQY2RXU3R5NXFCRW9oOFNZZEdkWHR1T1BsWWs1eFlmbUUxMVBaNzAtTTJjRms0?oc=5"
+    },
+    "discount": {
+     "title": "NYC Hotel Week begins Jan. 2 with 25% off 155 hotels across all five boroughs through Feb. 11",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hdEM5TW56ZXVfLThTdmVkRUltRWVnd2dTUDVaQ3VDOUgyZWlyMmx0bmdQY2RXU3R5NXFCRW9oOFNZZEdkWHR1T1BsWWs1eFlmbUUxMVBaNzAtTTJjRms0?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "25% 할인",
+   "verification": "news",
+   "first_published": "2026-12-29",
+   "last_published": "2026-12-29",
+   "first_seen": "2026-12-31T22:17:54+09:00",
+   "last_seen": "2026-12-31T22:17:54+09:00",
+   "articles": [
+    {
+     "title": "NYC Hotel Week begins Jan. 2 with 25% off 155 hotels across all five boroughs through Feb. 11",
+     "outlet": "Secret NYC",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hdEM5TW56ZXVfLThTdmVkRUltRWVnd2dTUDVaQ3VDOUgyZWlyMmx0bmdQY2RXU3R5NXFCRW9oOFNZZEdkWHR1T1BsWWs1eFlmbUUxMVBaNzAtTTJjRms0?oc=5",
+     "published": "2026-12-29"
     }
    ],
    "status": "live"
@@ -4849,6 +4907,58 @@
      "title": "대구·경북 기업, 중국동방항공 전용 카운터 이용하고 항공권 할인받는다",
      "outlet": "스포츠동아",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zVDA2c1ZWbEp1ZWhZbWVuVXVfTFU2MDhhR0NiU3ZtbG43VTFJWDRfckdFc2w3YnVQdFA0SHBnNHRlQ3lQeG5jTkdEWVJ1cDZscTZIR1NqSmYwTGN5a2pTckZkbThnQVFtVnd6RU9RNURFdw?oc=5",
+     "published": "2026-12-29"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-4843b79f5e",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "en",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "Only two New Year Festival hotel deals list 40% off in KL",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "Only two New Year Festival hotel deals list 40% off in KL",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUGJWbWFxMk0yQlVCcElFS1ZacG9FMXFFMkpMQ2UtczJSWWNuSk9VenByRElmSlBQdTV5UGl6X09IcC1wWkdqaW5rX2NCSVpudXI5aDFSYkw0aElFdVQ2REJwYmhMSlhrTUJZZmo2OXZTQlM2TmtkbW9UaURWQnYzeGNlZE4?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "40% 할인",
+   "verification": "news",
+   "first_published": "2026-12-29",
+   "last_published": "2026-12-29",
+   "first_seen": "2026-12-31T22:17:54+09:00",
+   "last_seen": "2026-12-31T22:17:54+09:00",
+   "articles": [
+    {
+     "title": "Only two New Year Festival hotel deals list 40% off in KL",
+     "outlet": "Citizens Journal Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUGJWbWFxMk0yQlVCcElFS1ZacG9FMXFFMkpMQ2UtczJSWWNuSk9VenByRElmSlBQdTV5UGl6X09IcC1wWkdqaW5rX2NCSVpudXI5aDFSYkw0aElFdVQ2REJwYmhMSlhrTUJZZmo2OXZTQlM2TmtkbW9UaURWQnYzeGNlZE4?oc=5",
      "published": "2026-12-29"
     }
    ],
