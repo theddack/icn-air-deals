@@ -1,30 +1,6 @@
 {
  "started": "2026-10-26",
  "events": {
-  "trinity-08820b7077": {
-   "info": {
-    "airline": "trinity",
-    "name": "가을겨울시즌국제선할인",
-    "sale_start": null,
-    "sale_end": "2026-10-31",
-    "dests": [],
-    "last": "2026-10-21",
-    "urls": [
-     "08820b7077",
-     "65a86b9ac6",
-     "65f80a9489",
-     "a2b7aa1e6c",
-     "b99e1df276",
-     "cb187eba69",
-     "dfe05160fb"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-26",
-    "closing_tomorrow": "2026-10-30",
-    "closing_today": "2026-10-31"
-   }
-  },
   "vietjet-247b5c7050": {
    "info": {
     "airline": "vietjet",
@@ -7087,6 +7063,22 @@
     "upcoming_d3": "2026-12-30"
    }
   },
+  "h-tripbtoz-4589de6a02": {
+   "info": {
+    "airline": "h-tripbtoz",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-30",
+    "urls": [
+     "4589de6a02"
+    ]
+   },
+   "kinds": {
+    "new": "2026-12-30"
+   }
+  },
   "trinity-c041c998af": {
    "info": {
     "airline": "trinity",
@@ -7106,7 +7098,8 @@
    },
    "kinds": {
     "new": "2026-12-03",
-    "closing_tomorrow": "2026-12-30"
+    "closing_tomorrow": "2026-12-30",
+    "closing_today": "2026-12-31"
    }
   },
   "h-agoda-a073b4d0e7": {
@@ -7123,7 +7116,8 @@
    },
    "kinds": {
     "new": "2026-12-19",
-    "closing_tomorrow": "2026-12-30"
+    "closing_tomorrow": "2026-12-30",
+    "closing_today": "2026-12-31"
    }
   },
   "h-myrealtrip-d8a638a5fc": {
@@ -7140,31 +7134,12 @@
    },
    "kinds": {
     "new": "2026-12-27",
-    "closing_tomorrow": "2026-12-30"
-   }
-  },
-  "h-tripbtoz-4589de6a02": {
-   "info": {
-    "airline": "h-tripbtoz",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-12-30",
-    "urls": [
-     "4589de6a02"
-    ]
-   },
-   "kinds": {
-    "new": "2026-12-30"
+    "closing_tomorrow": "2026-12-30",
+    "closing_today": "2026-12-31"
    }
   }
  },
  "slots": {
-  "2026-12-23": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-24": {
    "morning": "sent",
    "evening": "sent"
@@ -7192,10 +7167,13 @@
   "2026-12-30": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2026-12-31": {
+   "morning": "sent"
   }
  },
- "saved_at": "2026-12-30T18:21:29+09:00",
- "drops_day": "2026-12-30",
+ "saved_at": "2026-12-31T09:23:27+09:00",
+ "drops_day": "2026-12-31",
  "drops": {
   "SGN": {
    "price": 323800,
@@ -7222,8 +7200,8 @@
    "date": "2026-12-26"
   },
   "HKG": {
-   "price": 339000,
-   "date": "2026-12-05"
+   "price": 284600,
+   "date": "2026-12-31"
   },
   "CNX": {
    "price": 349000,
@@ -7234,16 +7212,16 @@
    "date": "2026-12-05"
   },
   "KHH": {
-   "price": 447200,
-   "date": "2026-12-09"
+   "price": 401600,
+   "date": "2026-12-31"
   },
   "KLO": {
-   "price": 410000,
-   "date": "2026-12-22"
+   "price": 343200,
+   "date": "2026-12-31"
   },
   "BKK": {
-   "price": 454400,
-   "date": "2026-12-17"
+   "price": 397500,
+   "date": "2026-12-31"
   },
   "HAN": {
    "price": 249000,
@@ -7266,16 +7244,20 @@
    "date": "2026-12-25"
   },
   "PQC": {
-   "price": 239000,
-   "date": "2026-12-25"
+   "price": 150000,
+   "date": "2026-12-31"
   },
   "BTH": {
    "price": 444800,
    "date": "2026-12-29"
   },
   "RMQ": {
-   "price": 360100,
-   "date": "2026-12-30"
+   "price": 359600,
+   "date": "2026-12-31"
+  },
+  "MFM": {
+   "price": 344000,
+   "date": "2026-12-31"
   }
  },
  "weekly": "2026-12-27",
