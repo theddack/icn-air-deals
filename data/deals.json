@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:23:59+09:00",
+ "generated_at": "2026-12-31T16:22:34+09:00",
  "baselines": {
   "flight": "2026-10-15T10:12:09+09:00",
   "domestic": "2026-10-15T13:00:04+09:00",
@@ -10,19 +10,19 @@
  "stats": {
   "queries": 120,
   "failed_queries": 0,
-  "rss_items": 2383,
+  "rss_items": 2412,
   "outlet_feeds": 29,
   "outlet_failed": 0,
   "outlet_failed_feeds": [],
-  "outlet_items": 2213,
+  "outlet_items": 2089,
   "outlet_new_articles": 0,
   "outlet_enriched": 0,
   "mail_articles": 11,
   "mail_new_articles": 0,
   "articles_with_summary": 77,
-  "articles": 905,
-  "new_articles": 0,
-  "deals": 133
+  "articles": 907,
+  "new_articles": 2,
+  "deals": 135
  },
  "deals": [
   {
@@ -5137,6 +5137,114 @@
      "outlet": "전자신문",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xU3lGMHVaMHloQTdfVXhVVnM2TkxrQzRHeUZETjZQdzdOVElITlNOeWMxeGdFMk1oUDlRNzJUdG1KWVVteUpiR0dyZ192UQ?oc=5",
      "published": "2026-12-30"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-da357dfcdf",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "몽키트래블, 2027년 설 연휴 태국 호텔 박당 최대 2만 원 할인",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "태국"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "몽키트래블, 2027년 설 연휴 태국 호텔 박당 최대 2만 원 할인",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YVFN3WFcyUlhBQk5KUHVPVExMdnpxbTN1djdfQkhkenBoaTBBSDlzNVJjRWEydzFuNWtPQjF5TVVXSFNnenFXdkRWem9KNWFhdmVlczdreFlBcVNlcVo4QU4wcGFNOGNSeGc?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 2만원 할인",
+   "verification": "news",
+   "first_published": "2026-12-30",
+   "last_published": "2026-12-30",
+   "first_seen": "2026-12-31T16:22:34+09:00",
+   "last_seen": "2026-12-31T16:22:34+09:00",
+   "articles": [
+    {
+     "title": "몽키트래블, 2027년 설 연휴 태국 호텔 박당 최대 2만 원 할인",
+     "outlet": "Dosya Haber",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YVFN3WFcyUlhBQk5KUHVPVExMdnpxbTN1djdfQkhkenBoaTBBSDlzNVJjRWEydzFuNWtPQjF5TVVXSFNnenFXdkRWem9KNWFhdmVlczdreFlBcVNlcVo4QU4wcGFNOGNSeGc?oc=5",
+     "published": "2026-12-30"
+    }
+   ],
+   "status": "undated"
+  },
+  {
+   "id": "h-other-46af9efdf4",
+   "airline_id": "h-other",
+   "airline": "브랜드 미확인",
+   "airlines_mentioned": [
+    "브랜드 미확인"
+   ],
+   "kind": "other",
+   "category": "hotel",
+   "section": "hotel",
+   "route": null,
+   "route_text": null,
+   "scope": "overseas",
+   "lang": "ko",
+   "trial": true,
+   "baseline": "hotel_trial",
+   "official_url": null,
+   "iata": [],
+   "agencies": [],
+   "event_name": null,
+   "headline": "일본 호텔 최대 30%·교통+숙박 1만5천엔 할인…라쿠텐 신춘세일 시작",
+   "sale_start": null,
+   "sale_end": null,
+   "travel_start": null,
+   "travel_end": null,
+   "routes": [],
+   "regions": [
+    "일본"
+   ],
+   "conditions": [],
+   "conflicts": [],
+   "evidence": {
+    "discount": {
+     "title": "일본 호텔 최대 30%·교통+숙박 1만5천엔 할인…라쿠텐 신춘세일 시작",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ia3owanpaN2dIdW55bUxETzVPb3puQXpVT2RQd1N6b1N6bXJhN0wyNVVBdmUxZ0JPdXMyUVo4ZU1YY0NMbmMxTXIxQjFySGVGeTlvZTlIaDRNdTVkRHZaOUZPaUZRTmZBdXN4NQ?oc=5"
+    }
+   },
+   "from_icn": null,
+   "discount": "최대 30%",
+   "verification": "news",
+   "first_published": "2026-12-31",
+   "last_published": "2026-12-31",
+   "first_seen": "2026-12-31T16:22:34+09:00",
+   "last_seen": "2026-12-31T16:22:34+09:00",
+   "articles": [
+    {
+     "title": "일본 호텔 최대 30%·교통+숙박 1만5천엔 할인…라쿠텐 신춘세일 시작",
+     "outlet": "여행픽",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ia3owanpaN2dIdW55bUxETzVPb3puQXpVT2RQd1N6b1N6bXJhN0wyNVVBdmUxZ0JPdXMyUVo4ZU1YY0NMbmMxTXIxQjFySGVGeTlvZTlIaDRNdTVkRHZaOUZPaUZRTmZBdXN4NQ?oc=5",
+     "published": "2026-12-31"
     }
    ],
    "status": "undated"
