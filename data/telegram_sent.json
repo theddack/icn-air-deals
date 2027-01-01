@@ -1,48 +1,6 @@
 {
  "started": "2026-10-26",
  "events": {
-  "vietjet-247b5c7050": {
-   "info": {
-    "airline": "vietjet",
-    "name": "",
-    "sale_start": null,
-    "sale_end": "2026-11-01",
-    "dests": [
-     "베트남"
-    ],
-    "last": "2026-10-28",
-    "urls": [
-     "247b5c7050",
-     "4833979a01",
-     "516c59603d",
-     "52523891f1",
-     "9f10661e3a",
-     "a8509a5901"
-    ]
-   },
-   "kinds": {
-    "new": "2026-10-27",
-    "closing_tomorrow": "2026-10-31",
-    "closing_today": "2026-11-01"
-   }
-  },
-  "h-josun-2802988f3a": {
-   "info": {
-    "airline": "h-josun",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-01",
-    "urls": [
-     "2719250284",
-     "2802988f3a"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-01"
-   }
-  },
   "h-nol-0b49a2048d": {
    "info": {
     "airline": "h-nol",
@@ -7177,13 +7135,41 @@
    "kinds": {
     "new": "2026-11-16"
    }
+  },
+  "h-other-6db8ea636b": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": "2027-02-11",
+    "dests": [],
+    "last": "2026-12-29",
+    "urls": [
+     "6db8ea636b"
+    ]
+   },
+   "kinds": {
+    "new": "2027-01-01"
+   }
+  },
+  "h-other-4843b79f5e": {
+   "info": {
+    "airline": "h-other",
+    "name": "",
+    "sale_start": null,
+    "sale_end": null,
+    "dests": [],
+    "last": "2026-12-29",
+    "urls": [
+     "4843b79f5e"
+    ]
+   },
+   "kinds": {
+    "new": "2027-01-01"
+   }
   }
  },
  "slots": {
-  "2026-12-24": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-25": {
    "morning": "sent",
    "evening": "sent"
@@ -7211,10 +7197,13 @@
   "2026-12-31": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2027-01-01": {
+   "morning": "sent"
   }
  },
- "saved_at": "2027-01-01T02:39:10+09:00",
- "drops_day": "2026-12-31",
+ "saved_at": "2027-01-01T09:20:41+09:00",
+ "drops_day": "2027-01-01",
  "drops": {
   "SGN": {
    "price": 323800,
@@ -7237,8 +7226,8 @@
    "date": "2026-12-08"
   },
   "CRK": {
-   "price": 419000,
-   "date": "2026-12-26"
+   "price": 294300,
+   "date": "2027-01-01"
   },
   "HKG": {
    "price": 284600,
@@ -7277,8 +7266,8 @@
    "date": "2026-12-30"
   },
   "SIN": {
-   "price": 399000,
-   "date": "2026-12-24"
+   "price": 386000,
+   "date": "2027-01-01"
   },
   "CXR": {
    "price": 299000,
@@ -7297,8 +7286,8 @@
    "date": "2026-12-31"
   },
   "MFM": {
-   "price": 344000,
-   "date": "2026-12-31"
+   "price": 262900,
+   "date": "2027-01-01"
   }
  },
  "weekly": "2026-12-27",
