@@ -6901,22 +6901,6 @@
     "new": "2026-12-31"
    }
   },
-  "h-nol-9bb0303358": {
-   "info": {
-    "airline": "h-nol",
-    "name": "놀데이",
-    "sale_start": null,
-    "sale_end": "2027-01-03",
-    "dests": [],
-    "last": "2026-11-16",
-    "urls": [
-     "9bb0303358"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-16"
-   }
-  },
   "h-other-6db8ea636b": {
    "info": {
     "airline": "h-other",
@@ -6967,6 +6951,23 @@
     "upcoming_d1": "2027-01-01",
     "start_today": "2027-01-02"
    }
+  },
+  "h-nol-9bb0303358": {
+   "info": {
+    "airline": "h-nol",
+    "name": "놀데이",
+    "sale_start": null,
+    "sale_end": "2027-01-03",
+    "dests": [],
+    "last": "2026-11-16",
+    "urls": [
+     "9bb0303358"
+    ]
+   },
+   "kinds": {
+    "new": "2026-11-16",
+    "closing_tomorrow": "2027-01-02"
+   }
   }
  },
  "slots": {
@@ -6999,10 +7000,11 @@
    "evening": "sent"
   },
   "2027-01-02": {
-   "morning": "sent"
+   "morning": "sent",
+   "evening": "sent"
   }
  },
- "saved_at": "2027-01-02T09:22:13+09:00",
+ "saved_at": "2027-01-02T18:16:53+09:00",
  "drops_day": "2027-01-02",
  "drops": {
   "SGN": {
