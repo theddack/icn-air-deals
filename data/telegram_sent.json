@@ -1,208 +1,6 @@
 {
  "started": "2026-10-26",
  "events": {
-  "h-nol-0b49a2048d": {
-   "info": {
-    "airline": "h-nol",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-01",
-    "urls": [
-     "0b49a2048d"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
-  "h-other-fe2ec60158": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-01",
-    "urls": [
-     "fe2ec60158"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
-  "h-sono-ae27a96a05": {
-   "info": {
-    "airline": "h-sono",
-    "name": "소노페스타on",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-02",
-    "urls": [
-     "538c934a8e",
-     "ae27a96a05"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
-  "h-other-a1c6339903": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-02",
-    "urls": [
-     "a1c6339903"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
-  "h-other-2756fe2045": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-02",
-    "urls": [
-     "2756fe2045"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
-  "h-ihg-05bfb34759": {
-   "info": {
-    "airline": "h-ihg",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-02",
-    "urls": [
-     "05bfb34759"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
-  "h-other-a2b8298dbe": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-02",
-    "urls": [
-     "a2b8298dbe"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
-  "h-other-4b05d3fb2d": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-02",
-    "urls": [
-     "4b05d3fb2d"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
-  "h-hanatour-4d37057fce": {
-   "info": {
-    "airline": "h-hanatour",
-    "name": "겨울여행페스타",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-02",
-    "urls": [
-     "2147d8b07e",
-     "2eb73d2af3",
-     "2f992b0644",
-     "4d20c3133f",
-     "4d37057fce",
-     "5ebbe4342a",
-     "623100067e",
-     "9409af5e16",
-     "b52249e10c",
-     "c06433db79"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
-  "h-hanwha-df98030ef8": {
-   "info": {
-    "airline": "h-hanwha",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-02",
-    "urls": [
-     "df98030ef8"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
-  "h-hanwha-a9fcb2d758": {
-   "info": {
-    "airline": "h-hanwha",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-02",
-    "urls": [
-     "a9fcb2d758"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
-  "h-other-36620fbc11": {
-   "info": {
-    "airline": "h-other",
-    "name": "",
-    "sale_start": null,
-    "sale_end": null,
-    "dests": [],
-    "last": "2026-11-02",
-    "urls": [
-     "36620fbc11"
-    ]
-   },
-   "kinds": {
-    "new": "2026-11-02"
-   }
-  },
   "multi-1714a27c8f": {
    "info": {
     "airline": "multi",
@@ -7166,15 +6964,12 @@
    "kinds": {
     "new": "2026-11-29",
     "upcoming_d3": "2026-12-30",
-    "upcoming_d1": "2027-01-01"
+    "upcoming_d1": "2027-01-01",
+    "start_today": "2027-01-02"
    }
   }
  },
  "slots": {
-  "2026-12-25": {
-   "morning": "sent",
-   "evening": "sent"
-  },
   "2026-12-26": {
    "morning": "sent",
    "evening": "sent"
@@ -7202,10 +6997,13 @@
   "2027-01-01": {
    "morning": "sent",
    "evening": "sent"
+  },
+  "2027-01-02": {
+   "morning": "sent"
   }
  },
- "saved_at": "2027-01-01T18:16:42+09:00",
- "drops_day": "2027-01-01",
+ "saved_at": "2027-01-02T09:22:13+09:00",
+ "drops_day": "2027-01-02",
  "drops": {
   "SGN": {
    "price": 323800,
